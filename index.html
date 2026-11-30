@@ -1,0 +1,4286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Om Prathik Kaspa — Performance Marketer &amp; Growth Strategist Portfolio</title>
+  <meta name="description" content="Editorial performance marketing portfolio of Om Prathik Kaspa. Managing $60K+ across 10+ Meta Ads accounts in Australia and India. Available for freelance projects.">
+
+  <!-- Fonts: Barlow Condensed (Tall Editorial Titles), Plus Jakarta Sans (Bold Geometric Display), Caveat (Handwritten Script), Inter (Body), Playfair Display (Editorial Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    /* =====================================================================
+       EDITORIAL ARCHIVAL DESIGN SYSTEM
+       Warm Textured Paper (#ECE8DF) • Deep Oxblood Burgundy (#6D0B0E) • Ink (#1B1918)
+       ===================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --paper: #ECE8DF;
+      --paper-light: #F7F4EC;
+      --paper-card: #FAF8F2;
+      --paper-deep: #E4DFD4;
+      --ink: #1B1918;
+      --ink-soft: #322E2C;
+      --ink-muted: #5B5551;
+      --ink-dim: #79726C;
+
+      --burgundy: #6D0B0E;
+      --burgundy-deep: #4D0608;
+      --burgundy-bright: #951217;
+      --burgundy-tint: rgba(109, 11, 14, 0.08);
+      --cream-light: #F3EFE6;
+
+      --rule: rgba(27, 25, 24, 0.16);
+      --rule-strong: rgba(27, 25, 24, 0.28);
+
+      --font-condensed: 'Barlow Condensed', sans-serif;
+      --font-display: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-hand: 'Caveat', cursive;
+      --font-body: 'Inter', -apple-system, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--paper);
+      color: var(--ink);
+      position: relative;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    /* Subtle archival paper grain across entire document */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)' opacity='0.038'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; height: auto; display: block; }
+    [id] { scroll-margin-top: 76px; }
+
+    .container {
+      max-width: 1140px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Grid safety: prevent children from pushing tracks wider than viewport */
+    .about-editorial-grid > *,
+    .about-credentials-row > *,
+    .about-metrics-split > *,
+    .hero-flatlay-stage > *,
+    .bg-zigzag-row > *,
+    .ec-split > *,
+    .ec-proof-strip > *,
+    .teardown-grid > *,
+    .csf-stage-bar > *,
+    .case-overview-grid > *,
+    .fc-fork-cards > * {
+      min-width: 0;
+    }
+
+    /* Common Editorial Primitives */
+    .ed-section {
+      padding: 72px 0;
+      position: relative;
+    }
+
+    .ed-rule-sep {
+      border: none;
+      border-top: 1px solid var(--rule);
+      margin: 0;
+    }
+
+    .ed-condensed-title {
+      font-family: var(--font-condensed);
+      font-size: clamp(38px, 5vw, 58px);
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+      line-height: 0.96;
+      color: var(--burgundy);
+    }
+
+    .ed-lower-title {
+      font-family: var(--font-display);
+      font-size: clamp(34px, 4.6vw, 54px);
+      font-weight: 900;
+      letter-spacing: -0.045em;
+      line-height: 1.02;
+      color: var(--ink);
+    }
+
+    .ed-lower-title span.dot {
+      color: var(--burgundy);
+    }
+
+    .ed-short-rule {
+      display: block;
+      width: 58px;
+      height: 2.5px;
+      background: var(--burgundy);
+      margin-top: 10px;
+      border-radius: 2px;
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #16A34A;
+      box-shadow: 0 0 8px rgba(22, 163, 74, 0.7);
+      animation: live-pulse 2s infinite ease-in-out;
+      flex-shrink: 0;
+    }
+
+    @keyframes live-pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+
+    /* Authentic Organic Torn-Paper Section Divider Bands (Zero Subpixel Seams) */
+    .torn-band {
+      background-color: var(--burgundy-deep);
+      color: var(--cream-light);
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+    }
+
+    .torn-edge {
+      display: block;
+      width: 100%;
+      height: 36px;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .torn-edge-top { margin-top: -1px; }
+    .torn-edge-bottom { margin-bottom: -1px; }
+
+    .torn-band-inner {
+      padding: 46px 28px 52px;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .torn-band-title {
+      font-family: var(--font-display);
+      font-size: clamp(46px, 8.2vw, 102px);
+      font-weight: 900;
+      letter-spacing: -0.05em;
+      line-height: 0.96;
+      color: var(--cream-light);
+      text-transform: lowercase;
+    }
+
+    .torn-band-title .accent-dot { color: #D94E52; }
+
+    .torn-band-script {
+      font-family: var(--font-hand);
+      font-size: clamp(22px, 3vw, 34px);
+      font-weight: 600;
+      color: rgba(243, 239, 230, 0.85);
+      margin-top: 8px;
+      display: block;
+    }
+
+    /* =====================================================================
+       TOP INDEX NAVIGATION BAR (UNDERLINED EDITORIAL STYLE)
+       ===================================================================== */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(236, 232, 223, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+      padding: 15px 0;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .nav-brand {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+    }
+
+    .nav-brand span.dot {
+      color: var(--burgundy);
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .nav-index-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .nav-index-links a {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-thickness: 1.5px;
+      text-decoration-color: rgba(27, 25, 24, 0.45);
+      transition: color 0.2s ease, text-decoration-color 0.2s ease;
+    }
+
+    .nav-index-links a:hover {
+      color: var(--burgundy);
+      text-decoration-color: var(--burgundy);
+    }
+
+    .nav-cta-link {
+      background: var(--burgundy);
+      color: var(--cream-light);
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .nav-cta-link:hover {
+      background: var(--ink);
+      transform: translateY(-1px);
+    }
+
+    /* =====================================================================
+       SLIDE 1: OPENING HERO (GIANT LOWERCASE PORTFOLIO + HANDWRITTEN SCRIPT + DESK FLAT-LAY)
+       ===================================================================== */
+    .hero-section {
+      padding: 58px 0 0;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero-avail-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      max-width: 100%;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--ink);
+      background: var(--paper-light);
+      border: 1px solid var(--rule-strong);
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .hero-avail-badge:hover {
+      border-color: var(--burgundy);
+      transform: translateY(-1px);
+    }
+
+    .hero-wordmark-lockup {
+      position: relative;
+      display: inline-block;
+      margin: 0 auto 12px;
+      max-width: 100%;
+    }
+
+    .hero-giant-title {
+      font-family: var(--font-display);
+      font-size: clamp(64px, 13vw, 152px);
+      font-weight: 900;
+      letter-spacing: -0.055em;
+      line-height: 0.88;
+      color: var(--burgundy);
+      text-transform: lowercase;
+      user-select: none;
+    }
+
+    .hero-script-overlay {
+      font-family: var(--font-hand);
+      font-size: clamp(30px, 4.6vw, 54px);
+      font-weight: 600;
+      color: var(--burgundy);
+      line-height: 1.05;
+      display: block;
+      text-align: right;
+      margin-top: -6px;
+      padding-right: 6px;
+    }
+
+    .hero-tagline-row {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-owner-name {
+      font-family: var(--font-condensed);
+      font-size: clamp(22px, 2.5vw, 28px);
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .hero-quote-line {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 16.5px;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    /* Tactile Editorial Flat-Lay Spread below Wordmark */
+    .hero-flatlay-stage {
+      max-width: 960px;
+      width: 100%;
+      margin: 44px auto 48px;
+      display: grid;
+      grid-template-columns: 1fr 1.25fr 1fr;
+      gap: 24px;
+      align-items: center;
+      position: relative;
+    }
+
+    .flatlay-note-wrap { position: relative; }
+
+    .flatlay-note-card {
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-radius: 6px;
+      padding: 24px 22px;
+      text-align: left;
+      box-shadow: 0 14px 32px rgba(27, 25, 24, 0.09);
+      position: relative;
+    }
+
+    .flatlay-left { transform: rotate(-3.2deg); }
+    .flatlay-right { transform: rotate(3.2deg); }
+
+    .flatlay-metric {
+      font-family: var(--font-condensed);
+      font-size: 46px;
+      font-weight: 800;
+      color: var(--burgundy);
+      line-height: 0.95;
+      margin-bottom: 6px;
+    }
+
+    .flatlay-label {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 6px;
+    }
+
+    .flatlay-desc {
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    .flatlay-cursive-callout {
+      font-family: var(--font-hand);
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--burgundy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    /* Center Focal Proof Sheet held by Binder Clip */
+    .flatlay-center-card {
+      background: var(--burgundy-deep);
+      color: var(--cream-light);
+      border-radius: 8px;
+      padding: 34px 28px 28px;
+      text-align: center;
+      box-shadow: 0 22px 46px rgba(77, 6, 8, 0.25);
+      position: relative;
+      transform: rotate(0.8deg);
+    }
+
+    .binder-clip-svg {
+      position: absolute;
+      top: -26px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 46px;
+      height: 46px;
+      filter: drop-shadow(0 5px 6px rgba(0, 0, 0, 0.25));
+      pointer-events: none;
+    }
+
+    .center-card-kicker {
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: rgba(243, 239, 230, 0.72);
+      margin-bottom: 8px;
+    }
+
+    .center-card-stat {
+      font-family: var(--font-condensed);
+      font-size: clamp(38px, 4.4vw, 54px);
+      font-weight: 800;
+      line-height: 0.95;
+      color: var(--cream-light);
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .center-card-sub {
+      font-family: var(--font-hand);
+      font-size: 25px;
+      color: #F5B8B9;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .center-card-copy {
+      font-size: 12.5px;
+      color: rgba(243, 239, 230, 0.84);
+      line-height: 1.55;
+      margin-bottom: 20px;
+    }
+
+    .center-card-actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-cream-solid {
+      background: var(--cream-light);
+      color: var(--burgundy-deep);
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 8px 16px;
+      border-radius: 999px;
+      transition: transform 0.2s ease;
+    }
+
+    .btn-cream-solid:hover { transform: translateY(-1px); }
+
+    .btn-cream-ghost {
+      border: 1px solid rgba(243, 239, 230, 0.4);
+      color: var(--cream-light);
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 999px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-cream-ghost:hover {
+      border-color: var(--cream-light);
+      transform: translateY(-1px);
+    }
+
+    /* Hero KPI Strip Inside Torn Dark Band */
+    .hero-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      padding: 18px 0 22px;
+    }
+
+    .hero-kpi-cell {
+      text-align: center;
+      padding: 6px 10px;
+      border-right: 1px solid rgba(243, 239, 230, 0.16);
+    }
+
+    .hero-kpi-cell:last-child { border-right: none; }
+
+    .hero-kpi-val {
+      font-family: var(--font-condensed);
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--cream-light);
+      letter-spacing: 0.4px;
+      line-height: 1.05;
+    }
+
+    .hero-kpi-lbl {
+      font-size: 11.5px;
+      color: rgba(243, 239, 230, 0.72);
+      font-weight: 500;
+      margin-top: 3px;
+    }
+
+    /* =====================================================================
+       SLIDE 2: EDITORIAL ABOUT — POLAROID STICKER + CLEAN BIO + BENTO ROW
+       ===================================================================== */
+    .about-editorial-grid {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    /* ---- Left: Self-contained Polaroid Sticker with Quick Links Inside ---- */
+    .about-left-rail {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 14px; /* room for top binder clip */
+    }
+
+    .polaroid-frame {
+      background: #FFFFFF;
+      border: 1px solid rgba(27, 25, 24, 0.14);
+      padding: 15px 15px 18px;
+      box-shadow: 6px 10px 30px rgba(27, 25, 24, 0.14), 0 2px 8px rgba(27, 25, 24, 0.06);
+      transform: rotate(-2deg);
+      transform-origin: center top;
+      width: 100%;
+      max-width: 310px;
+      position: relative;
+      border-radius: 3px;
+    }
+
+    /* SVG Binder Clip matching Hero center card */
+    .polaroid-clip-svg {
+      position: absolute;
+      top: -24px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 40px;
+      height: 40px;
+      filter: drop-shadow(0 4px 5px rgba(0, 0, 0, 0.22));
+      pointer-events: none;
+    }
+
+    .polaroid-inner {
+      background: linear-gradient(145deg, var(--burgundy-deep) 0%, var(--burgundy) 100%);
+      aspect-ratio: 1 / 1.02;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 28px 20px;
+      overflow: hidden;
+      position: relative;
+      border-radius: 2px;
+    }
+
+    /* Drop-in style when real photo img is placed inside .polaroid-inner */
+    .polaroid-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .polaroid-monogram {
+      font-family: var(--font-condensed);
+      font-size: 50px;
+      font-weight: 800;
+      color: var(--cream-light);
+      line-height: 1;
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      border: 2.5px solid rgba(243, 239, 230, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: 0.03em;
+    }
+
+    .polaroid-role {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: rgba(243, 239, 230, 0.85);
+      text-align: center;
+      line-height: 1.45;
+    }
+
+    .polaroid-agency {
+      font-size: 10.5px;
+      color: rgba(243, 239, 230, 0.6);
+      text-align: center;
+      font-weight: 500;
+    }
+
+    .polaroid-caption {
+      font-family: var(--font-hand);
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      text-align: center;
+      padding: 10px 0 12px;
+      letter-spacing: 0.3px;
+    }
+
+    /* Quick links tucked neatly inside bottom of the Polaroid sticker */
+    .polaroid-links {
+      border-top: 1px dashed rgba(27, 25, 24, 0.16);
+      padding-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .polaroid-link-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      transition: color 0.18s ease, transform 0.15s ease;
+      text-decoration: none;
+      line-height: 1.25;
+      min-width: 0;
+    }
+
+    .polaroid-link-text {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .polaroid-link-item:hover {
+      color: var(--burgundy);
+      transform: translateX(2px);
+    }
+
+    .polaroid-link-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: var(--cream-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.18s ease;
+    }
+
+    .polaroid-link-item:hover .polaroid-link-icon {
+      background: var(--burgundy);
+    }
+
+    /* ---- Right: Clean Spacious Story Column ---- */
+    .about-kicker {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 10px;
+    }
+
+    .about-hello-headline {
+      font-family: var(--font-condensed);
+      font-size: clamp(44px, 5.4vw, 66px);
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--burgundy);
+      line-height: 0.92;
+      letter-spacing: 0.01em;
+      margin-bottom: 18px;
+    }
+
+    .about-quote-box {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 18.5px;
+      font-weight: 700;
+      color: var(--burgundy);
+      border-left: 3px solid var(--burgundy);
+      padding-left: 15px;
+      margin: 0 0 22px;
+      line-height: 1.4;
+    }
+
+    .about-bio-copy p {
+      font-size: 15px;
+      color: var(--ink-soft);
+      line-height: 1.74;
+      margin-bottom: 16px;
+      max-width: 66ch;
+    }
+
+    .about-bio-copy p:last-of-type { margin-bottom: 0; }
+    .about-bio-copy strong { color: var(--ink); font-weight: 700; }
+
+    .ed-burgundy-highlight {
+      background: var(--burgundy-tint);
+      color: var(--burgundy);
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .ed-burgundy-underline {
+      border-bottom: 2px solid var(--burgundy);
+      padding-bottom: 1px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Availability pill under bio */
+    .about-open-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-top: 20px;
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-left: 3px solid var(--burgundy);
+      padding: 9px 16px;
+      border-radius: 6px;
+      font-family: var(--font-display);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .about-open-badge:hover {
+      border-color: var(--burgundy);
+      transform: translateY(-1px);
+    }
+
+    .about-open-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      flex-shrink: 0;
+      animation: pulse-green 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse-green {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(0.85); }
+    }
+
+    /* ---- Bottom Full-Width 3-Card Bento Strip (Old Style Credentials) ---- */
+    .about-credentials-row {
+      margin-top: 40px;
+      display: grid;
+      grid-template-columns: 1.05fr 1.15fr 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .cred-card {
+      border-radius: 12px;
+      padding: 20px 22px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cred-card:hover { transform: translateY(-2px); }
+
+    .cred-card-burgundy {
+      background: var(--burgundy-deep);
+      color: var(--cream-light);
+      box-shadow: 0 12px 28px rgba(77, 6, 8, 0.16);
+    }
+
+    .cred-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .cred-eyebrow {
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #F5B8B9;
+    }
+
+    .cred-eyebrow-dark { color: var(--burgundy); }
+
+    .cred-live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: var(--cream-light);
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .cred-role-title {
+      font-family: var(--font-display);
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--cream-light);
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+
+    .cred-role-company {
+      font-size: 13px;
+      color: rgba(243, 239, 230, 0.82);
+      margin-bottom: 14px;
+    }
+
+    .cred-pills-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .cred-pill-dark {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--cream-light);
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .cred-card-paper {
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-left: 3.5px solid var(--burgundy);
+      box-shadow: 0 8px 22px rgba(27, 25, 24, 0.05);
+    }
+
+    .cred-scope-pill {
+      background: var(--burgundy);
+      color: var(--cream-light);
+      font-family: var(--font-display);
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .about-metrics-split {
+      display: grid;
+      grid-template-columns: 1fr 1px 1fr;
+      align-items: center;
+      gap: 14px;
+      margin: 4px 0 12px;
+    }
+
+    .about-stat-divider {
+      width: 1px;
+      height: 40px;
+      background: var(--rule-strong);
+    }
+
+    .about-big-num {
+      font-family: var(--font-condensed);
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--burgundy);
+      line-height: 1;
+      letter-spacing: 0.3px;
+    }
+
+    .about-stat-sub {
+      font-size: 11.5px;
+      color: var(--ink-soft);
+      font-weight: 600;
+      margin-top: 4px;
+      line-height: 1.35;
+    }
+
+    .cred-lang-footer {
+      border-top: 1px dashed var(--rule);
+      padding-top: 9px;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 4px 8px;
+    }
+
+    .cred-lang-footer strong { color: var(--ink); }
+
+    .cred-card-white {
+      background: #FFFFFF;
+      border: 1px solid var(--rule-strong);
+      box-shadow: 0 8px 22px rgba(27, 25, 24, 0.05);
+      justify-content: center;
+    }
+
+    .edu-timeline-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .edu-kl-crest {
+      width: 58px;
+      height: 48px;
+      object-fit: contain;
+      flex-shrink: 0;
+      background: #FFFFFF;
+      padding: 4px;
+      border-radius: 8px;
+      border: 1px solid var(--rule);
+    }
+
+    .edu-year-pill {
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--burgundy);
+      background: var(--burgundy-tint);
+      border: 1px solid rgba(109, 11, 14, 0.25);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .edu-degree {
+      font-family: var(--font-display);
+      font-size: 13.8px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.3;
+      margin: 4px 0 3px;
+    }
+
+    .edu-school {
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    /* =====================================================================
+       SLIDE 3: WHAT I DO (01-08 SERVICE GRID ON ARCHIVAL PAPER)
+       ===================================================================== */
+    .split-head-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 36px;
+    }
+
+    .split-head-copy {
+      max-width: 440px;
+      font-size: 14px;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    .services-grid-8 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .service-card-ed {
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      padding: 24px 20px 22px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .service-card-ed:hover {
+      transform: translateY(-4px);
+      border-color: var(--burgundy);
+      box-shadow: 0 12px 26px rgba(109, 11, 14, 0.09);
+    }
+
+    .service-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .service-num {
+      font-family: var(--font-condensed);
+      font-size: 40px;
+      font-weight: 800;
+      color: var(--burgundy);
+      line-height: 0.9;
+    }
+
+    .service-title {
+      font-family: var(--font-display);
+      font-size: 13.5px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.2px;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .service-rule {
+      width: 38px;
+      height: 2px;
+      background: var(--burgundy);
+      margin: 8px 0 11px;
+    }
+
+    .service-desc { font-size: 12.6px; color: var(--ink-soft); line-height: 1.56; }
+
+    .utm-chip {
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--burgundy);
+      background: var(--burgundy-tint);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    /* =====================================================================
+       TOOLS & PLATFORMS (ALL 16 OFFICIAL REAL LOGOS ON OPEN CREAM CANVAS)
+       ===================================================================== */
+    .tp-logo-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 36px 24px;
+      max-width: 900px;
+      margin: 40px auto 36px;
+      justify-items: center;
+      align-items: start;
+    }
+
+    .tp-tool-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 11px;
+      transition: transform 0.2s ease;
+    }
+
+    .tp-tool-item:hover { transform: translateY(-4px); }
+
+    .tp-tool-mark {
+      width: 72px;
+      height: 72px;
+      border-radius: 16px;
+      background: var(--paper-card);
+      border: 1px solid var(--rule);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 16px rgba(27, 25, 24, 0.05);
+      transition: border-color 0.2s ease;
+    }
+
+    .tp-tool-item:hover .tp-tool-mark { border-color: var(--burgundy); }
+
+    .tp-tool-mark img {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .tp-tool-mark img.is-round { border-radius: 50%; }
+    .tp-tool-mark img.is-rounded { border-radius: 8px; }
+
+    .tp-tool-name {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .tp-footer-strip {
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding-top: 8px;
+    }
+
+    .tp-footer-highlight {
+      color: var(--ink);
+      font-weight: 800;
+      border-bottom: 2px solid var(--burgundy);
+      padding-bottom: 3px;
+    }
+
+    /* =====================================================================
+       SLIDE 4 & 5: CASE STUDIES
+       ===================================================================== */
+    .case-editorial-sheet {
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-radius: 14px;
+      padding: 44px 42px;
+      margin-bottom: 42px;
+      box-shadow: 0 16px 38px rgba(27, 25, 24, 0.06);
+    }
+
+    .case-top-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 28px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .case-title-col {
+      flex: 1.4;
+      min-width: 0;
+    }
+
+    .case-proj-tag {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      color: var(--burgundy);
+      background: var(--burgundy-tint);
+      border: 1px solid rgba(109, 11, 14, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .case-brand-heading {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 900;
+      color: var(--ink);
+      letter-spacing: -0.04em;
+      line-height: 1.04;
+      margin-bottom: 6px;
+    }
+
+    .case-brand-heading .dot { color: var(--burgundy); }
+
+    .case-brand-sub {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--rule);
+      display: inline-block;
+    }
+
+    .case-brand-summary {
+      font-size: 14px;
+      color: var(--ink-soft);
+      line-height: 1.65;
+      max-width: 610px;
+    }
+
+    .case-badge-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .case-logo-frame {
+      background: #FFFFFF;
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 170px;
+      height: 86px;
+      box-shadow: 0 6px 16px rgba(27, 25, 24, 0.05);
+    }
+
+    .case-logo-frame img { width: 100%; height: 100%; object-fit: cover; }
+
+    .case-niche-chip {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--burgundy);
+      background: var(--burgundy-tint);
+      border: 1px solid rgba(109, 11, 14, 0.32);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .case-overview-label {
+      font-family: var(--font-condensed);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: var(--burgundy);
+      margin-bottom: 4px;
+    }
+
+    .case-overview-goal {
+      font-size: 14px;
+      color: var(--ink-soft);
+      margin-bottom: 18px;
+    }
+
+    .case-lead-underline {
+      border-bottom: 2px solid var(--burgundy);
+      padding-bottom: 1px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .case-overview-grid {
+      background: #FFFFFF;
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 0.85fr 1.15fr;
+      padding: 20px 8px;
+    }
+
+    .case-ov-col {
+      padding: 4px 18px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .case-ov-col:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 8%;
+      height: 84%;
+      width: 1px;
+      background: var(--rule);
+    }
+
+    .case-ov-title {
+      font-family: var(--font-display);
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--ink);
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .case-ov-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12.5px;
+      color: var(--ink-soft);
+      line-height: 1.45;
+    }
+
+    .case-ov-list li {
+      position: relative;
+      padding-left: 12px;
+    }
+
+    .case-ov-list li::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: var(--burgundy);
+      font-weight: 900;
+    }
+
+    .case-platforms-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 10px 12px;
+      max-width: 132px;
+      margin: auto;
+    }
+
+    .platform-icon-tile {
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .case-tier-divider {
+      margin-top: 30px;
+      padding-top: 26px;
+      border-top: 1px dashed var(--rule-strong);
+    }
+
+    .case-tier-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .case-proof-tag {
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--burgundy);
+      background: var(--burgundy-tint);
+      border: 1px solid rgba(109, 11, 14, 0.35);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .case-ads-frame {
+      background: #FFFFFF;
+      border: 1.5px solid var(--ink);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+
+    .case-ads-frame img { width: 100%; height: auto; display: block; }
+
+    .case-branch-block { margin-bottom: 22px; }
+
+    .case-branch-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .case-branch-title {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .case-branch-num {
+      background: var(--burgundy);
+      color: var(--cream-light);
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .case-branch-stats {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--burgundy);
+      background: var(--burgundy-tint);
+      border: 1px solid rgba(109, 11, 14, 0.25);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    .case-kpi-bar {
+      background: #FFFFFF;
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 18px 8px;
+      margin-bottom: 22px;
+    }
+
+    .case-kpi-cell {
+      text-align: center;
+      padding: 4px 12px;
+      position: relative;
+    }
+
+    .case-kpi-cell:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 12%;
+      height: 76%;
+      width: 1px;
+      background: var(--rule);
+    }
+
+    .case-kpi-num {
+      font-family: var(--font-condensed);
+      font-size: clamp(28px, 3vw, 36px);
+      font-weight: 800;
+      color: var(--burgundy);
+      line-height: 1.05;
+      margin-bottom: 4px;
+    }
+
+    .case-kpi-label {
+      font-family: var(--font-display);
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .case-kpi-sub { font-size: 11px; color: var(--ink-dim); margin-top: 2px; }
+
+    .case-insight-title {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--ink);
+      letter-spacing: -0.03em;
+      margin-bottom: 6px;
+    }
+
+    .case-insight-title span { color: var(--burgundy); }
+
+    .case-insight-text {
+      font-size: 13.8px;
+      color: var(--ink-soft);
+      line-height: 1.65;
+      max-width: 900px;
+    }
+
+    .multi-client-wrap { padding: 12px 0 6px; }
+
+    .niche-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .niche-card {
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .niche-card:hover { border-color: var(--burgundy); transform: translateY(-2px); }
+
+    .niche-svg-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1.5px solid var(--burgundy);
+      color: var(--burgundy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .niche-name {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--ink);
+      display: block;
+    }
+
+    .niche-example { font-size: 11.5px; color: var(--ink-muted); }
+
+    /* =====================================================================
+       THE PROCESS BEHIND BRAND GROWTH
+       ===================================================================== */
+    .bg-zigzag-list { display: flex; flex-direction: column; gap: 44px; }
+
+    .bg-zigzag-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 40px;
+      align-items: center;
+    }
+
+    .bg-zigzag-row.is-flipped .bg-visual-stage { order: 2; }
+    .bg-zigzag-row.is-flipped .bg-copy-col { order: 1; }
+
+    .bg-visual-stage {
+      background: var(--paper-deep);
+      border: 1px solid var(--rule-strong);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 10px 26px rgba(27, 25, 24, 0.05);
+    }
+
+    .bg-stage-top-row {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 12px;
+    }
+
+    .bg-ui-card {
+      background: #FFFFFF;
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      padding: 13px 14px;
+    }
+
+    .bg-ui-step-pill {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--cream-light);
+      background: var(--burgundy);
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 7px;
+    }
+
+    .bg-ui-card-title {
+      font-family: var(--font-display);
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .bg-ui-mini-line {
+      font-size: 11px;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 3.5px 0;
+      border-bottom: 1px dashed var(--rule);
+    }
+
+    .bg-ui-mini-line:last-child { border-bottom: none; }
+
+    .bg-tag-ok {
+      font-family: var(--font-display);
+      font-size: 9.5px;
+      font-weight: 800;
+      color: #15803D;
+      background: #ECFDF5;
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .bg-tag-red {
+      font-family: var(--font-display);
+      font-size: 9.5px;
+      font-weight: 800;
+      color: var(--burgundy);
+      background: var(--burgundy-tint);
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .bg-score-row { display: flex; align-items: center; gap: 12px; margin-top: 4px; }
+
+    .bg-score-ring {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 3.5px solid var(--burgundy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 900;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+
+    .bg-copy-step {
+      font-family: var(--font-hand);
+      font-size: 26px;
+      font-weight: 600;
+      color: var(--burgundy);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .bg-copy-heading {
+      font-family: var(--font-condensed);
+      font-size: clamp(28px, 3.2vw, 36px);
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: 0.01em;
+      line-height: 1.05;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .bg-copy-lines {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.5;
+      margin-bottom: 10px;
+    }
+
+    .bg-copy-sub { font-size: 13.5px; color: var(--ink-muted); line-height: 1.62; }
+
+    /* =====================================================================
+       PERFORMANCE MARKETING FULL-BLEED DARK BURGUNDY FEATURE BAND
+       ===================================================================== */
+    .pm-hero-block { text-align: center; max-width: 820px; margin: 0 auto 30px; }
+
+    .pm-title {
+      font-family: var(--font-condensed);
+      font-size: clamp(40px, 6vw, 66px);
+      font-weight: 800;
+      color: var(--cream-light);
+      letter-spacing: 0.02em;
+      line-height: 0.96;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .pm-subhead {
+      font-family: var(--font-hand);
+      font-size: clamp(26px, 3.5vw, 38px);
+      font-weight: 600;
+      color: #F5B8B9;
+      margin-bottom: 16px;
+    }
+
+    .pm-thesis {
+      font-size: 15px;
+      color: rgba(243, 239, 230, 0.85);
+      line-height: 1.68;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .pm-tools-dock {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 11px;
+      margin-top: 28px;
+    }
+
+    .pm-tool-tile {
+      width: 92px;
+      background: var(--cream-light);
+      border-radius: 12px;
+      padding: 12px 6px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 7px;
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.25);
+      transition: transform 0.2s ease;
+    }
+
+    .pm-tool-tile:hover { transform: translateY(-3px); }
+    .pm-tool-tile img { width: 30px; height: 30px; object-fit: contain; }
+
+    .pm-tool-name {
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    /* =====================================================================
+       THE BREAKDOWN & STRATEGY / WORKFLOW
+       ===================================================================== */
+    .teardown-header { text-align: center; max-width: 740px; margin: 0 auto 36px; }
+
+    .teardown-tag {
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--burgundy);
+      background: var(--burgundy-tint);
+      border: 1px solid rgba(109, 11, 14, 0.28);
+      padding: 5px 14px;
+      border-radius: 999px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .aud-sub { font-size: 14.5px; color: var(--ink-soft); line-height: 1.65; margin-top: 10px; }
+
+    .teardown-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    .teardown-card {
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-radius: 12px;
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .teardown-card:hover { transform: translateY(-3px); border-color: var(--burgundy); }
+
+    .aud-stage-pill {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .aud-stage-1 { background: #FFFFFF; color: var(--ink); border: 1px solid var(--rule-strong); }
+    .aud-stage-2 { background: var(--burgundy-tint); color: var(--burgundy); border: 1px solid rgba(109, 11, 14, 0.35); }
+    .aud-stage-3 { background: #ECFDF5; color: #15803D; border: 1px solid rgba(22, 163, 74, 0.35); }
+
+    .aud-card-title {
+      font-family: var(--font-display);
+      font-size: 16.5px;
+      font-weight: 900;
+      color: var(--ink);
+      line-height: 1.25;
+      margin-bottom: 9px;
+    }
+
+    .aud-card-desc { font-size: 13.2px; color: var(--ink-soft); line-height: 1.6; }
+
+    .aud-points-box {
+      background: #FFFFFF;
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      padding: 11px 13px;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .aud-summary-strip {
+      background: var(--burgundy-deep);
+      color: var(--cream-light);
+      border-radius: 10px;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 56px;
+    }
+
+    .aud-flow-node span { color: #F5B8B9; }
+    .aud-flow-arrow { color: #F5B8B9; font-weight: 900; }
+
+    .csf-statement {
+      font-size: clamp(15px, 1.8vw, 18px);
+      font-weight: 500;
+      color: var(--ink-soft);
+      line-height: 1.65;
+      margin: 10px 0 24px;
+      max-width: 920px;
+    }
+
+    .csf-stage-bar {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+
+    .csf-stage-card {
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+
+    .csf-stage-num {
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--burgundy);
+      margin-bottom: 4px;
+    }
+
+    .csf-stage-name {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 900;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+
+    .csf-stage-desc { font-size: 12.5px; color: var(--ink-muted); line-height: 1.52; }
+
+    .wf-phases-list { display: flex; flex-direction: column; margin-top: 16px; }
+
+    .wf-phase-row {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      padding: 22px 0;
+      border-top: 1px solid var(--rule);
+    }
+
+    .wf-phase-row:last-child { border-bottom: 1px solid var(--rule); }
+
+    .wf-phase-circle {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: var(--burgundy-deep);
+      color: var(--cream-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-condensed);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      flex-shrink: 0;
+      box-shadow: 0 8px 18px rgba(77, 6, 8, 0.16);
+    }
+
+    .wf-phase-title {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+
+    .wf-phase-desc { font-size: 13.8px; color: var(--ink-soft); line-height: 1.58; margin-bottom: 6px; }
+
+    .wf-phase-deliverables {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--burgundy);
+    }
+
+    /* =====================================================================
+       HOW I WORK VERTICAL FLOWCHART
+       ===================================================================== */
+    .flowchart-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .fc-step {
+      width: 100%;
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-radius: 12px;
+      padding: 24px 28px;
+      box-shadow: 0 10px 26px rgba(27, 25, 24, 0.06);
+      position: relative;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .fc-step:hover { transform: translateY(-2px); border-color: var(--burgundy); }
+
+    .fc-step-eyebrow { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+
+    .fc-step-num {
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      color: var(--cream-light);
+      background: var(--burgundy);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .fc-step-label {
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--ink);
+      background: var(--paper-deep);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .fc-step-title {
+      font-family: var(--font-display);
+      font-size: 17.5px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .fc-step-desc { font-size: 13.5px; color: var(--ink-soft); line-height: 1.62; }
+
+    .fc-step-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 13px;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--burgundy);
+      background: var(--burgundy-tint);
+      border: 1px solid rgba(109, 11, 14, 0.25);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .fc-arrow { display: flex; flex-direction: column; align-items: center; }
+    .fc-arrow-line { width: 1.5px; height: 28px; background: var(--burgundy); }
+    .fc-arrow-head {
+      width: 0; height: 0;
+      border-left: 5px solid transparent;
+      border-right: 5px solid transparent;
+      border-top: 8px solid var(--burgundy);
+    }
+
+    .fc-fork-wrap { width: 100%; display: flex; flex-direction: column; align-items: center; }
+
+    .fc-fork-header-node {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-radius: 10px;
+      padding: 13px 28px;
+      box-shadow: 0 8px 20px rgba(27, 25, 24, 0.06);
+    }
+
+    .fc-fork-header-title { font-family: var(--font-display); font-size: 15px; font-weight: 800; color: var(--ink); }
+
+    .fc-desktop-split { width: 100%; position: relative; }
+    .fc-trunk-stem { width: 1.5px; height: 22px; background: var(--burgundy); margin: 0 auto; }
+    .fc-split-branches { position: relative; width: 100%; height: 34px; }
+    .fc-split-hbar { position: absolute; top: 0; left: calc(25% - 6px); right: calc(25% - 6px); height: 1.5px; background: var(--burgundy); }
+    .fc-split-drop-left, .fc-split-drop-right { position: absolute; top: 0; width: 10px; display: flex; flex-direction: column; align-items: center; }
+    .fc-split-drop-left { left: calc(25% - 11px); }
+    .fc-split-drop-right { right: calc(25% - 11px); }
+    .fc-split-drop-stem { width: 1.5px; height: 25px; background: var(--burgundy); }
+
+    .fc-fork-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; width: 100%; }
+
+    .fc-fork-card {
+      background: var(--paper-card);
+      border: 1px solid var(--rule-strong);
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 10px 24px rgba(27, 25, 24, 0.06);
+    }
+
+    .fc-fork-tag {
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--cream-light);
+      background: var(--burgundy);
+      padding: 2px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.5px;
+      display: inline-block;
+      margin-bottom: 9px;
+    }
+
+    .fc-fork-tag-ink { background: var(--ink); }
+
+    .fc-fork-card-title { font-family: var(--font-display); font-size: 15px; font-weight: 800; color: var(--ink); margin-bottom: 6px; }
+    .fc-fork-card-desc { font-size: 13px; color: var(--ink-soft); line-height: 1.58; margin-bottom: 12px; }
+
+    .fc-fork-handoff {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      border-radius: 999px;
+      padding: 4px 11px;
+      color: var(--burgundy);
+      background: var(--burgundy-tint);
+      border: 1px solid rgba(109, 11, 14, 0.25);
+    }
+
+    .fc-merge-connector { position: relative; width: 100%; height: 60px; }
+    .fc-merge-leg-left, .fc-merge-leg-right { position: absolute; top: 0; width: 1.5px; height: 26px; background: var(--burgundy); }
+    .fc-merge-leg-left { left: calc(25% - 6px); }
+    .fc-merge-leg-right { right: calc(25% - 6px); }
+    .fc-merge-hbar { position: absolute; top: 24px; left: calc(25% - 6px); right: calc(25% - 6px); height: 1.5px; background: var(--burgundy); }
+    .fc-merge-out { position: absolute; top: 26px; left: calc(50% - 5px); width: 10px; display: flex; flex-direction: column; align-items: center; }
+    .fc-merge-out-stem { width: 1.5px; height: 25px; background: var(--burgundy); }
+
+    .fc-mobile-arrow { display: none; }
+
+    .fc-test-split { display: flex; gap: 14px; margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--rule); }
+    .fc-test-chip { flex: 1; padding: 13px 15px; border-radius: 8px; border: 1px solid; }
+    .fc-test-chip-kill { background: rgba(153, 27, 27, 0.06); border-color: rgba(153, 27, 27, 0.35); color: #7F1D1D; }
+    .fc-test-chip-win { background: rgba(21, 128, 61, 0.06); border-color: rgba(21, 128, 61, 0.35); color: #14532D; }
+    .fc-test-chip-title { font-family: var(--font-display); font-size: 13px; font-weight: 800; margin-bottom: 2px; }
+    .fc-test-chip-desc { font-size: 11.5px; opacity: 0.9; }
+    .fc-test-vs { display: flex; align-items: center; font-weight: 800; color: var(--burgundy); }
+
+    .fc-diag-block {
+      width: 100%;
+      background: var(--burgundy-deep);
+      color: var(--cream-light);
+      border-radius: 14px;
+      padding: 34px 36px;
+      box-shadow: 0 20px 44px rgba(77, 6, 8, 0.22);
+    }
+
+    .fc-diag-eyebrow { font-family: var(--font-display); font-size: 10.5px; font-weight: 800; letter-spacing: 1.2px; color: #F5B8B9; margin-bottom: 6px; }
+    .fc-diag-title { font-family: var(--font-condensed); font-size: 32px; font-weight: 800; text-transform: uppercase; color: var(--cream-light); margin-bottom: 6px; line-height: 1.05; }
+    .fc-diag-sub { font-size: 13.5px; color: rgba(243, 239, 230, 0.8); margin-bottom: 24px; line-height: 1.6; }
+    .fc-diag-tools { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 24px; }
+    .fc-diag-tool-card { background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(243, 239, 230, 0.16); border-radius: 10px; padding: 16px; }
+    .fc-diag-tool-num { font-family: var(--font-condensed); font-size: 28px; font-weight: 800; color: #F5B8B9; line-height: 1; margin-bottom: 4px; }
+    .fc-diag-tool-name { font-family: var(--font-display); font-size: 13.5px; font-weight: 800; color: var(--cream-light); margin-bottom: 6px; }
+    .fc-diag-tool-desc { font-size: 12px; color: rgba(243, 239, 230, 0.78); line-height: 1.5; margin-bottom: 10px; }
+    .fc-diag-kpi { font-family: var(--font-display); font-size: 10.5px; font-weight: 700; color: var(--cream-light); background: rgba(255, 255, 255, 0.12); padding: 3px 8px; border-radius: 4px; display: inline-block; }
+
+    .fc-diag-outcome {
+      border-top: 1px solid rgba(243, 239, 230, 0.18);
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+    }
+
+    .fc-diag-outcome-badge {
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      color: #86EFAC;
+      background: rgba(34, 197, 94, 0.16);
+      border: 1px solid rgba(134, 239, 172, 0.4);
+      padding: 3px 12px;
+      border-radius: 999px;
+    }
+
+    .fc-diag-outcome-text { font-family: var(--font-display); font-size: 15px; color: var(--cream-light); }
+    .fc-diag-manifesto { font-family: var(--font-hand); font-size: 26px; font-weight: 600; color: #F5B8B9; }
+
+    /* =====================================================================
+       FINAL CLOSING SPREAD: TORN BURGUNDY FINALE + TACTILE CONTACT CARD
+       ===================================================================== */
+    .contact-closing-band {
+      background: linear-gradient(160deg, var(--burgundy-deep) 0%, #340305 100%);
+      color: var(--cream-light);
+      padding: 88px 0 36px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-closing-band .torn-edge-top {
+      position: absolute;
+      top: -1px;
+      left: 0;
+      width: 100%;
+      height: 36px;
+      display: block;
+      pointer-events: none;
+    }
+
+    .ec-split {
+      display: grid;
+      grid-template-columns: 1.04fr 0.96fr;
+      gap: 54px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .ec-avail-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--cream-light);
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(243, 239, 230, 0.24);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    .ec-thank-heading {
+      font-family: var(--font-condensed);
+      font-size: clamp(56px, 8.2vw, 94px);
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      line-height: 0.88;
+      color: var(--cream-light);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .ec-script-sub {
+      font-family: var(--font-hand);
+      font-size: clamp(27px, 3.6vw, 40px);
+      font-weight: 600;
+      color: #F5B8B9;
+      line-height: 1.08;
+      display: block;
+      margin-bottom: 22px;
+    }
+
+    .ec-body-copy {
+      font-size: 15px;
+      color: rgba(243, 239, 230, 0.86);
+      line-height: 1.72;
+      max-width: 460px;
+      margin-bottom: 24px;
+    }
+
+    /* Compact 3-Metric Trust Strip */
+    .ec-proof-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      max-width: 460px;
+      margin-bottom: 28px;
+    }
+
+    .ec-proof-cell {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(243, 239, 230, 0.16);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+
+    .ec-proof-num {
+      font-family: var(--font-condensed);
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--cream-light);
+      line-height: 1.05;
+    }
+
+    .ec-proof-lbl {
+      font-size: 11px;
+      color: rgba(243, 239, 230, 0.72);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    /* Primary CTA Action Row: Resume Download + WhatsApp */
+    .ec-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .ec-btn-resume {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--cream-light);
+      color: var(--burgundy-deep);
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .ec-btn-resume:hover {
+      background: #FFFFFF;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .ec-btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1.5px solid rgba(243, 239, 230, 0.45);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--cream-light);
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 999px;
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+    }
+
+    .ec-btn-whatsapp:hover {
+      border-color: var(--cream-light);
+      background: rgba(255, 255, 255, 0.14);
+      transform: translateY(-2px);
+    }
+
+    /* Right Column: Tactile Cream Archival Contact Card with Binder Clip */
+    .ec-contact-card {
+      background: var(--paper-card);
+      color: var(--ink);
+      border-radius: 10px;
+      padding: 34px 28px 22px;
+      box-shadow: 0 26px 56px rgba(0, 0, 0, 0.35), 0 4px 12px rgba(0, 0, 0, 0.15);
+      position: relative;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      margin-top: 14px;
+    }
+
+    .ec-card-clip-svg {
+      position: absolute;
+      top: -25px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 44px;
+      height: 44px;
+      filter: drop-shadow(0 5px 6px rgba(0, 0, 0, 0.3));
+      pointer-events: none;
+    }
+
+    .ec-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 14px;
+      border-bottom: 1.5px solid var(--burgundy);
+      margin-bottom: 4px;
+    }
+
+    .ec-git-heading {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--burgundy);
+    }
+
+    .ec-reply-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-display);
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      background: var(--paper);
+      border: 1px solid var(--rule-strong);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .ec-contact-rows { display: flex; flex-direction: column; }
+
+    .ec-contact-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 4px;
+      border-bottom: 1px solid var(--rule);
+      transition: background 0.18s ease, padding-left 0.18s ease;
+    }
+
+    .ec-contact-row:hover {
+      background: rgba(109, 11, 14, 0.035);
+      padding-left: 8px;
+    }
+
+    .ec-circle-svg-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1.5px solid var(--burgundy);
+      background: #FFFFFF;
+      color: var(--burgundy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .ec-contact-row:hover .ec-circle-svg-icon { background: var(--burgundy); color: var(--cream-light); }
+
+    .ec-row-info { flex: 1; min-width: 0; }
+    .ec-row-label {
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      line-height: 1.2;
+      margin-bottom: 2px;
+    }
+
+    .ec-row-handle {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: rgba(27, 25, 24, 0.32);
+      word-break: break-word;
+    }
+
+    .ec-contact-row:hover .ec-row-handle { color: var(--burgundy); }
+    .ec-row-arrow { font-size: 15px; color: var(--burgundy); font-weight: 700; transition: transform 0.2s ease; flex-shrink: 0; }
+    .ec-contact-row:hover .ec-row-arrow { transform: translate(3px, -3px); }
+
+    /* Dedicated Copy Email Button on Email Row */
+    .ec-email-row { gap: 10px; }
+    .ec-email-main {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .ec-copy-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--paper);
+      border: 1px solid var(--rule-strong);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+    }
+
+    .ec-copy-btn:hover {
+      background: var(--burgundy);
+      border-color: var(--burgundy);
+      color: var(--cream-light);
+      transform: translateY(-1px);
+    }
+
+    .ec-copy-btn.is-copied {
+      background: #15803d;
+      border-color: #15803d;
+      color: #FFFFFF;
+    }
+
+    .ec-card-footer {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--rule-strong);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
+
+    .ec-avail-role {
+      font-family: var(--font-condensed);
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      color: var(--burgundy);
+      line-height: 1;
+    }
+
+    .ec-avail-sub {
+      font-family: var(--font-display);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    /* Bottom Footer Strip inside Closing Band */
+    .ec-bottom-bar {
+      margin-top: 52px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(243, 239, 230, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      font-size: 12px;
+      color: rgba(243, 239, 230, 0.7);
+      position: relative;
+      z-index: 2;
+    }
+
+    .ec-bottom-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+    }
+
+    .ec-bottom-links a { color: rgba(243, 239, 230, 0.78); transition: color 0.18s ease; }
+    .ec-bottom-links a:hover { color: #FFFFFF; }
+
+    /* =====================================================================
+       RESPONSIVE BREAKPOINTS (DESKTOP + TABLET + 390PX MOBILE ZERO-OVERFLOW)
+       ===================================================================== */
+    @media (max-width: 1024px) {
+      .services-grid-8 { grid-template-columns: repeat(2, 1fr); }
+      .about-editorial-grid { grid-template-columns: 280px 1fr; gap: 38px; }
+    }
+
+    @media (max-width: 900px) {
+      .nav-index-links { display: none; }
+      .about-editorial-grid { grid-template-columns: 1fr; gap: 32px; }
+      .about-credentials-row { grid-template-columns: 1fr; gap: 14px; margin-top: 30px; }
+      .polaroid-frame { transform: rotate(-1deg); max-width: 320px; }
+      .hero-flatlay-stage { grid-template-columns: 1fr; max-width: 440px; }
+      .flatlay-left, .flatlay-right, .flatlay-center-card { transform: none; }
+      .hero-kpi-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      .hero-kpi-cell { border-right: none; }
+      .case-editorial-sheet { padding: 28px 20px; }
+      .case-overview-grid { grid-template-columns: repeat(2, 1fr); gap: 16px 0; }
+      .case-ov-col::after { display: none; }
+      .case-kpi-bar { grid-template-columns: repeat(2, 1fr); gap: 14px 0; }
+      .case-kpi-cell::after { display: none; }
+      .bg-zigzag-row { grid-template-columns: 1fr; gap: 24px; }
+      .bg-zigzag-row.is-flipped .bg-visual-stage { order: 1; }
+      .bg-zigzag-row.is-flipped .bg-copy-col { order: 2; }
+      .teardown-grid, .csf-stage-bar { grid-template-columns: 1fr; }
+      .wf-phase-row { flex-direction: column; align-items: flex-start; gap: 16px; }
+      .wf-phase-circle { width: 80px; height: 80px; font-size: 16px; }
+      .tp-logo-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 10px; }
+      .ec-split { grid-template-columns: 1fr; gap: 44px 0; }
+    }
+
+    @media (max-width: 680px) {
+      .container { padding: 0 18px; }
+      .ed-section { padding: 52px 0; }
+      .about-left-rail { justify-content: center; }
+      .polaroid-frame { transform: none; max-width: 300px; }
+      .nav-brand { font-size: 14.5px; }
+      .nav-cta-link { font-size: 10px; padding: 7px 12px; }
+      .hero-avail-badge { font-size: 9.5px; padding: 6px 14px; flex-wrap: nowrap; text-align: center; line-height: 1.35; }
+      .hero-giant-title { font-size: clamp(52px, 15.5vw, 84px); }
+      .hero-script-overlay { font-size: clamp(26px, 7vw, 38px); padding-right: 0; text-align: center; }
+      .hero-flatlay-stage { max-width: 100%; margin: 30px auto 38px; gap: 20px; }
+      .flatlay-note-card { padding: 20px 18px; }
+      .flatlay-center-card { padding: 30px 18px 24px; }
+      .center-card-stat { font-size: clamp(32px, 9.5vw, 44px); }
+      .cred-card { padding: 18px 16px; }
+      .about-metrics-split { grid-template-columns: 1fr; gap: 12px; }
+      .about-stat-divider { width: 100%; height: 1px; }
+      .services-grid-8 { grid-template-columns: 1fr; }
+      .tp-logo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .case-editorial-sheet { padding: 22px 16px; }
+      .case-overview-grid { grid-template-columns: 1fr; padding: 14px 12px; }
+      .case-ov-col { padding: 10px 6px; border-bottom: 1px solid var(--rule); }
+      .case-ov-col:last-child { border-bottom: none; }
+      .case-badge-col { align-items: flex-start; }
+      .niche-grid { grid-template-columns: 1fr; }
+      .fc-desktop-split, .fc-merge-connector { display: none; }
+      .fc-mobile-arrow { display: flex; }
+      .fc-fork-cards { grid-template-columns: 1fr; gap: 0; }
+      .fc-diag-tools { grid-template-columns: 1fr; }
+      .fc-test-split { flex-direction: column; }
+      .fc-test-vs { display: none; }
+      .fc-diag-block { padding: 24px 18px; }
+      .bg-stage-top-row { grid-template-columns: 1fr; }
+      .contact-closing-band { padding: 72px 0 32px; }
+      .ec-proof-strip { gap: 8px; }
+      .ec-proof-cell { padding: 9px 10px; }
+      .ec-proof-num { font-size: 21px; }
+      .ec-contact-card { padding: 30px 18px 20px; }
+      .ec-email-row { flex-wrap: wrap; gap: 10px; }
+      .ec-btn-resume, .ec-btn-whatsapp { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Editorial Index Navigation -->
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand">
+        Om Prathik Kaspa<span class="dot">.</span>
+      </a>
+
+      <ul class="nav-index-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">What I Do</a></li>
+        <li><a href="#skills">Tools &amp; Stack</a></li>
+        <li><a href="#cases">Case Studies</a></li>
+        <li><a href="#brand-growth">The Process</a></li>
+        <li><a href="#funnel">How I Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta-link">
+        Open for Freelance &#8599;
+      </a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       SLIDE 1: OPENING HERO
+       ===================================================================== -->
+  <section id="top" class="hero-section">
+    <div class="container">
+      <a href="#contact" class="hero-avail-badge">
+        <span class="live-dot"></span>
+        Open for Freelance Projects Worldwide &bull; AU &middot; US &middot; UK &middot; IN &#8599;
+      </a>
+
+      <div>
+        <div class="hero-wordmark-lockup">
+          <h1 class="hero-giant-title">portfolio</h1>
+          <span class="hero-script-overlay">performance marketer</span>
+        </div>
+      </div>
+
+      <div class="hero-tagline-row">
+        <div class="hero-owner-name">Om Prathik Kaspa</div>
+        <div class="hero-quote-line">&#8220;A creative mind learned how to work with data.&#8221;</div>
+      </div>
+
+      <!-- Bespoke Tactile Desk Flat-Lay Showcase -->
+      <div class="hero-flatlay-stage">
+
+        <!-- Tilted Left Proof Note -->
+        <div class="flatlay-note-wrap">
+          <div class="flatlay-note-card flatlay-left">
+            <div class="flatlay-metric">$60K+</div>
+            <div class="flatlay-label">Managed Ad Spend</div>
+            <p class="flatlay-desc">Operated independently across 10+ client Meta Ads accounts in Australia &amp; India.</p>
+          </div>
+          <div class="flatlay-cursive-callout">
+            <svg width="24" height="20" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M4 16 Q10 4 20 6"/>
+              <path d="M16 2 L20 6 L15 9"/>
+            </svg>
+            real client budgets
+          </div>
+        </div>
+
+        <!-- Center Focal Proof Card with Metal Binder Clip -->
+        <div class="flatlay-center-card">
+          <svg class="binder-clip-svg" viewBox="0 0 48 48" fill="none">
+            <path d="M17 16 C17 7, 31 7, 31 16" stroke="#A8A29E" stroke-width="2.2" fill="none"/>
+            <path d="M19 16 C19 9, 29 9, 29 16" stroke="#78716C" stroke-width="1.5" fill="none"/>
+            <path d="M10 18 L38 18 L41 34 L7 34 Z" fill="#1C1917" stroke="#0C0A09" stroke-width="1.5"/>
+            <rect x="13" y="21" width="22" height="2.5" rx="1.2" fill="#44403C"/>
+          </svg>
+          <div class="center-card-kicker">VERIFIED PERFORMANCE RECORD</div>
+          <div class="center-card-stat">12.90x Peak ROAS</div>
+          <span class="center-card-sub">Meta Ads &bull; Elementor &bull; GTM CAPI</span>
+          <p class="center-card-copy">
+            Full-funnel paid acquisition, Elementor landing pages, server-side conversion tracking, and Clarity CRO audits built as one unified system.
+          </p>
+          <div class="center-card-actions">
+            <a href="#cases" class="btn-cream-solid">View Case Studies &#8595;</a>
+            <a href="#contact" class="btn-cream-ghost">Get in Touch &#8599;</a>
+          </div>
+        </div>
+
+        <!-- Tilted Right Proof Note -->
+        <div class="flatlay-note-wrap">
+          <div class="flatlay-note-card flatlay-right">
+            <div class="flatlay-metric">&#8377;86.54</div>
+            <div class="flatlay-label">Best Website CPL</div>
+            <p class="flatlay-desc">Over 55% below &#8377;350 benchmark across 3 independent school accounts &amp; 7.65M+ reach.</p>
+          </div>
+          <div class="flatlay-cursive-callout">
+            <svg width="24" height="20" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M20 16 Q14 4 4 6"/>
+              <path d="M8 2 L4 6 L9 9"/>
+            </svg>
+            server-side tracked
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Full-Bleed Dark Burgundy Torn-Paper KPI Band -->
+    <div class="torn-band">
+      <svg class="torn-edge torn-edge-top" viewBox="0 0 1440 36" preserveAspectRatio="none">
+        <path fill="#ECE8DF" d="M0,0 L1440,0 L1440,14 L1412,18 L1384,11 L1352,20 L1319,14 L1288,24 L1254,15 L1220,21 L1185,12 L1148,19 L1112,14 L1076,25 L1038,16 L1002,22 L964,13 L928,19 L890,11 L852,23 L814,15 L776,20 L740,12 L702,22 L664,16 L628,24 L590,14 L554,19 L516,12 L478,21 L440,15 L402,23 L364,13 L326,20 L288,12 L250,22 L212,16 L174,23 L136,13 L98,19 L62,12 L26,21 L0,16 Z"/>
+      </svg>
+
+      <div class="container">
+        <div class="hero-kpi-grid">
+          <div class="hero-kpi-cell">
+            <div class="hero-kpi-val">$60K+</div>
+            <div class="hero-kpi-lbl">Managed Ad Spend</div>
+          </div>
+          <div class="hero-kpi-cell">
+            <div class="hero-kpi-val">10+</div>
+            <div class="hero-kpi-lbl">Clients Managed</div>
+          </div>
+          <div class="hero-kpi-cell">
+            <div class="hero-kpi-val">6</div>
+            <div class="hero-kpi-lbl">Australian Clients</div>
+          </div>
+          <div class="hero-kpi-cell">
+            <div class="hero-kpi-val">CRO</div>
+            <div class="hero-kpi-lbl">Full-Funnel Audits</div>
+          </div>
+          <div class="hero-kpi-cell">
+            <div class="hero-kpi-val">CAPI + GTM</div>
+            <div class="hero-kpi-lbl">Server-Side Tracking</div>
+          </div>
+        </div>
+      </div>
+
+      <svg class="torn-edge torn-edge-bottom" viewBox="0 0 1440 36" preserveAspectRatio="none">
+        <path fill="#ECE8DF" d="M0,36 L1440,36 L1440,16 L1408,22 L1372,14 L1336,24 L1300,15 L1264,21 L1228,12 L1192,20 L1156,15 L1120,23 L1084,13 L1048,21 L1012,14 L976,22 L940,12 L904,19 L868,14 L832,24 L796,16 L760,21 L724,13 L688,20 L652,15 L616,23 L580,14 L544,21 L508,13 L472,22 L436,15 L400,24 L364,14 L328,20 L292,13 L256,22 L220,16 L184,23 L148,14 L112,21 L76,13 L40,22 L0,17 Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       SLIDE 2: EDITORIAL ABOUT — POLAROID STICKER + CLEAN BIO + BENTO ROW
+       ===================================================================== -->
+  <section id="about" class="ed-section">
+    <div class="container">
+
+      <!-- Top Split Row: Polaroid Sticker (with Quick Links inside) + Story Bio -->
+      <div class="about-editorial-grid">
+
+        <!-- Left Rail: Polaroid Picture Sticker + Quick Links Integrated Inside -->
+        <div class="about-left-rail">
+          <div class="polaroid-frame">
+            <svg class="polaroid-clip-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M17 16 C17 7, 31 7, 31 16" stroke="#A8A29E" stroke-width="2.2" fill="none"/>
+              <path d="M19 16 C19 9, 29 9, 29 16" stroke="#78716C" stroke-width="1.5" fill="none"/>
+              <path d="M10 18 L38 18 L41 34 L7 34 Z" fill="#1C1917" stroke="#0C0A09" stroke-width="1.5"/>
+              <rect x="13" y="21" width="22" height="2.5" rx="1.2" fill="#44403C"/>
+            </svg>
+
+            <div class="polaroid-inner">
+              <!-- Replace the OP monogram block below with your portrait <img src="..." class="polaroid-photo" alt="Om Prathik Kaspa"> when adding your photo -->
+              <div class="polaroid-monogram">OP</div>
+              <div class="polaroid-role">Performance<br>Marketer</div>
+              <div class="polaroid-agency">Triva Digitals &bull; Hyderabad</div>
+            </div>
+
+            <div class="polaroid-caption">Om Prathik Kaspa</div>
+
+            <!-- Clickable Quick Links integrated cleanly inside the sticker -->
+            <div class="polaroid-links">
+              <a href="https://wa.me/919966377325?text=Hi%20Om,%20saw%20your%20portfolio%20and%20wanted%20to%20discuss%20a%20freelance%20project." target="_blank" rel="noopener noreferrer" class="polaroid-link-item">
+                <span class="polaroid-link-icon">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                </span>
+                <span class="polaroid-link-text">WhatsApp &bull; +91 9966377325</span>
+              </a>
+
+              <a href="tel:+919966377325" class="polaroid-link-item">
+                <span class="polaroid-link-icon">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.85a16 16 0 0 0 6.1 6.1l.95-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <span class="polaroid-link-text">+91 99663 77325</span>
+              </a>
+
+              <a href="mailto:omkaspa9505@gmail.com?subject=Freelance%20Performance%20Marketing%20Inquiry" class="polaroid-link-item">
+                <span class="polaroid-link-icon">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <span class="polaroid-link-text">omkaspa9505@gmail.com</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/om-kaspa-a146352a0/" target="_blank" rel="noopener noreferrer" class="polaroid-link-item">
+                <span class="polaroid-link-icon" style="font-size:10.5px; font-weight:900; font-family:var(--font-display);">in</span>
+                <span class="polaroid-link-text">linkedin.com/in/om-kaspa-a146352a0</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Spread: Clean, Clear Old-Style About Story -->
+        <div class="about-bio-copy">
+          <div class="about-kicker">01 &bull; Profile &amp; Track Record</div>
+          <h2 class="about-hello-headline">HELLO! I AM OM PRATHIK!</h2>
+          <div class="about-quote-box">&#8220;A creative mind learned how to work with data.&#8221;</div>
+
+          <p>
+            I&#8217;m a Performance Marketer based in Hyderabad, India, with hands-on experience managing Meta Ads campaigns for Australian and Indian businesses. Currently working as a Performance Marketer (Meta Ads) at <strong>Triva Digitals Agency</strong>, I independently operate <span class="ed-burgundy-underline">10+ advertising accounts</span> across <em>E-Commerce, Real Estate, Education, Travel &amp; Tourism, Sports &amp; Fitness</em>, and more.
+          </p>
+          <p>
+            My approach is rooted in <span class="ed-burgundy-highlight">full-funnel optimization</span>. Rather than chasing reach and impressions alone, I treat advertising as a complete connected journey&#8212;from paid click to on-site conversion&#8212;diagnosing conversion friction via <strong>DATA</strong> so every dollar translates into qualified leads and profitable sales.
+          </p>
+          <p>
+            <strong>The capability of a whole agency, executed by one dedicated partner:</strong> Rather than forcing clients to juggle disconnected media buyers, tracking developers, and CRO analysts, I execute the <em>entire growth engine solo</em>&#8212;scaling Meta Ads, building conversion landing pages in <strong>Elementor (WordPress)</strong>, wiring server-side tracking via <strong>GTM Pixel &amp; CAPI</strong>, and auditing UX friction in <strong>Microsoft Clarity</strong>.
+          </p>
+
+          <a href="#contact" class="about-open-badge">
+            <span class="about-open-dot"></span>
+            Open for Freelance Projects Worldwide &bull; AU &middot; US &middot; UK &middot; IN &#8599;
+          </a>
+        </div>
+
+      </div><!-- /about-editorial-grid -->
+
+      <!-- Bottom Full-Width 3-Card Bento Credential Strip (Old-Style Cards, Spacious & Clear) -->
+      <div class="about-credentials-row">
+
+        <!-- Card 1: Current Agency Role -->
+        <div class="cred-card cred-card-burgundy">
+          <div>
+            <div class="cred-top-row">
+              <div class="cred-eyebrow">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+                CURRENT ROLE
+              </div>
+              <div class="cred-live-badge"><span class="live-dot"></span> ACTIVE SEAT</div>
+            </div>
+            <div class="cred-role-title">Performance Marketer (Meta Ads)</div>
+            <div class="cred-role-company">Triva Digitals Agency &bull; Hyderabad, India</div>
+          </div>
+          <div class="cred-pills-row">
+            <span class="cred-pill-dark">Aug 2026 &#8211; Present</span>
+            <span class="cred-pill-dark">10+ Accounts</span>
+            <span class="cred-pill-dark">6 AU + 4 IN</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Client Base, Markets & Languages -->
+        <div class="cred-card cred-card-paper">
+          <div>
+            <div class="cred-top-row">
+              <div class="cred-eyebrow cred-eyebrow-dark">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                CLIENT BASE &amp; MARKETS
+              </div>
+              <span class="cred-scope-pill">10+ ACCOUNTS</span>
+            </div>
+            <div class="about-metrics-split">
+              <div>
+                <div class="about-big-num">6 AU + 4 IN</div>
+                <div class="about-stat-sub">Australian &amp; Indian Client Accounts</div>
+              </div>
+              <div class="about-stat-divider"></div>
+              <div>
+                <div class="about-big-num">5+ NICHES</div>
+                <div class="about-stat-sub">E-Com, Real Estate, Education, Tourism, Sports</div>
+              </div>
+            </div>
+          </div>
+          <div class="cred-lang-footer">
+            <span>Languages: <strong>English</strong> (Fluent)</span>
+            <span><strong>Hindi &amp; Telugu</strong> (Bilingual)</span>
+          </div>
+        </div>
+
+        <!-- Card 3: Education (KL University Crest) -->
+        <div class="cred-card cred-card-white">
+          <div class="edu-timeline-item">
+            <img src="assets/kl-university-logo.png" alt="KL University Logo" class="edu-kl-crest">
+            <div style="flex:1; min-width:0;">
+              <div class="cred-top-row" style="margin-bottom:4px;">
+                <span class="cred-eyebrow cred-eyebrow-dark">EDUCATION</span>
+                <span class="edu-year-pill">2023 &#8211; 2026</span>
+              </div>
+              <div class="edu-degree">Bachelor of Business Administration (Marketing)</div>
+              <div class="edu-school">KLH Global Business School, Hyderabad</div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /about-credentials-row -->
+
+    </div>
+  </section>
+
+  <hr class="ed-rule-sep">
+
+  <!-- =====================================================================
+       SLIDE 3: WHAT I DO
+       ===================================================================== -->
+  <section id="services" class="ed-section">
+    <div class="container">
+      <div class="split-head-row">
+        <div>
+          <h2 class="ed-lower-title">what i do<span class="dot">.</span></h2>
+        </div>
+        <div class="split-head-copy">
+          End-to-end performance media buying, Elementor landing pages, server-side conversion tracking, and full-funnel CRO.
+          <span class="ed-short-rule"></span>
+        </div>
+      </div>
+
+      <div class="services-grid-8">
+        <div class="service-card-ed">
+          <div class="service-card-top">
+            <span class="service-num">01</span>
+            <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+              <circle cx="22" cy="24" r="15" stroke="#1B1918" stroke-width="1.8"/>
+              <circle cx="22" cy="24" r="9" stroke="#1B1918" stroke-width="1.8"/>
+              <circle cx="22" cy="24" r="3" stroke="#6D0B0E" stroke-width="2"/>
+              <path d="M24 22l14-14M33 8h5v5" stroke="#1B1918" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="service-title">Meta Ads Media Buying</div>
+          <div class="service-rule"></div>
+          <p class="service-desc">CBO &amp; ABO campaign structuring, cold audience prospecting, dynamic creative matrices, and isolated warm retargeting across AU &amp; IN accounts.</p>
+        </div>
+
+        <div class="service-card-ed">
+          <div class="service-card-top">
+            <span class="service-num">02</span>
+            <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+              <path d="M8 10h32l-12 14v12l-8 4V24L8 10z" stroke="#1B1918" stroke-width="1.8" stroke-linejoin="round"/>
+              <circle cx="36" cy="36" r="5" stroke="#6D0B0E" stroke-width="1.8"/>
+              <path d="M34 36l1.5 1.5 2.5-3" stroke="#6D0B0E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="service-title">Lead Generation</div>
+          <div class="service-rule"></div>
+          <p class="service-desc">High-intent lead acquisition for schools and service businesses using 10km micro-geofencing and Website Leads vs. Instant Form split tests.</p>
+        </div>
+
+        <div class="service-card-ed">
+          <div class="service-card-top">
+            <span class="service-num">03</span>
+            <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+              <rect x="6" y="9" width="36" height="30" rx="4" stroke="#1B1918" stroke-width="1.8"/>
+              <path d="M6 16h36" stroke="#1B1918" stroke-width="1.8"/>
+              <path d="M18 23l-5 4.5 5 4.5M30 23l5 4.5-5 4.5M25.5 21.5l-3 12" stroke="#6D0B0E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="service-title">Conversion Tracking</div>
+          <div class="service-rule"></div>
+          <p class="service-desc">Configuring Meta Pixel + server-side CAPI via Google Tag Manager (GTM), plus secondary events for clean Day-1 conversion optimization.</p>
+        </div>
+
+        <div class="service-card-ed">
+          <div class="service-card-top">
+            <span class="service-num">04</span>
+            <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+              <rect x="7" y="9" width="34" height="28" rx="3.5" stroke="#1B1918" stroke-width="1.8"/>
+              <path d="M7 16h34M19 16v21" stroke="#1B1918" stroke-width="1.8"/>
+              <rect x="23" y="20" width="14" height="5" rx="1.2" stroke="#6D0B0E" stroke-width="1.8"/>
+              <path d="M23 29h14M23 33h9" stroke="#1B1918" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-title">CRO &amp; Elementor Pages</div>
+          <div class="service-rule"></div>
+          <p class="service-desc">Building fast landing pages in <strong>Elementor</strong> (WordPress) and deploying <strong>Microsoft Clarity</strong> heatmaps &amp; session replays to lift conversion rates.</p>
+        </div>
+
+        <div class="service-card-ed">
+          <div class="service-card-top">
+            <span class="service-num">05</span>
+            <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+              <path d="M11 16h26l2.5 23H8.5L11 16z" stroke="#1B1918" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M17 16v-3.5a7 7 0 0 1 14 0V16" stroke="#1B1918" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M16 30l5-5 4 3.5 7-7" stroke="#6D0B0E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="service-title">E-Commerce Scaling</div>
+          <div class="service-rule"></div>
+          <p class="service-desc">Structuring seasonal promo blitzes (Black Friday, EOFY), WooCommerce offer funnels, and 14-day buyer exclusions to maximize blended ROAS.</p>
+        </div>
+
+        <div class="service-card-ed">
+          <div class="service-card-top">
+            <span class="service-num">06</span>
+            <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+              <path d="M8 38h32M8 10v28" stroke="#1B1918" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M13 31l8-8 6 5 11-12" stroke="#6D0B0E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M32 16h6v6" stroke="#6D0B0E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="service-title">Performance Marketing</div>
+          <div class="service-rule"></div>
+          <p class="service-desc">Data-led Meta &amp; Google Ads execution tying every ad dollar directly to lower CPA/CPL, higher LPV arrival, and predictable scaling loops.</p>
+        </div>
+
+        <div class="service-card-ed">
+          <div class="service-card-top">
+            <span class="service-num">07</span>
+            <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+              <rect x="8" y="26" width="6" height="12" rx="1.2" stroke="#1B1918" stroke-width="1.8"/>
+              <rect x="19" y="19" width="6" height="19" rx="1.2" stroke="#1B1918" stroke-width="1.8"/>
+              <rect x="30" y="12" width="6" height="26" rx="1.2" stroke="#1B1918" stroke-width="1.8"/>
+              <circle cx="34" cy="34" r="6.5" fill="#FAF8F2" stroke="#6D0B0E" stroke-width="1.9"/>
+              <path d="M38.8 38.8l3.5 3.5" stroke="#6D0B0E" stroke-width="1.9" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-title">Analytics &amp; Attribution</div>
+          <div class="service-rule"></div>
+          <p class="service-desc">Configuring full-funnel Ads Manager columns, GA4 event reports, Clarity diagnostics, and dynamic UTMs (<span class="utm-chip">{{campaign.name}}</span>) for true ROI tracking.</p>
+        </div>
+
+        <div class="service-card-ed">
+          <div class="service-card-top">
+            <span class="service-num">08</span>
+            <svg width="36" height="36" viewBox="0 0 48 48" fill="none">
+              <path d="M24 9a10.5 10.5 0 0 1 6.8 18.5c-1.3 1.1-2.3 2.7-2.3 4.5h-9c0-1.8-1-3.4-2.3-4.5A10.5 10.5 0 0 1 24 9z" stroke="#1B1918" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M20 35.5h8M21.5 39h5" stroke="#1B1918" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M24 20v-4M20.5 18.5l2 2M27.5 18.5l-2 2" stroke="#6D0B0E" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-title">Creative Strategy</div>
+          <div class="service-rule"></div>
+          <p class="service-desc">Competitor research in Meta Ad Library, 3-second hook optimization (&ge;25%), structured briefs for posters/carousels/reels, and angle testing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="ed-rule-sep">
+
+  <!-- =====================================================================
+       TOOLS & PLATFORMS (ALL 16 OFFICIAL REAL LOGOS)
+       ===================================================================== -->
+  <section id="skills" class="ed-section">
+    <div class="container">
+      <div class="split-head-row" style="margin-bottom:0;">
+        <div>
+          <h2 class="ed-lower-title">tools &amp; platforms<span class="dot">.</span></h2>
+        </div>
+        <div class="split-head-copy">
+          Tools used to plan, execute, track, optimize, and scale performance marketing campaigns.
+          <span class="ed-short-rule"></span>
+        </div>
+      </div>
+
+      <div class="tp-logo-grid">
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/meta.svg" alt="Meta Ads Manager"></div>
+          <span class="tp-tool-name">Meta Ads Manager</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/googleads_icon.svg" alt="Google Ads"></div>
+          <span class="tp-tool-name">Google Ads</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/ga4.svg" alt="Google Analytics 4"></div>
+          <span class="tp-tool-name">Google Analytics 4</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/gtm.svg" alt="Google Tag Manager"></div>
+          <span class="tp-tool-name">Google Tag Manager</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/clarity_hd.png" alt="Microsoft Clarity" class="is-rounded"></div>
+          <span class="tp-tool-name">Microsoft Clarity</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/instagram.svg" alt="Instagram"></div>
+          <span class="tp-tool-name">Instagram</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/facebook.svg" alt="Facebook"></div>
+          <span class="tp-tool-name">Facebook</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/pagespeed_hd.png" alt="PageSpeed Insights"></div>
+          <span class="tp-tool-name">PageSpeed Insights</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/wordpress.svg" alt="WordPress"></div>
+          <span class="tp-tool-name">WordPress</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/elementor.svg" alt="Elementor"></div>
+          <span class="tp-tool-name">Elementor</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/woocommerce_hd.png" alt="WooCommerce" class="is-round"></div>
+          <span class="tp-tool-name">WooCommerce</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/canva.png" alt="Canva" class="is-round"></div>
+          <span class="tp-tool-name">Canva</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/chatgpt_hd.png" alt="ChatGPT"></div>
+          <span class="tp-tool-name">ChatGPT</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/claude.svg" alt="Claude"></div>
+          <span class="tp-tool-name">Claude</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/perplexity.svg" alt="Perplexity"></div>
+          <span class="tp-tool-name">Perplexity</span>
+        </div>
+        <div class="tp-tool-item">
+          <div class="tp-tool-mark"><img src="assets/logos/antigravity_hd.png" alt="Antigravity" class="is-rounded"></div>
+          <span class="tp-tool-name">Antigravity</span>
+        </div>
+      </div>
+
+      <div class="tp-footer-strip">
+        <span class="tp-footer-highlight">Paid Media Execution</span> &bull; Elementor Landing Pages &bull; Conversion Tracking &amp; CRO
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       CHAPTER DIVIDER 1: case studies. (ORGANIC TORN-PAPER BAND)
+       ===================================================================== -->
+  <div class="torn-band">
+    <svg class="torn-edge torn-edge-top" viewBox="0 0 1440 36" preserveAspectRatio="none">
+      <path fill="#ECE8DF" d="M0,0 L1440,0 L1440,14 L1412,18 L1384,11 L1352,20 L1319,14 L1288,24 L1254,15 L1220,21 L1185,12 L1148,19 L1112,14 L1076,25 L1038,16 L1002,22 L964,13 L928,19 L890,11 L852,23 L814,15 L776,20 L740,12 L702,22 L664,16 L628,24 L590,14 L554,19 L516,12 L478,21 L440,15 L402,23 L364,13 L326,20 L288,12 L250,22 L212,16 L174,23 L136,13 L98,19 L62,12 L26,21 L0,16 Z"/>
+    </svg>
+    <div class="torn-band-inner">
+      <div class="torn-band-title">case studies<span class="accent-dot">.</span></div>
+      <span class="torn-band-script">verified Meta Ads Manager campaigns across AU &amp; India</span>
+    </div>
+    <svg class="torn-edge torn-edge-bottom" viewBox="0 0 1440 36" preserveAspectRatio="none">
+      <path fill="#ECE8DF" d="M0,36 L1440,36 L1440,16 L1408,22 L1372,14 L1336,24 L1300,15 L1264,21 L1228,12 L1192,20 L1156,15 L1120,23 L1084,13 L1048,21 L1012,14 L976,22 L940,12 L904,19 L868,14 L832,24 L796,16 L760,21 L724,13 L688,20 L652,15 L616,23 L580,14 L544,21 L508,13 L472,22 L436,15 L400,24 L364,14 L328,20 L292,13 L256,22 L220,16 L184,23 L148,14 L112,21 L76,13 L40,22 L0,17 Z"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       SLIDE 4 & 5: FEATURED CASE STUDIES + 10+ NICHES
+       ===================================================================== -->
+  <section id="cases" class="ed-section">
+    <div class="container">
+
+      <!-- PROJECT 1: TOTAL SPORTS AUSTRALIA -->
+      <article class="case-editorial-sheet">
+        <div class="case-top-row">
+          <div class="case-title-col">
+            <span class="case-proj-tag">PROJECT 01 &bull; AU E-COMMERCE &amp; RETAIL</span>
+            <h3 class="case-brand-heading">total sports australia<span class="dot">.</span></h3>
+            <div class="case-brand-sub">Physical Store, Warehouse &amp; Online Retail &bull; Castle Hill, Australia</div>
+            <p class="case-brand-summary">
+              Total Sports Australia is an Australian e-commerce &amp; retail sporting goods business with a physical store and warehouse in Castle Hill. Built on WordPress (WooCommerce), I run full-funnel Meta Ads driving online purchases and local store demand &#8212; managing over <strong>$3,000+</strong> in ad spend.
+            </p>
+          </div>
+          <div class="case-badge-col">
+            <div class="case-logo-frame">
+              <img src="assets/tsa-logo.png" alt="Total Sports Australia Logo">
+            </div>
+            <span class="case-niche-chip">WooCommerce &bull; Castle Hill, AU</span>
+          </div>
+        </div>
+
+        <div class="case-overview-label">PROJECT OVERVIEW</div>
+        <p class="case-overview-goal">
+          <span class="case-lead-underline">Drive profitable online orders</span> on their WooCommerce website, scale Meta ads, and bring shoppers to the Castle Hill warehouse &amp; retail store as well.
+        </p>
+
+        <div class="case-overview-grid">
+          <div class="case-ov-col">
+            <div class="case-ov-title">My Role</div>
+            <ul class="case-ov-list">
+              <li>Performance Marketer</li>
+              <li>Meta Ads Media Buyer</li>
+              <li>Audience &amp; Offer Strategy</li>
+              <li>Conversion Tracking (Pixel &amp; CAPI)</li>
+            </ul>
+          </div>
+          <div class="case-ov-col">
+            <div class="case-ov-title">Services Provided</div>
+            <ul class="case-ov-list">
+              <li>Full-Funnel Meta Advertising</li>
+              <li>CRO Optimization</li>
+              <li>Offer Creation &amp; Campaign Strategy</li>
+              <li>Content Strategy</li>
+            </ul>
+          </div>
+          <div class="case-ov-col">
+            <div class="case-ov-title">Platforms Used</div>
+            <div class="case-platforms-grid">
+              <div class="platform-icon-tile" title="Instagram"><img src="assets/logos/instagram.svg" alt="Instagram" width="28" height="28"></div>
+              <div class="platform-icon-tile" title="Facebook"><img src="assets/logos/facebook.svg" alt="Facebook" width="28" height="28"></div>
+              <div class="platform-icon-tile" title="WordPress"><img src="assets/logos/wordpress.svg" alt="WordPress" width="28" height="28"></div>
+              <div class="platform-icon-tile" title="Meta Ads Manager"><img src="assets/logos/meta.svg" alt="Meta" width="28" height="28"></div>
+              <div class="platform-icon-tile" title="Google Tag Manager"><img src="assets/logos/gtm.svg" alt="GTM" width="28" height="28"></div>
+            </div>
+          </div>
+          <div class="case-ov-col">
+            <div class="case-ov-title">Key Results</div>
+            <ul class="case-ov-list">
+              <li><strong>$3,000+</strong> Ad Spend Managed</li>
+              <li><strong>12.90x</strong> Peak Purchase ROAS</li>
+              <li><strong>5.75x</strong> Blended Account ROAS</li>
+              <li>Paid traffic onto the website</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="case-tier-divider">
+          <div class="case-tier-header">
+            <div>
+              <div class="case-overview-label">CAMPAIGN PERFORMANCE &amp; RESULTS</div>
+              <div style="font-size:13.5px; color:var(--ink-muted);">Results of the latest campaigns from Meta Ads Manager.</div>
+            </div>
+            <span class="case-proof-tag">Top 3 Latest Campaigns Shown</span>
+          </div>
+
+          <div class="case-ads-frame">
+            <img src="assets/tsa-ads-roas.png" alt="Total Sports Australia Meta Ads Manager Top 3 Campaigns Purchase ROAS Screenshot">
+          </div>
+
+          <div class="case-kpi-bar">
+            <div class="case-kpi-cell">
+              <div class="case-kpi-num">12.90x</div>
+              <div class="case-kpi-label">Peak Purchase ROAS</div>
+              <div class="case-kpi-sub">Black Friday FB Campaign</div>
+            </div>
+            <div class="case-kpi-cell">
+              <div class="case-kpi-num">$5.79</div>
+              <div class="case-kpi-label">Cost per Purchase</div>
+              <div class="case-kpi-sub">Black Friday FB (44 Orders)</div>
+            </div>
+            <div class="case-kpi-cell">
+              <div class="case-kpi-num">237+</div>
+              <div class="case-kpi-label">Website Purchases</div>
+              <div class="case-kpi-sub">Across Latest 3 Campaigns</div>
+            </div>
+            <div class="case-kpi-cell">
+              <div class="case-kpi-num">$3,000+</div>
+              <div class="case-kpi-label">Ad Spend Managed</div>
+              <div class="case-kpi-sub">5.75x Average Account ROAS</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="case-insight-title">key insight<span>.</span></div>
+            <p class="case-insight-text">
+              <span class="case-lead-underline">Started with multiple awareness &amp; testing campaigns</span> to build warm audiences, paired with organic content and follower growth campaigns to make the brand more trustworthy. Once those audiences matured, we retargeted them with conversion ads while running cold prospecting campaigns alongside to scale paid traffic onto the WooCommerce site.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 2: CMR GROUP OF SCHOOLS -->
+      <article class="case-editorial-sheet">
+        <div class="case-top-row">
+          <div class="case-title-col">
+            <span class="case-proj-tag">PROJECT 02 &bull; 3 SEPARATE AD ACCOUNTS &bull; EDUCATION LEAD GEN</span>
+            <h3 class="case-brand-heading">cmr group of schools<span class="dot">.</span></h3>
+            <div class="case-brand-sub">3 Campus Branches &bull; Bolarum, Medchal &amp; Nadergul, Hyderabad</div>
+            <p class="case-brand-summary">
+              CMR Group of Schools runs 3 independent CBSE campuses in Hyderabad (Bolarum, Medchal &amp; Nadergul), each operated through its own dedicated Meta Ad Account and enquiry funnel (WordPress site, HighLevel &amp; SchoolKnot forms). I manage full-funnel admissions campaigns across all 3 accounts &#8212; managing over <strong>&#8377;3.45L+</strong> in ad spend.
+            </p>
+          </div>
+          <div class="case-badge-col">
+            <div class="case-logo-frame" style="padding:6px;">
+              <img src="assets/cmr-logo.png" alt="CMR Group of Schools Logo" style="object-fit:contain;">
+            </div>
+            <span class="case-niche-chip">3 Branch Ad Accounts &bull; HYD</span>
+          </div>
+        </div>
+
+        <div class="case-overview-label">PROJECT OVERVIEW</div>
+        <p class="case-overview-goal">
+          <span class="case-lead-underline">Generate qualified parent admissions enquiries</span> across all 3 campus ad accounts well below the &#8377;350 CPL benchmark while combining hyper-local targeting, Instant Forms, and CRO speed audits.
+        </p>
+
+        <div class="case-overview-grid">
+          <div class="case-ov-col">
+            <div class="case-ov-title">My Role</div>
+            <ul class="case-ov-list">
+              <li>Performance Marketer</li>
+              <li>Meta Ads Media Buyer</li>
+              <li>Marketing Automation</li>
+              <li>Conversion Tracking (GTM &amp; Pixel)</li>
+            </ul>
+          </div>
+          <div class="case-ov-col">
+            <div class="case-ov-title">Services Provided</div>
+            <ul class="case-ov-list">
+              <li>3-Account Meta Ads Management</li>
+              <li>CRO Optimizations</li>
+              <li>Conversion Tracking</li>
+              <li>Paid Funnel Optimization</li>
+            </ul>
+          </div>
+          <div class="case-ov-col">
+            <div class="case-ov-title">Platforms Used</div>
+            <div class="case-platforms-grid">
+              <div class="platform-icon-tile" title="Instagram"><img src="assets/logos/instagram.svg" alt="Instagram" width="28" height="28"></div>
+              <div class="platform-icon-tile" title="Facebook"><img src="assets/logos/facebook.svg" alt="Facebook" width="28" height="28"></div>
+              <div class="platform-icon-tile" title="WordPress"><img src="assets/logos/wordpress.svg" alt="WordPress" width="28" height="28"></div>
+              <div class="platform-icon-tile" title="Meta Ads Manager"><img src="assets/logos/meta.svg" alt="Meta" width="28" height="28"></div>
+              <div class="platform-icon-tile" title="Google Tag Manager"><img src="assets/logos/gtm.svg" alt="GTM" width="28" height="28"></div>
+            </div>
+          </div>
+          <div class="case-ov-col">
+            <div class="case-ov-title">Key Results</div>
+            <ul class="case-ov-list">
+              <li><strong>&#8377;3.45L+</strong> Spend Across 3 Accounts</li>
+              <li><strong>7.65M+</strong> Total Hyderabad Reach</li>
+              <li><strong>&#8377;86.54</strong> Lowest Website Lead Cost</li>
+              <li><strong>55%+</strong> Below &#8377;350 Target CPL</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="case-tier-divider">
+          <div class="case-tier-header">
+            <div>
+              <div class="case-overview-label">CAMPAIGN PERFORMANCE &amp; RESULTS</div>
+              <div style="font-size:13.5px; color:var(--ink-muted);">Performance across all 3 separate branch Meta Ad Accounts (Bolarum, Medchal &amp; Nadergul).</div>
+            </div>
+            <span class="case-proof-tag">3 Separate Branch Ad Accounts</span>
+          </div>
+
+          <div class="case-branch-block">
+            <div class="case-branch-head">
+              <div class="case-branch-title"><span class="case-branch-num">ACCOUNT 01</span> CMR School Bolarum</div>
+              <span class="case-branch-stats">&#8377;38,066 Spent &bull; 259K Reach &bull; &#8377;86.54 Best CPL</span>
+            </div>
+            <div class="case-ads-frame">
+              <img src="assets/cmr-ads-bolarum.png" alt="CMR School Bolarum Meta Ads Manager Screenshot">
+            </div>
+          </div>
+
+          <div class="case-branch-block">
+            <div class="case-branch-head">
+              <div class="case-branch-title"><span class="case-branch-num">ACCOUNT 02</span> CMR School Medchal</div>
+              <span class="case-branch-stats">&#8377;1,17,628 Spent &bull; 2.55M Reach &bull; 27,338 LPV @ &#8377;0.48</span>
+            </div>
+            <div class="case-ads-frame">
+              <img src="assets/cmr-ads-medchal.png" alt="CMR School Medchal Meta Ads Manager Screenshot">
+            </div>
+          </div>
+
+          <div class="case-branch-block">
+            <div class="case-branch-head">
+              <div class="case-branch-title"><span class="case-branch-num">ACCOUNT 03</span> CMR School Nadergul</div>
+              <span class="case-branch-stats">&#8377;1,90,110 Spent &bull; 4.83M Reach &bull; 175K+ ThruPlays @ &#8377;1.08</span>
+            </div>
+            <div class="case-ads-frame">
+              <img src="assets/cmr-ads-nadergul.png" alt="CMR School Nadergul Meta Ads Manager Screenshot">
+            </div>
+          </div>
+
+          <div class="case-kpi-bar">
+            <div class="case-kpi-cell">
+              <div class="case-kpi-num">&#8377;3.45L+</div>
+              <div class="case-kpi-label">Ad Spend Managed</div>
+              <div class="case-kpi-sub">Across 3 Branch Ad Accounts</div>
+            </div>
+            <div class="case-kpi-cell">
+              <div class="case-kpi-num">7.65M+</div>
+              <div class="case-kpi-label">Total Reach Delivered</div>
+              <div class="case-kpi-sub">46 Campaigns Across HYD</div>
+            </div>
+            <div class="case-kpi-cell">
+              <div class="case-kpi-num">&#8377;86.54</div>
+              <div class="case-kpi-label">Lowest Cost / Lead</div>
+              <div class="case-kpi-sub">Bolarum Early Bird Active</div>
+            </div>
+            <div class="case-kpi-cell">
+              <div class="case-kpi-num">&#8377;156</div>
+              <div class="case-kpi-label">Nadergul Website CPL</div>
+              <div class="case-kpi-sub">55% Under &#8377;350 Target</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="case-insight-title">key insight<span>.</span></div>
+            <p class="case-insight-text">
+              <span class="case-lead-underline">Configured full Pixel &amp; Conversions API (CAPI) tracking</span> across all 3 campus ad accounts from day one so Meta could learn and optimize directly on verified lead data. Secondary micro-conversions &#8212; such as contact clicks, newsletter sign-ups, and enquiry actions &#8212; were also tracked for clearer full-funnel reporting.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- MULTI-NICHE CLIENT PORTFOLIO -->
+      <div class="multi-client-wrap">
+        <div class="split-head-row" style="margin-bottom:14px;">
+          <div>
+            <h3 class="ed-lower-title" style="font-size:clamp(24px, 3vw, 34px);">managing 10+ accounts across niches<span class="dot">.</span></h3>
+          </div>
+          <span class="case-niche-chip">AU &amp; IN Markets</span>
+        </div>
+        <p style="font-size:14.2px; color:var(--ink-soft); max-width:740px;">
+          Beyond our two featured accounts, I independently manage campaign execution, budget allocation, conversion tracking, and website CRO across <strong>10+ client ad accounts</strong> spanning diverse industries:
+        </p>
+
+        <div class="niche-grid">
+          <div class="niche-card">
+            <div class="niche-svg-badge">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/></svg>
+            </div>
+            <div><span class="niche-name">Real Estate</span><span class="niche-example">Praveen Reddy Properties ($19.5K+ spend)</span></div>
+          </div>
+
+          <div class="niche-card">
+            <div class="niche-svg-badge">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            </div>
+            <div><span class="niche-name">E-Commerce</span><span class="niche-example">Total Sports AU &amp; Ausstar Sports</span></div>
+          </div>
+
+          <div class="niche-card">
+            <div class="niche-svg-badge">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div><span class="niche-name">Education</span><span class="niche-example">CMR Schools (Bolarum, Medchal, Nadergul)</span></div>
+          </div>
+
+          <div class="niche-card">
+            <div class="niche-svg-badge">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg>
+            </div>
+            <div><span class="niche-name">Sports &amp; Fitness</span><span class="niche-example">Elite Sports (Custom Jerseys &amp; Video Ads)</span></div>
+          </div>
+
+          <div class="niche-card">
+            <div class="niche-svg-badge">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div><span class="niche-name">Travel &amp; Tourism</span><span class="niche-example">Travel More (5.2M+ global impressions)</span></div>
+          </div>
+
+          <div class="niche-card">
+            <div class="niche-svg-badge">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <div><span class="niche-name">Building Supplies</span><span class="niche-example">One Source Building ($7.92 WhatsApp chats)</span></div>
+          </div>
+
+          <div class="niche-card">
+            <div class="niche-svg-badge">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+            </div>
+            <div><span class="niche-name">Corporate Gifting</span><span class="niche-example">Ausstar Promotions (B2B merchandise)</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       CHAPTER DIVIDER 2: the process. (ORGANIC TORN-PAPER BAND)
+       ===================================================================== -->
+  <div class="torn-band">
+    <svg class="torn-edge torn-edge-top" viewBox="0 0 1440 36" preserveAspectRatio="none">
+      <path fill="#ECE8DF" d="M0,0 L1440,0 L1440,14 L1412,18 L1384,11 L1352,20 L1319,14 L1288,24 L1254,15 L1220,21 L1185,12 L1148,19 L1112,14 L1076,25 L1038,16 L1002,22 L964,13 L928,19 L890,11 L852,23 L814,15 L776,20 L740,12 L702,22 L664,16 L628,24 L590,14 L554,19 L516,12 L478,21 L440,15 L402,23 L364,13 L326,20 L288,12 L250,22 L212,16 L174,23 L136,13 L98,19 L62,12 L26,21 L0,16 Z"/>
+    </svg>
+    <div class="torn-band-inner">
+      <div class="torn-band-title">the process<span class="accent-dot">.</span></div>
+      <span class="torn-band-script">the process behind brand growth</span>
+    </div>
+    <svg class="torn-edge torn-edge-bottom" viewBox="0 0 1440 36" preserveAspectRatio="none">
+      <path fill="#ECE8DF" d="M0,36 L1440,36 L1440,16 L1408,22 L1372,14 L1336,24 L1300,15 L1264,21 L1228,12 L1192,20 L1156,15 L1120,23 L1084,13 L1048,21 L1012,14 L976,22 L940,12 L904,19 L868,14 L832,24 L796,16 L760,21 L724,13 L688,20 L652,15 L616,23 L580,14 L544,21 L508,13 L472,22 L436,15 L400,24 L364,14 L328,20 L292,13 L256,22 L220,16 L184,23 L148,14 L112,21 L76,13 L40,22 L0,17 Z"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       THE PROCESS BEHIND BRAND GROWTH
+       ===================================================================== -->
+  <section id="brand-growth" class="ed-section">
+    <div class="container">
+      <div class="bg-zigzag-list">
+
+        <div class="bg-zigzag-row">
+          <div class="bg-visual-stage">
+            <div class="bg-stage-top-row">
+              <div class="bg-ui-card">
+                <span class="bg-ui-step-pill">STEP 1 &middot; AUDIT</span>
+                <div class="bg-ui-card-title">Ad Account &amp; Pixel Audit</div>
+                <div class="bg-ui-mini-line"><span>Meta Pixel + CAPI Match</span><span class="bg-tag-ok">Verified</span></div>
+                <div class="bg-ui-mini-line"><span>Secondary Events (GTM)</span><span class="bg-tag-ok">Contact / Form</span></div>
+                <div class="bg-ui-mini-line"><span>14D Buyer Exclusions</span><span class="bg-tag-ok">Isolated</span></div>
+              </div>
+              <div class="bg-ui-card">
+                <div class="bg-ui-card-title">Account Health Score</div>
+                <div class="bg-score-row">
+                  <div class="bg-score-ring">94</div>
+                  <div style="font-size:11px; color:var(--ink-muted); line-height:1.4;">Pixel Dedup OK<br>UTMs Dynamic<br>Funnel Clean</div>
+                </div>
+              </div>
+            </div>
+            <div class="bg-ui-card">
+              <div class="bg-ui-card-title">Baseline Friction Findings</div>
+              <div class="bg-ui-mini-line"><span>Competitor Hooks &amp; Angles Mapped via Meta Ad Library</span><span class="bg-tag-red">Done</span></div>
+              <div class="bg-ui-mini-line"><span>Mobile PageSpeed LCP &amp; WooCommerce Checkout Check</span><span class="bg-tag-red">Audited</span></div>
+            </div>
+          </div>
+
+          <div class="bg-copy-col">
+            <div class="bg-copy-step">Step 01</div>
+            <h3 class="bg-copy-heading">Account Audit &amp; Tracking Diagnostics</h3>
+            <div class="bg-copy-lines">
+              Audit the ad account.<br>Verify Pixel &amp; CAPI signals.<br>Fix funnel leaks before spending.
+            </div>
+            <p class="bg-copy-sub">
+              Before launching a campaign, I audit historical CPA/ROAS data, clean up GTM event firing (primary purchases/leads + secondary events like contact clicks and newsletter sign-ups), and inspect landing speed.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-zigzag-row is-flipped">
+          <div class="bg-visual-stage">
+            <div class="bg-stage-top-row">
+              <div class="bg-ui-card">
+                <span class="bg-ui-step-pill">STEP 2 &middot; ANGLES</span>
+                <div class="bg-ui-card-title">Creative Testing Matrix</div>
+                <div class="bg-ui-mini-line"><span>Angle 01 &middot; Direct Offer</span><span class="bg-tag-red">Conversion</span></div>
+                <div class="bg-ui-mini-line"><span>Angle 02 &middot; Local Trust</span><span class="bg-tag-ok">Social Proof</span></div>
+                <div class="bg-ui-mini-line"><span>Angle 03 &middot; Pain-Point Hook</span><span class="bg-tag-ok">Prospecting</span></div>
+              </div>
+              <div class="bg-ui-card">
+                <div class="bg-ui-card-title">Audience Layers</div>
+                <div class="bg-ui-mini-line"><span>Warm 90D Engagers</span><span class="bg-tag-ok">Retarget</span></div>
+                <div class="bg-ui-mini-line"><span>10km Local Geofence</span><span class="bg-tag-red">Regional</span></div>
+                <div class="bg-ui-mini-line"><span>Cold Broad / Interests</span><span class="bg-tag-ok">Scale</span></div>
+              </div>
+            </div>
+            <div class="bg-ui-card">
+              <div class="bg-ui-card-title">Format Mix Across Meta Placements</div>
+              <div class="bg-ui-mini-line"><span>High-Contrast Static Posters &middot; Multi-Card Carousels &middot; Native 15s Reels</span><span class="bg-tag-ok">3-Sec Hook</span></div>
+            </div>
+          </div>
+
+          <div class="bg-copy-col">
+            <div class="bg-copy-step">Step 02</div>
+            <h3 class="bg-copy-heading">Creative Direction &amp; Ad Angles</h3>
+            <div class="bg-copy-lines">
+              Clear testing direction.<br>No random boosting.<br>Every creative has a job.
+            </div>
+            <p class="bg-copy-sub">
+              I write structured briefs for static posters, carousels, and reels around real buyer motivations &#8212; balancing urgency promos, organic social credibility, and local store/campus proof.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-zigzag-row">
+          <div class="bg-visual-stage">
+            <div class="bg-stage-top-row">
+              <div class="bg-ui-card">
+                <span class="bg-ui-step-pill">STEP 3 &middot; LAUNCH</span>
+                <div class="bg-ui-card-title">Campaign Architecture</div>
+                <div class="bg-ui-mini-line"><span>CBO / ABO Structure</span><span class="bg-tag-ok">Configured</span></div>
+                <div class="bg-ui-mini-line"><span>Advantage+ Controls</span><span class="bg-tag-red">Manual QA</span></div>
+                <div class="bg-ui-mini-line"><span>Dynamic UTM Taxonomy</span><span class="bg-tag-ok">Locked</span></div>
+              </div>
+              <div class="bg-ui-card">
+                <div class="bg-ui-card-title">Pre-Launch Gate</div>
+                <div class="bg-ui-mini-line"><span>Pixel Event Test</span><span class="bg-tag-ok">Passed</span></div>
+                <div class="bg-ui-mini-line"><span>Copy &amp; CTA Verify</span><span class="bg-tag-ok">Passed</span></div>
+              </div>
+            </div>
+            <div class="bg-ui-card">
+              <div class="bg-ui-card-title">Exclusion &amp; Signal Hygiene</div>
+              <div class="bg-ui-mini-line"><span>14D Buyers &amp; Warm Pools Excluded from Cold Ad Sets</span><span class="bg-tag-ok">Zero Overlap</span></div>
+            </div>
+          </div>
+
+          <div class="bg-copy-col">
+            <div class="bg-copy-step">Step 03</div>
+            <h3 class="bg-copy-heading">Structured Launch &amp; Tracking Hygiene</h3>
+            <div class="bg-copy-lines">
+              Everything built cleanly.<br>Zero audience overlap.<br>Server-side CAPI verified on Day 1.
+            </div>
+            <p class="bg-copy-sub">
+              Every ad set launches strictly after verifying Meta Pixel + CAPI deduplication, audience exclusions, and dynamic UTM parameters &#8212; giving the algorithm clean conversion feedback immediately.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-zigzag-row is-flipped">
+          <div class="bg-visual-stage">
+            <div class="bg-stage-top-row">
+              <div class="bg-ui-card">
+                <span class="bg-ui-step-pill">STEP 4 &middot; CRO</span>
+                <div class="bg-ui-card-title">Microsoft Clarity Behavior</div>
+                <div class="bg-ui-mini-line"><span>Dead &amp; Rage Clicks</span><span class="bg-tag-red">Removed</span></div>
+                <div class="bg-ui-mini-line"><span>Checkout / Form Drop-off</span><span class="bg-tag-ok">Tracked</span></div>
+                <div class="bg-ui-mini-line"><span>Website vs Instant Form</span><span class="bg-tag-ok">Split Tested</span></div>
+              </div>
+              <div class="bg-ui-card">
+                <div class="bg-ui-card-title">Landing Page Diagnostics</div>
+                <div class="bg-ui-mini-line"><span>Above-the-Fold Offer</span><span class="bg-tag-ok">Matched</span></div>
+                <div class="bg-ui-mini-line"><span>Mobile Form Speed</span><span class="bg-tag-ok">Fixed</span></div>
+              </div>
+            </div>
+            <div class="bg-ui-card">
+              <div class="bg-ui-card-title">Post-Click Conversion Loop</div>
+              <div class="bg-ui-mini-line"><span>Click &rarr; Elementor Landing Page &rarr; Higher Form / Checkout CVR</span><span class="bg-tag-ok">Higher CVR</span></div>
+            </div>
+          </div>
+
+          <div class="bg-copy-col">
+            <div class="bg-copy-step">Step 04</div>
+            <h3 class="bg-copy-heading">CRO &amp; Elementor Landing Pages</h3>
+            <div class="bg-copy-lines">
+              Watch real user sessions.<br>Build fast landing pages.<br>Convert paid clicks into revenue.
+            </div>
+            <p class="bg-copy-sub">
+              Ads only win half the battle. Using Microsoft Clarity recordings, heatmaps, and PageSpeed audits, I eliminate mobile bottlenecks and build high-converting landing pages in Elementor (WordPress).
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-zigzag-row">
+          <div class="bg-visual-stage">
+            <div class="bg-stage-top-row">
+              <div class="bg-ui-card">
+                <span class="bg-ui-step-pill">STEP 5 &middot; SCALE</span>
+                <div class="bg-ui-card-title">Weekly &amp; Monthly Review</div>
+                <div class="bg-ui-mini-line"><span>Blended Account ROAS</span><span class="bg-tag-ok">Scaled</span></div>
+                <div class="bg-ui-mini-line"><span>Cost Per Purchase / Lead</span><span class="bg-tag-ok">Under Target</span></div>
+                <div class="bg-ui-mini-line"><span>Frequency &amp; Hook Rate</span><span class="bg-tag-red">Refreshed</span></div>
+              </div>
+              <div class="bg-ui-card">
+                <div class="bg-ui-card-title">Execution Playbook</div>
+                <div class="bg-ui-mini-line"><span>1. Kill Losing Ads</span><span class="bg-tag-red">Fast</span></div>
+                <div class="bg-ui-mini-line"><span>2. Scale Proven Winners</span><span class="bg-tag-ok">Methodical</span></div>
+              </div>
+            </div>
+            <div class="bg-ui-card">
+              <div class="bg-ui-card-title">Next Sprint Growth Roadmap</div>
+              <div class="bg-ui-mini-line"><span>Isolate Top Creatives &rarr; Expand Lookalikes &amp; Seasonal Offers</span><span class="bg-tag-ok">Compounding</span></div>
+            </div>
+          </div>
+
+          <div class="bg-copy-col">
+            <div class="bg-copy-step">Step 05</div>
+            <h3 class="bg-copy-heading">Reporting &amp; Methodical Scaling</h3>
+            <div class="bg-copy-lines">
+              Track performance clearly.<br>Cut underperformers fast.<br>Plan the next scaling move smarter.
+            </div>
+            <p class="bg-copy-sub">
+              I monitor CPA, ROAS, Link CTR, and frequency weekly &#8212; cutting fatigued ads early, shifting budget into proven performers, and reporting outcomes clearly without vanity metrics.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FULL-BLEED TORN-PAPER DARK FEATURE BAND: PERFORMANCE MARKETING
+       ===================================================================== -->
+  <section id="performance-marketing" class="torn-band">
+    <svg class="torn-edge torn-edge-top" viewBox="0 0 1440 36" preserveAspectRatio="none">
+      <path fill="#ECE8DF" d="M0,0 L1440,0 L1440,14 L1412,18 L1384,11 L1352,20 L1319,14 L1288,24 L1254,15 L1220,21 L1185,12 L1148,19 L1112,14 L1076,25 L1038,16 L1002,22 L964,13 L928,19 L890,11 L852,23 L814,15 L776,20 L740,12 L702,22 L664,16 L628,24 L590,14 L554,19 L516,12 L478,21 L440,15 L402,23 L364,13 L326,20 L288,12 L250,22 L212,16 L174,23 L136,13 L98,19 L62,12 L26,21 L0,16 Z"/>
+    </svg>
+
+    <div class="container" style="padding-top:54px; padding-bottom:60px;">
+      <div class="pm-hero-block">
+        <h2 class="pm-title">PERFORMANCE MARKETING</h2>
+        <div class="pm-subhead">Bad ads waste your money. Great ads make it back.</div>
+        <p class="pm-thesis">
+          Most brands don&#8217;t have an ad problem &#8212; they have a strategy problem. The right creative, the right audience, the right offer, and accurate GTM tracking &#8212; that&#8217;s the difference between burning budget and building revenue. That&#8217;s performance marketing done right.
+        </p>
+      </div>
+
+      <div class="pm-tools-dock">
+        <div class="pm-tool-tile"><img src="assets/logos/meta.svg" alt="Meta Ads Manager"><span class="pm-tool-name">Meta Ads Manager</span></div>
+        <div class="pm-tool-tile"><img src="assets/logos/googleads_icon.svg" alt="Google Ads"><span class="pm-tool-name">Google Ads</span></div>
+        <div class="pm-tool-tile"><img src="assets/logos/gtm.svg" alt="Google Tag Manager"><span class="pm-tool-name">Google Tag Manager</span></div>
+        <div class="pm-tool-tile"><img src="assets/logos/ga4.svg" alt="Google Analytics 4"><span class="pm-tool-name">Google Analytics 4</span></div>
+        <div class="pm-tool-tile"><img src="assets/logos/clarity_hd.png" alt="Microsoft Clarity"><span class="pm-tool-name">Microsoft Clarity</span></div>
+        <div class="pm-tool-tile"><img src="assets/logos/wordpress.svg" alt="WordPress"><span class="pm-tool-name">WordPress</span></div>
+        <div class="pm-tool-tile"><img src="assets/logos/elementor.svg" alt="Elementor"><span class="pm-tool-name">Elementor</span></div>
+        <div class="pm-tool-tile"><img src="assets/logos/pagespeed_hd.png" alt="PageSpeed Insights"><span class="pm-tool-name">PageSpeed Insights</span></div>
+        <div class="pm-tool-tile"><img src="assets/logos/claude.svg" alt="Claude AI"><span class="pm-tool-name">Claude AI</span></div>
+        <div class="pm-tool-tile"><img src="assets/logos/chatgpt_hd.png" alt="ChatGPT"><span class="pm-tool-name">ChatGPT</span></div>
+      </div>
+    </div>
+
+    <svg class="torn-edge torn-edge-bottom" viewBox="0 0 1440 36" preserveAspectRatio="none">
+      <path fill="#ECE8DF" d="M0,36 L1440,36 L1440,16 L1408,22 L1372,14 L1336,24 L1300,15 L1264,21 L1228,12 L1192,20 L1156,15 L1120,23 L1084,13 L1048,21 L1012,14 L976,22 L940,12 L904,19 L868,14 L832,24 L796,16 L760,21 L724,13 L688,20 L652,15 L616,23 L580,14 L544,21 L508,13 L472,22 L436,15 L400,24 L364,14 L328,20 L292,13 L256,22 L220,16 L184,23 L148,14 L112,21 L76,13 L40,22 L0,17 Z"/>
+    </svg>
+  </section>
+
+  <!-- =====================================================================
+       AUDIENCE BREAKDOWN + CAMPAIGN STRATEGY & WORKFLOW
+       ===================================================================== -->
+  <section id="teardown" class="ed-section">
+    <div class="container">
+      <div class="teardown-header">
+        <span class="teardown-tag">Audience Architecture &amp; Scaling Playbook</span>
+        <h2 class="ed-lower-title">the breakdown<span class="dot">.</span></h2>
+        <p class="aud-sub">
+          How I build and mature a Meta Ad account from day one &#8212; moving systematically from broad interest testing to warm Custom Audience retargeting and high-converting Lookalike expansion.
+        </p>
+      </div>
+
+      <div class="teardown-grid">
+        <div class="teardown-card">
+          <div>
+            <span class="aud-stage-pill aud-stage-1">Stage 01 &bull; Fresh Ad Account</span>
+            <h3 class="aud-card-title">Broad &amp; Interest-Based Seeding</h3>
+            <p class="aud-card-desc">
+              For new ad accounts without historical conversion data, I start with structured broad and layered interest-based campaigns paired with GTM Pixel + CAPI tracking &#8212; feeding Meta clean initial traffic, lead, and sales signals.
+            </p>
+          </div>
+          <ul class="aud-points-box">
+            <li>&#9656; Broad &amp; layered interest prospecting</li>
+            <li>&#9656; Day-1 Pixel &amp; CAPI conversion capture</li>
+            <li>&#9656; Builds initial warm data pool cleanly</li>
+          </ul>
+        </div>
+
+        <div class="teardown-card">
+          <div>
+            <span class="aud-stage-pill aud-stage-2">Stage 02 &bull; Warm Retargeting</span>
+            <h3 class="aud-card-title">Custom Audiences (Retargeting)</h3>
+            <p class="aud-card-desc">
+              Once the audience warms up, I segment high-intent Custom Audiences built directly from <strong>website visitors</strong>, <strong>leads</strong>, and <strong>sales / buyers</strong> &#8212; retargeting them with offer &amp; trust creatives while excluding recent converters.
+            </p>
+          </div>
+          <ul class="aud-points-box">
+            <li>&#9656; Website Visitors (30D / 90D engagers)</li>
+            <li>&#9656; Past Leads &amp; Sales / Customer lists</li>
+            <li>&#9656; 14D recent buyer exclusions on active offers</li>
+          </ul>
+        </div>
+
+        <div class="teardown-card">
+          <div>
+            <span class="aud-stage-pill aud-stage-3">Stage 03 &bull; Algorithm Direction</span>
+            <h3 class="aud-card-title">Lookalike Audiences (Expansion)</h3>
+            <p class="aud-card-desc">
+              Once verified visitor, lead, and sales pools reach volume, I feed them back to Meta as <strong>Lookalike Audiences</strong> &#8212; giving the algorithm clear direction on the exact profile of buyers likely to convert for the business.
+            </p>
+          </div>
+          <ul class="aud-points-box">
+            <li>&#9656; Lookalikes seeded from Leads &amp; Purchases</li>
+            <li>&#9656; Gives Meta clear buyer-profile direction</li>
+            <li>&#9656; Scales cold acquisition at healthier CPA</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="aud-summary-strip">
+        <span class="aud-flow-node">Broad &amp; Interests <span>(Seed Data)</span></span>
+        <span class="aud-flow-arrow">&rarr;</span>
+        <span class="aud-flow-node">Custom Audiences <span>(Retarget Visitors, Leads &amp; Sales)</span></span>
+        <span class="aud-flow-arrow">&rarr;</span>
+        <span class="aud-flow-node">Lookalike Audiences <span>(Guide Meta Toward Converters)</span></span>
+      </div>
+
+      <div id="strategy-workflow" style="padding-top:20px;">
+        <h3 class="ed-condensed-title">CAMPAIGN STRATEGY &amp; FUNNEL</h3>
+        <p class="csf-statement">
+          For every campaign, I build a structured strategy before touching the ad account &#8212; defining the commercial objective, layering geo, interest, and custom audiences, planning direct-response creative formats, and designing a 3-stage funnel (awareness &rarr; consideration &rarr; conversion). Budget is allocated by funnel stage and verified conversion signal, not spent flat. The goal is always clarity of thinking first, execution second.
+        </p>
+
+        <div class="csf-stage-bar">
+          <div class="csf-stage-card">
+            <div class="csf-stage-num">Stage 01 &middot; Top of Funnel</div>
+            <div class="csf-stage-name">Awareness &amp; Prospecting</div>
+            <div class="csf-stage-desc">Cold interest, broad &amp; 10km micro-geofenced audiences engineered for scroll-stopping 3-second thumbstop &amp; qualified reach.</div>
+          </div>
+          <div class="csf-stage-card">
+            <div class="csf-stage-num">Stage 02 &middot; Middle of Funnel</div>
+            <div class="csf-stage-name">Consideration &amp; Warm Trust</div>
+            <div class="csf-stage-desc">90-day social engagers, video viewers, and organic trust building tailored with social proof, campus tours, and gear value.</div>
+          </div>
+          <div class="csf-stage-card">
+            <div class="csf-stage-num">Stage 03 &middot; Bottom of Funnel</div>
+            <div class="csf-stage-name">Conversion &amp; Scale</div>
+            <div class="csf-stage-desc">Offer-led Website Purchase / Lead CAPI campaigns with 14-day buyer exclusions, clean checkout flows, and ROAS optimization.</div>
+          </div>
+        </div>
+
+        <h3 class="ed-condensed-title" style="margin-bottom:8px;">WORKFLOW</h3>
+        <div class="wf-phases-list">
+          <div class="wf-phase-row">
+            <div class="wf-phase-circle">PHASE 1</div>
+            <div>
+              <div class="wf-phase-title">Client &amp; Business Discovery</div>
+              <div class="wf-phase-desc">Deep-dive into the business &#8212; offer, USP, current WordPress/WooCommerce or lead funnel, past ad data, and CPA/ROAS targets. Align on KPIs before a single dollar or rupee is spent.</div>
+              <div class="wf-phase-deliverables">Business audit &middot; Goal alignment &middot; Target CPA/CPL &middot; Ad account &amp; GTM access</div>
+            </div>
+          </div>
+
+          <div class="wf-phase-row">
+            <div class="wf-phase-circle">PHASE 2</div>
+            <div>
+              <div class="wf-phase-title">Market, Audience &amp; Competitor Analysis</div>
+              <div class="wf-phase-desc">Identify exactly who to target &#8212; demographics, micro-geofencing, custom warm pools, and buyer intent signals. Study competitors&#8217; active creatives inside Meta Ads Library.</div>
+              <div class="wf-phase-deliverables">Audience segmentation &middot; Meta Ads Library spy &middot; Positioning gaps &middot; Demand signals</div>
+            </div>
+          </div>
+
+          <div class="wf-phase-row">
+            <div class="wf-phase-circle">PHASE 3</div>
+            <div>
+              <div class="wf-phase-title">Funnel Architecture &amp; Campaign Planning</div>
+              <div class="wf-phase-desc">Build a full-funnel Meta architecture &#8212; awareness to conversion. Define static posters, carousels, and reel angles, direct-response copy hooks, and CBO/ABO budget allocation per stage.</div>
+              <div class="wf-phase-deliverables">3-stage funnel &middot; Creative direction &middot; Budget allocation &middot; A/B test plan</div>
+            </div>
+          </div>
+
+          <div class="wf-phase-row">
+            <div class="wf-phase-circle">PHASE 4</div>
+            <div>
+              <div class="wf-phase-title">Campaign Setup, Tracking &amp; Execution</div>
+              <div class="wf-phase-desc">Structured setup &#8212; ad account hygiene, Pixel &amp; server-side CAPI verification via GTM, secondary conversions (contact, newsletter), dynamic UTMs, and clean exclusions. Launch only when everything is verified.</div>
+              <div class="wf-phase-deliverables">Ad account setup &middot; GTM Pixel &amp; CAPI &middot; Creative production &middot; Pre-launch QA check</div>
+            </div>
+          </div>
+
+          <div class="wf-phase-row">
+            <div class="wf-phase-circle">PHASE 5</div>
+            <div>
+              <div class="wf-phase-title">Clarity CRO Audits, Monitoring &amp; Scaling</div>
+              <div class="wf-phase-desc">Ongoing performance and CRO analysis &#8212; monitor CPA, ROAS, CTR, frequency, and Microsoft Clarity heatmaps &amp; LPV drop-offs. Kill what&#8217;s not working. Scale what is. Report with clarity, not confusion.</div>
+              <div class="wf-phase-deliverables">Daily monitoring &middot; Clarity CRO audits &middot; Scale winners &middot; Weekly reporting</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       CHAPTER DIVIDER 3: how i work. (ORGANIC TORN-PAPER BAND)
+       ===================================================================== -->
+  <div class="torn-band">
+    <svg class="torn-edge torn-edge-top" viewBox="0 0 1440 36" preserveAspectRatio="none">
+      <path fill="#ECE8DF" d="M0,0 L1440,0 L1440,14 L1412,18 L1384,11 L1352,20 L1319,14 L1288,24 L1254,15 L1220,21 L1185,12 L1148,19 L1112,14 L1076,25 L1038,16 L1002,22 L964,13 L928,19 L890,11 L852,23 L814,15 L776,20 L740,12 L702,22 L664,16 L628,24 L590,14 L554,19 L516,12 L478,21 L440,15 L402,23 L364,13 L326,20 L288,12 L250,22 L212,16 L174,23 L136,13 L98,19 L62,12 L26,21 L0,16 Z"/>
+    </svg>
+    <div class="torn-band-inner">
+      <div class="torn-band-title">how i work<span class="accent-dot">.</span></div>
+      <span class="torn-band-script">&#8220;I see the whole system as a single funnel.&#8221;</span>
+    </div>
+    <svg class="torn-edge torn-edge-bottom" viewBox="0 0 1440 36" preserveAspectRatio="none">
+      <path fill="#ECE8DF" d="M0,36 L1440,36 L1440,16 L1408,22 L1372,14 L1336,24 L1300,15 L1264,21 L1228,12 L1192,20 L1156,15 L1120,23 L1084,13 L1048,21 L1012,14 L976,22 L940,12 L904,19 L868,14 L832,24 L796,16 L760,21 L724,13 L688,20 L652,15 L616,23 L580,14 L544,21 L508,13 L472,22 L436,15 L400,24 L364,14 L328,20 L292,13 L256,22 L220,16 L184,23 L148,14 L112,21 L76,13 L40,22 L0,17 Z"/>
+    </svg>
+  </div>
+
+  <!-- =====================================================================
+       SLIDE 7: HOW I WORK FLOWCHART
+       ===================================================================== -->
+  <section id="funnel" class="ed-section">
+    <div class="container">
+      <div style="text-align:center; max-width:680px; margin:0 auto 42px;">
+        <span class="teardown-tag">Operating Architecture &bull; Step by Step</span>
+        <p style="font-size:15px; color:var(--ink-soft);">
+          From the first client call to maximizing ROAS &#8212; here&#8217;s exactly how I operate across creative, landing pages, tracking, and live optimization.
+        </p>
+      </div>
+
+      <div class="flowchart-wrap">
+        <div class="fc-step">
+          <div class="fc-step-eyebrow">
+            <span class="fc-step-num">STEP 01</span>
+            <span class="fc-step-label">Discovery</span>
+          </div>
+          <div class="fc-step-title">Client Brief &amp; Commercial Alignment</div>
+          <div class="fc-step-desc">
+            I talk to the client, understand what they want and what their core objective is. We align on the offer, pricing, target audience, and advertising budget &#8212; before touching Ads Manager.
+          </div>
+          <span class="fc-step-pill">Offer &middot; Budget &middot; Objective Locked</span>
+        </div>
+
+        <div class="fc-arrow"><div class="fc-arrow-line"></div><div class="fc-arrow-head"></div></div>
+
+        <div class="fc-step">
+          <div class="fc-step-eyebrow">
+            <span class="fc-step-num">STEP 02</span>
+            <span class="fc-step-label">Research</span>
+          </div>
+          <div class="fc-step-title">Campaign Structure + Competitor Creative Intel</div>
+          <div class="fc-step-desc">
+            I architect the Meta Ads account structure (CBO/ABO), then research what kind of content is actually working in the market right now &#8212; using the <strong>Meta Ads Library</strong> to study live competitor ads, angles, and formats.
+          </div>
+          <span class="fc-step-pill">Meta Ads Library &middot; Account Architecture Built</span>
+        </div>
+
+        <div class="fc-arrow"><div class="fc-arrow-line"></div><div class="fc-arrow-head"></div></div>
+
+        <div class="fc-fork-wrap">
+          <div class="fc-fork-header-node">
+            <div class="fc-step-eyebrow" style="margin-bottom:4px; justify-content:center;">
+              <span class="fc-step-num">STEP 03</span>
+              <span class="fc-step-label">Parallel Execution</span>
+            </div>
+            <div class="fc-fork-header-title">Two Tracks Fire at Once</div>
+          </div>
+
+          <div class="fc-desktop-split">
+            <div class="fc-trunk-stem"></div>
+            <div class="fc-split-branches">
+              <div class="fc-split-hbar"></div>
+              <div class="fc-split-drop-left"><div class="fc-split-drop-stem"></div><div class="fc-arrow-head"></div></div>
+              <div class="fc-split-drop-right"><div class="fc-split-drop-stem"></div><div class="fc-arrow-head"></div></div>
+            </div>
+          </div>
+
+          <div class="fc-arrow fc-mobile-arrow"><div class="fc-arrow-line"></div><div class="fc-arrow-head"></div></div>
+
+          <div class="fc-fork-cards">
+            <div class="fc-fork-card">
+              <span class="fc-fork-tag">03A &middot; CREATIVE</span>
+              <div class="fc-fork-card-title">Creative Briefs &amp; Ad Angles</div>
+              <div class="fc-fork-card-desc">
+                I research what content styles and angles match the customer&#8217;s goals &#8212; price/offer, pain-point, social proof. I write structured creative briefs across static, carousel, and video formats.
+              </div>
+              <span class="fc-fork-handoff">&rarr; Sent to Creative Team</span>
+            </div>
+
+            <div class="fc-arrow fc-mobile-arrow"><div class="fc-arrow-line"></div><div class="fc-arrow-head"></div></div>
+
+            <div class="fc-fork-card">
+              <span class="fc-fork-tag fc-fork-tag-ink">03B &middot; CRO</span>
+              <div class="fc-fork-card-title">Elementor Landing Pages &amp; Copy</div>
+              <div class="fc-fork-card-desc">
+                I design and build high-converting landing pages in Elementor (WordPress) with direct-response copy, offer continuity, and streamlined mobile forms &#8212; or package wireframes cleanly for dev.
+              </div>
+              <span class="fc-fork-handoff">&rarr; Built in Elementor / Dev Ready</span>
+            </div>
+          </div>
+
+          <div class="fc-merge-connector">
+            <div class="fc-merge-leg-left"></div>
+            <div class="fc-merge-leg-right"></div>
+            <div class="fc-merge-hbar"></div>
+            <div class="fc-merge-out"><div class="fc-merge-out-stem"></div><div class="fc-arrow-head"></div></div>
+          </div>
+
+          <div class="fc-arrow fc-mobile-arrow"><div class="fc-arrow-line"></div><div class="fc-arrow-head"></div></div>
+        </div>
+
+        <div class="fc-step">
+          <div class="fc-step-eyebrow">
+            <span class="fc-step-num">STEP 04</span>
+            <span class="fc-step-label">Testing</span>
+          </div>
+          <div class="fc-step-title">Creative Testing Across Audience Segments</div>
+          <div class="fc-step-desc">
+            I deploy the creative matrix across different audience segments I&#8217;ve built. Every creative gets a fair test &#8212; then I cut the losers fast so budget isn&#8217;t wasted, and isolate the winners.
+          </div>
+          <div class="fc-test-split">
+            <div class="fc-test-chip fc-test-chip-kill">
+              <div class="fc-test-chip-title">Losing Ads (60&#8211;70%)</div>
+              <div class="fc-test-chip-desc">Turned off early. Zero budget waste.</div>
+            </div>
+            <div class="fc-test-vs">&rarr;</div>
+            <div class="fc-test-chip fc-test-chip-win">
+              <div class="fc-test-chip-title">Winning Creatives (20&#8211;30%)</div>
+              <div class="fc-test-chip-desc">Budget isolated. Ready to scale.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fc-arrow"><div class="fc-arrow-line"></div><div class="fc-arrow-head"></div></div>
+
+        <div class="fc-step">
+          <div class="fc-step-eyebrow">
+            <span class="fc-step-num">STEP 05</span>
+            <span class="fc-step-label">Scale</span>
+          </div>
+          <div class="fc-step-title">Scale the Campaign</div>
+          <div class="fc-step-desc">
+            Winners get the budget. I scale them methodically &#8212; increasing spend on proven creatives and audience segments to maximize reach and revenue without breaking what&#8217;s working.
+          </div>
+          <span class="fc-step-pill">Budget Scales Into Winning Creatives</span>
+        </div>
+
+        <div class="fc-arrow"><div class="fc-arrow-line"></div><div class="fc-arrow-head"></div></div>
+
+        <div class="fc-diag-block">
+          <div class="fc-diag-eyebrow">STEP 06 &middot; PERFORMANCE DROPS? HERE&#8217;S WHAT I DO</div>
+          <div class="fc-diag-title">The Diagnostic Loop &#8212; 3 Data Streams</div>
+          <div class="fc-diag-sub">I never guess. When ROAS dips, I cross-examine three real-time data sources to find exactly where users are dropping off &#8212; then I fix it and test the change.</div>
+
+          <div class="fc-diag-tools">
+            <div class="fc-diag-tool-card">
+              <div class="fc-diag-tool-num">01</div>
+              <div class="fc-diag-tool-name">Meta Ads Manager</div>
+              <div class="fc-diag-tool-desc">Checking CPM pressure, Link CTR, 3-sec hook rates (&ge;25%), and frequency fatigue to catch ad-level drop-offs.</div>
+              <span class="fc-diag-kpi">Link CTR &ge; 1.5% &middot; Hook &ge; 25%</span>
+            </div>
+            <div class="fc-diag-tool-card">
+              <div class="fc-diag-tool-num">02</div>
+              <div class="fc-diag-tool-name">Google Analytics 4</div>
+              <div class="fc-diag-tool-desc">Tracking landing page arrival rates, scroll depth, session duration, and attribution leakage across channels.</div>
+              <span class="fc-diag-kpi">LPV Arrival &ge; 75%</span>
+            </div>
+            <div class="fc-diag-tool-card">
+              <div class="fc-diag-tool-num">03</div>
+              <div class="fc-diag-tool-name">Microsoft Clarity</div>
+              <div class="fc-diag-tool-desc">Watching real user session recordings, dead clicks, and mobile rage taps to find the exact on-site friction points.</div>
+              <span class="fc-diag-kpi">Heatmaps &middot; Session Replays</span>
+            </div>
+          </div>
+
+          <div class="fc-diag-outcome">
+            <span class="fc-diag-outcome-badge">TERMINAL OUTCOME</span>
+            <div class="fc-diag-outcome-text">Friction Eliminated &#8594; Change Deployed &#8594; <strong>Maximum Blended ROAS</strong></div>
+            <div class="fc-diag-manifesto">&#8220;I see the whole system as a single funnel.&#8221;</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       FINAL CLOSING SECTION: TORN BURGUNDY FINALE + TACTILE CONTACT CARD
+       ===================================================================== -->
+  <section id="contact" class="contact-closing-band">
+    <svg class="torn-edge torn-edge-top" viewBox="0 0 1440 36" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#ECE8DF" d="M0,0 L1440,0 L1440,14 L1412,18 L1384,11 L1352,20 L1319,14 L1288,24 L1254,15 L1220,21 L1185,12 L1148,19 L1112,14 L1076,25 L1038,16 L1002,22 L964,13 L928,19 L890,11 L852,23 L814,15 L776,20 L740,12 L702,22 L664,16 L628,24 L590,14 L554,19 L516,12 L478,21 L440,15 L402,23 L364,13 L326,20 L288,12 L250,22 L212,16 L174,23 L136,13 L98,19 L62,12 L26,21 L0,16 Z"/>
+    </svg>
+
+    <div class="container">
+      <div class="ec-split">
+
+        <!-- Left Column: Bold Closing Headline, Verified Metrics & Primary Actions -->
+        <div>
+          <div class="ec-avail-pill">
+            <span class="live-dot"></span>
+            Open for Freelance Projects &amp; Performance Roles
+          </div>
+
+          <h2 class="ec-thank-heading">THANK YOU!</h2>
+          <span class="ec-script-sub">Let&#8217;s build campaigns people actually convert on.</span>
+
+          <p class="ec-body-copy">
+            Open to performance marketing retainers, full-funnel conversion audits, Elementor + CAPI builds, and full-time media buying opportunities across AU, US, UK &amp; IN markets.
+          </p>
+
+          <div class="ec-proof-strip">
+            <div class="ec-proof-cell">
+              <div class="ec-proof-num">$60K+</div>
+              <div class="ec-proof-lbl">Ad Spend Managed</div>
+            </div>
+            <div class="ec-proof-cell">
+              <div class="ec-proof-num">12.90x</div>
+              <div class="ec-proof-lbl">Peak Purchase ROAS</div>
+            </div>
+            <div class="ec-proof-cell">
+              <div class="ec-proof-num">10+</div>
+              <div class="ec-proof-lbl">AU &amp; IN Accounts</div>
+            </div>
+          </div>
+
+          <div class="ec-cta-row">
+            <a href="assets/Om-Prathik-Kaspa-Resume.pdf" download="Om-Prathik-Kaspa-Resume.pdf" class="ec-btn-resume">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Download Resume (PDF)
+            </a>
+
+            <a href="https://wa.me/919966377325?text=Hi%20Om,%20saw%20your%20portfolio%20and%20wanted%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="ec-btn-whatsapp">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              Chat on WhatsApp &#8599;
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Tactile Binder-Clipped Cream Contact Ledger Card -->
+        <div class="ec-contact-card">
+          <svg class="ec-card-clip-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M17 16 C17 7, 31 7, 31 16" stroke="#A8A29E" stroke-width="2.2" fill="none"/>
+            <path d="M19 16 C19 9, 29 9, 29 16" stroke="#78716C" stroke-width="1.5" fill="none"/>
+            <path d="M10 18 L38 18 L41 34 L7 34 Z" fill="#1C1917" stroke="#0C0A09" stroke-width="1.5"/>
+            <rect x="13" y="21" width="22" height="2.5" rx="1.2" fill="#44403C"/>
+          </svg>
+
+          <div class="ec-card-head">
+            <div class="ec-git-heading">DIRECT CONTACT CHANNELS</div>
+            <div class="ec-reply-pill"><span class="live-dot"></span> Typically replies &lt; 2h</div>
+          </div>
+
+          <div class="ec-contact-rows">
+            <!-- Email Row with Mailto + 1-Click Copy Button -->
+            <div class="ec-contact-row ec-email-row">
+              <a href="mailto:omkaspa9505@gmail.com?subject=Freelance%20Performance%20Marketing%20Inquiry" class="ec-email-main">
+                <div class="ec-circle-svg-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div class="ec-row-info">
+                  <div class="ec-row-label">Email</div>
+                  <span class="ec-row-handle">omkaspa9505@gmail.com</span>
+                </div>
+              </a>
+              <button type="button" id="copyEmailBtn" class="ec-copy-btn" data-copy-email="omkaspa9505@gmail.com" aria-label="Copy email address omkaspa9505@gmail.com">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <a href="https://wa.me/919966377325?text=Hi%20Om,%20saw%20your%20portfolio%20and%20wanted%20to%20discuss%20a%20freelance%20project." target="_blank" rel="noopener noreferrer" class="ec-contact-row">
+              <div class="ec-circle-svg-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </div>
+              <div class="ec-row-info">
+                <div class="ec-row-label">WhatsApp</div>
+                <span class="ec-row-handle">+91 9966377325</span>
+              </div>
+              <span class="ec-row-arrow">&#8599;</span>
+            </a>
+
+            <a href="tel:+919966377325" class="ec-contact-row">
+              <div class="ec-circle-svg-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="ec-row-info">
+                <div class="ec-row-label">Phone</div>
+                <span class="ec-row-handle">+91 99663 77325</span>
+              </div>
+              <span class="ec-row-arrow">&#8599;</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/om-kaspa-a146352a0/" target="_blank" rel="noopener noreferrer" class="ec-contact-row">
+              <div class="ec-circle-svg-icon" style="font-family:var(--font-display);font-weight:900;font-size:15px;">in</div>
+              <div class="ec-row-info">
+                <div class="ec-row-label">LinkedIn</div>
+                <span class="ec-row-handle">linkedin.com/in/om-kaspa-a146352a0</span>
+              </div>
+              <span class="ec-row-arrow">&#8599;</span>
+            </a>
+
+            <a href="https://maps.google.com/?q=Hyderabad,Telangana,India" target="_blank" rel="noopener noreferrer" class="ec-contact-row" style="border-bottom:none;">
+              <div class="ec-circle-svg-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="ec-row-info">
+                <div class="ec-row-label">Location</div>
+                <span class="ec-row-handle">Hyderabad, Telangana, India</span>
+              </div>
+              <span class="ec-row-arrow">&#8599;</span>
+            </a>
+          </div>
+
+          <div class="ec-card-footer">
+            <div class="ec-avail-role">OM PRATHIK KASPA</div>
+            <div class="ec-avail-sub">AU &middot; US &middot; UK &middot; IN Markets</div>
+          </div>
+        </div>
+
+      </div><!-- /ec-split -->
+
+      <!-- Clean Editorial Bottom Sign-Off Strip -->
+      <div class="ec-bottom-bar">
+        <div>Performance Marketer &bull; Full-Funnel Meta Ads, Elementor &amp; Server-Side CAPI</div>
+        <div class="ec-bottom-links">
+          <a href="#about">About</a>
+          <a href="#cases">Case Studies</a>
+          <a href="#brand-growth">The Process</a>
+          <a href="#top">Back to Top &#8593;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      var copyBtn = document.getElementById('copyEmailBtn');
+      if (!copyBtn) return;
+
+      var defaultIcon = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span>';
+      var copiedIcon = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Copied!</span>';
+      var resetTimer = null;
+
+      function showCopied() {
+        copyBtn.classList.add('is-copied');
+        copyBtn.innerHTML = copiedIcon;
+        if (resetTimer) clearTimeout(resetTimer);
+        resetTimer = setTimeout(function () {
+          copyBtn.classList.remove('is-copied');
+          copyBtn.innerHTML = defaultIcon;
+        }, 2200);
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showCopied();
+        } catch (err) {}
+        document.body.removeChild(ta);
+      }
+
+      copyBtn.addEventListener('click', function () {
+        var email = copyBtn.getAttribute('data-copy-email') || 'omkaspa9505@gmail.com';
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(email).then(showCopied, function () { fallbackCopy(email); });
+        } else {
+          fallbackCopy(email);
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>

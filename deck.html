@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Om Prathik Kaspa — Performance Marketing Case Study Deck (LinkedIn Edition)</title>
+  <meta name="description" content="8-Slide Performance Marketing Pitch Deck by Om Prathik Kaspa. Managing $60K+ across 10 Meta Ads accounts in Australia and India.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #07080d;
+      --card-bg: #0e111c;
+      --border: rgba(255, 255, 255, 0.08);
+      --accent: #6366f1;
+      --accent-emerald: #10b981;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    /* Top Version Switcher Bar */
+    .version-switch-bar {
+      background: rgba(10, 12, 20, 0.95);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12px;
+      z-index: 100;
+    }
+
+    .v-pills {
+      display: flex;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.04);
+      padding: 3px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+    }
+
+    .v-pill {
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 4px 12px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 11px;
+      transition: all 0.2s;
+    }
+
+    .v-pill.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    /* Deck Container */
+    .deck-container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      max-width: 1140px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    /* Controls Bar */
+    .deck-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      margin-bottom: 16px;
+      padding: 0 8px;
+    }
+
+    .counter-badge {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 20px;
+    }
+
+    .ctrl-btns {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-ctrl {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+
+    .btn-ctrl:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-print {
+      background: linear-gradient(135deg, #10b981, #059669);
+      border: none;
+    }
+
+    /* Slide Stage (16:9 Canvas) */
+    .slide-stage {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      min-height: 540px;
+      background: linear-gradient(145deg, #0d101a 0%, #080a12 100%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 25px 80px rgba(0, 0, 0, 0.8), 0 0 50px rgba(99, 102, 241, 0.1);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 44px 52px;
+    }
+
+    /* Individual Slide Panels */
+    .slide {
+      display: none;
+      height: 100%;
+      flex-direction: column;
+      justify-content: space-between;
+      animation: fadeIn 0.3s ease forwards;
+    }
+
+    .slide.active {
+      display: flex;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.99); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Slide Header */
+    .slide-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .slide-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #a5b4fc;
+      background: rgba(99, 102, 241, 0.15);
+      padding: 4px 12px;
+      border-radius: 20px;
+      border: 1px solid rgba(99, 102, 241, 0.3);
+    }
+
+    .slide-brand-watermark {
+      font-size: 11px;
+      color: var(--text-dim);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* Slide Content Typography */
+    .slide-headline {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(28px, 3.8vw, 44px);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.04em;
+      color: #fff;
+      margin-bottom: 16px;
+    }
+
+    .slide-headline span.highlight {
+      background: linear-gradient(135deg, #a5b4fc, #6ee7b7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .slide-subhead {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      max-width: 820px;
+      margin-bottom: 28px;
+    }
+
+    /* Slide Grids & Layouts */
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+      flex: 1;
+    }
+
+    .grid-4cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 10px;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .stat-box-val {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--accent-emerald);
+      letter-spacing: -0.03em;
+      margin-bottom: 4px;
+    }
+
+    .stat-box-lbl {
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 4px;
+    }
+
+    .stat-box-sub {
+      font-size: 11.5px;
+      color: var(--text-dim);
+    }
+
+    /* Slide Footer */
+    .slide-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      margin-top: 24px;
+      font-size: 12px;
+      color: var(--text-dim);
+    }
+
+    .slide-nav-dots {
+      display: flex;
+      gap: 8px;
+    }
+
+    .nav-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .nav-dot.active {
+      background: var(--accent);
+      width: 24px;
+      border-radius: 10px;
+    }
+
+    /* PRINT / PDF STYLING FOR LINKEDIN CAROUSEL EXPORT */
+    @media print {
+      body { background: #fff !important; color: #000 !important; }
+      .version-switch-bar, .deck-controls, .slide-footer { display: none !important; }
+      .deck-container { padding: 0 !important; max-width: 100% !important; }
+      .slide-stage {
+        border: none !important;
+        box-shadow: none !important;
+        background: #0d101a !important;
+        page-break-after: always;
+        height: 100vh !important;
+        min-height: 100vh !important;
+        border-radius: 0 !important;
+        display: flex !important;
+      }
+      .slide { display: flex !important; page-break-after: always; }
+    }
+
+    @media (max-width: 900px) {
+      .slide-stage { padding: 28px 20px; aspect-ratio: auto; min-height: 600px; }
+      .grid-2col { grid-template-columns: 1fr; }
+      .grid-4cards { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Version Switcher -->
+  <aside class="version-switch-bar">
+    <div style="font-weight: 600; color: #fff;">
+      Om Prathik Kaspa — Performance Marketer
+    </div>
+    <div class="v-pills">
+      <a href="index.html" class="v-pill">⚡ Framer Web Experience</a>
+      <a href="deck.html" class="v-pill active">📑 LinkedIn Slide Deck (PDF)</a>
+      <a href="notion.html" class="v-pill">📝 Notion Growth Hub</a>
+    </div>
+  </aside>
+
+  <main class="deck-container">
+    
+    <!-- Controls Header -->
+    <div class="deck-controls">
+      <div class="counter-badge" id="slide-indicator">
+        Slide 1 of 8 • Pitch Deck
+      </div>
+
+      <div class="ctrl-btns">
+        <button class="btn-ctrl" onclick="prevSlide()">‹ Prev</button>
+        <button class="btn-ctrl" onclick="nextSlide()">Next ›</button>
+        <button class="btn-ctrl btn-print" onclick="window.print()">
+          📥 Print / Save as PDF for LinkedIn
+        </button>
+      </div>
+    </div>
+
+    <!-- Slide Stage -->
+    <div class="slide-stage">
+      
+      <!-- SLIDE 1: COVER / THE BIG HOOK -->
+      <div class="slide active" data-slide="1">
+        <div class="slide-top">
+          <span class="slide-tag">Performance Marketing Portfolio</span>
+          <span class="slide-brand-watermark">Om Prathik Kaspa • 2026</span>
+        </div>
+
+        <div>
+          <h1 class="slide-headline">
+            Managing <span class="highlight">$60K+ Across 10 Meta Ads Accounts</span> in Australia & India.
+          </h1>
+          <p class="slide-subhead">
+            How a data-driven media buying architecture combined with website CRO scales e-commerce checkouts and high-ticket student admissions.
+          </p>
+
+          <div class="grid-4cards">
+            <div class="stat-box">
+              <div class="stat-box-val">10</div>
+              <div class="stat-box-lbl">Ad Accounts</div>
+              <div class="stat-box-sub">6 Australian + 4 Indian</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box-val">$60K+</div>
+              <div class="stat-box-lbl">Managed Spend</div>
+              <div class="stat-box-sub">Sports, Real Estate, Education</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box-val">2.30%</div>
+              <div class="stat-box-lbl">Link CTR Win</div>
+              <div class="stat-box-sub">Total Sports Australia (AU)</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box-val">5-Stage</div>
+              <div class="stat-box-lbl">Full Funnel</div>
+              <div class="stat-box-sub">3s Hook to Closed ROAS</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-footer">
+          <span>Confidential Case Study Presentation</span>
+          <div class="slide-nav-dots" id="dots-container"></div>
+          <span>Use &larr; &rarr; Arrow Keys to Navigate</span>
+        </div>
+      </div>
+
+      <!-- SLIDE 2: THE 10 CLIENT ACCOUNTS -->
+      <div class="slide" data-slide="2">
+        <div class="slide-top">
+          <span class="slide-tag">Client Roster & Reach</span>
+          <span class="slide-brand-watermark">Cross-Border Media Buying</span>
+        </div>
+
+        <div>
+          <h2 class="slide-headline">
+            10 Accounts Across <span class="highlight">8 International Brands</span>
+          </h2>
+          <p class="slide-subhead">
+            Independently managing full-funnel media buying across Australia, India, and global inbound markets (USA, UK, Australia, Thailand).
+          </p>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div class="stat-box" style="border-left: 3px solid #6366f1;">
+              <div style="font-weight: 700; color: #fff; margin-bottom: 8px;">🇦🇺 Australian Portfolio (6 Brands):</div>
+              <ul style="font-size: 13px; color: var(--text-muted); line-height: 1.8; list-style: none;">
+                <li>• <strong>Total Sports Australia</strong> — Multi-brand sports retail & e-com</li>
+                <li>• <strong>Ausstar Sports</strong> — Sporting goods retail warehouse</li>
+                <li>• <strong>Elite Sports</strong> — Custom teamwear & graduation apparel</li>
+                <li>• <strong>Praveen Reddy Properties</strong> — Real estate investment & flips</li>
+                <li>• <strong>One Source Building</strong> — High-ticket marble & garage doors</li>
+                <li>• <strong>Ausstar Promotions</strong> — Corporate B2B merchandise</li>
+              </ul>
+            </div>
+
+            <div class="stat-box" style="border-left: 3px solid #10b981;">
+              <div style="font-weight: 700; color: #fff; margin-bottom: 8px;">🇮🇳 Indian & Global Accounts (4 Accounts):</div>
+              <ul style="font-size: 13px; color: var(--text-muted); line-height: 1.8; list-style: none;">
+                <li>• <strong>CMR Schools — Bolarum</strong> — Student admissions & tours</li>
+                <li>• <strong>CMR Schools — Medchal</strong> — Academic CBSE admissions</li>
+                <li>• <strong>CMR Schools — Nadergul</strong> — Campus walk-in acquisition</li>
+                <li>• <strong>Travel More</strong> — Inbound international tour packages</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-footer">
+          <span>Slide 2 of 8</span>
+          <span>Om Prathik Kaspa • Performance Marketer</span>
+        </div>
+      </div>
+
+      <!-- SLIDE 3: TOTAL SPORTS AUSTRALIA -->
+      <div class="slide" data-slide="3">
+        <div class="slide-top">
+          <span class="slide-tag">Case Study 1 • E-Commerce</span>
+          <span class="slide-brand-watermark">Total Sports Australia</span>
+        </div>
+
+        <div class="grid-2col">
+          <div>
+            <h2 class="slide-headline" style="font-size: 32px;">
+              Scaling Sports Retail to a <span class="highlight">2.30% Link CTR</span>
+            </h2>
+            <p style="font-size: 14px; color: var(--text-muted); line-height: 1.6; margin-bottom: 20px;">
+              Total Sports Australia needed profitable customer acquisition across Black Friday, EOFY, and seasonal cricket launches without audience fatigue.
+            </p>
+
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px;">
+              <div class="stat-box" style="padding: 14px;">
+                <div style="font-size: 22px; font-weight: 800; color: #34d399;">2.30%</div>
+                <div style="font-size: 10px; color: var(--text-dim);">LINK CTR (VS 0.9%)</div>
+              </div>
+              <div class="stat-box" style="padding: 14px;">
+                <div style="font-size: 22px; font-weight: 800; color: #34d399;">5,927</div>
+                <div style="font-size: 10px; color: var(--text-dim);">PAID LINK CLICKS</div>
+              </div>
+              <div class="stat-box" style="padding: 14px;">
+                <div style="font-size: 22px; font-weight: 800; color: #34d399;">$9.99</div>
+                <div style="font-size: 10px; color: var(--text-dim);">AVERAGE CPM (AU)</div>
+              </div>
+            </div>
+
+            <div style="font-size: 13px; color: var(--text-secondary); line-height: 1.6;">
+              <strong>Strategic Pillars:</strong><br>
+              1. Excluded past 14-day purchasers to allocate budget only to new buyers.<br>
+              2. Tested 3 creative angles (hero posters, deal sets, product bundles).<br>
+              3. Embedded Penrith retail warehouse trust anchors to drive store visits.
+            </div>
+          </div>
+
+          <div style="border-radius: 14px; overflow: hidden; border: 1px solid var(--border); max-height: 340px;">
+            <img src="assets/tsa-poster-main.png" alt="TSA Creative" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+        </div>
+
+        <div class="slide-footer">
+          <span>Slide 3 of 8</span>
+          <span>Verified Meta Ads Performance</span>
+        </div>
+      </div>
+
+      <!-- SLIDE 4: CMR SCHOOLS ADMISSIONS -->
+      <div class="slide" data-slide="4">
+        <div class="slide-top">
+          <span class="slide-tag">Case Study 2 • High-Ticket Lead Gen</span>
+          <span class="slide-brand-watermark">CMR Group of Schools</span>
+        </div>
+
+        <div class="grid-2col">
+          <div>
+            <h2 class="slide-headline" style="font-size: 32px;">
+              3-Campus Student <span class="highlight">Admissions Engine</span>
+            </h2>
+            <p style="font-size: 14px; color: var(--text-muted); line-height: 1.6; margin-bottom: 20px;">
+              Generating qualified student admission walk-ins across <strong>Bolarum, Medchal, and Nadergul</strong> campuses in Hyderabad.
+            </p>
+
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px;">
+              <div class="stat-box" style="padding: 14px;">
+                <div style="font-size: 22px; font-weight: 800; color: #34d399;">₹3.45L+</div>
+                <div style="font-size: 10px; color: var(--text-dim);">HISTORICAL SPEND</div>
+              </div>
+              <div class="stat-box" style="padding: 14px;">
+                <div style="font-size: 22px; font-weight: 800; color: #34d399;">3</div>
+                <div style="font-size: 10px; color: var(--text-dim);">CAMPUSES RUN</div>
+              </div>
+              <div class="stat-box" style="padding: 14px;">
+                <div style="font-size: 22px; font-weight: 800; color: #34d399;">₹1.5L/mo</div>
+                <div style="font-size: 10px; color: var(--text-dim);">UPCOMING BUDGET</div>
+              </div>
+            </div>
+
+            <div style="font-size: 13px; color: var(--text-secondary); line-height: 1.6;">
+              <strong>Optimization Approach:</strong><br>
+              • 10 km geofencing around Alwal, Yapral, Trimulgherry & Bolarum.<br>
+              • Targeted parents aged 25–45 categorized by child age brackets.<br>
+              • A/B tested website landing pages vs instant forms, adjusting budget based on counselor contact rates to eliminate junk leads.
+            </div>
+          </div>
+
+          <div style="border-radius: 14px; overflow: hidden; border: 1px solid var(--border); max-height: 340px;">
+            <img src="assets/cmr-poster-main.png" alt="CMR Creative" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+        </div>
+
+        <div class="slide-footer">
+          <span>Slide 4 of 8</span>
+          <span>Education Lead Generation</span>
+        </div>
+      </div>
+
+      <!-- SLIDE 5: TRAVEL MORE & B2B -->
+      <div class="slide" data-slide="5">
+        <div class="slide-top">
+          <span class="slide-tag">Case Study 3 • International Growth</span>
+          <span class="slide-brand-watermark">Travel More & One Source</span>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+          <div class="stat-box">
+            <div style="font-size: 11px; color: #a5b4fc; font-weight: 700; text-transform: uppercase;">Travel More (Global Tour Inbound)</div>
+            <h3 style="font-size: 20px; font-weight: 800; color: #fff; margin: 8px 0 12px;">5.2M+ International Impressions</h3>
+            <p style="font-size: 13px; color: var(--text-muted); line-height: 1.5; margin-bottom: 16px;">
+              Targeted tourists in USA, UK, Australia, and Thailand for custom holiday bookings. Generated 646 domestic leads at ₹119.39 CPL and Australian leads at ₹758 CPL.
+            </p>
+            <div style="display: flex; gap: 14px;">
+              <div><strong style="color:#34d399;">5,200,236</strong> <span style="font-size:11px; color:var(--text-dim);">Impressions</span></div>
+              <div><strong style="color:#34d399;">3,179,291</strong> <span style="font-size:11px; color:var(--text-dim);">Reach</span></div>
+            </div>
+          </div>
+
+          <div class="stat-box">
+            <div style="font-size: 11px; color: #f59e0b; font-weight: 700; text-transform: uppercase;">One Source Building (Australia)</div>
+            <h3 style="font-size: 20px; font-weight: 800; color: #fff; margin: 8px 0 12px;">$7.92 WhatsApp Conversations</h3>
+            <p style="font-size: 13px; color: var(--text-muted); line-height: 1.5; margin-bottom: 16px;">
+              Replaced friction-heavy lead forms with direct-response WhatsApp conversations for garage doors and marble supplies, securing 130+ qualified buyer chats.
+            </p>
+            <div style="display: flex; gap: 14px;">
+              <div><strong style="color:#34d399;">$7.92</strong> <span style="font-size:11px; color:var(--text-dim);">Cost/Chat (Doors)</span></div>
+              <div><strong style="color:#34d399;">91 Chats</strong> <span style="font-size:11px; color:var(--text-dim);">Marble Offer</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-footer">
+          <span>Slide 5 of 8</span>
+          <span>B2B & High-Value Tour Leads</span>
+        </div>
+      </div>
+
+      <!-- SLIDE 6: THE 5-STAGE FUNNEL FRAMEWORK -->
+      <div class="slide" data-slide="6">
+        <div class="slide-top">
+          <span class="slide-tag">The Secret Weapon</span>
+          <span class="slide-brand-watermark">Diagnostic Architecture</span>
+        </div>
+
+        <div>
+          <h2 class="slide-headline" style="font-size: 32px;">
+            The 5-Stage <span class="highlight">Full-Funnel CRO System</span>
+          </h2>
+          <p class="slide-subhead" style="margin-bottom: 20px;">
+            I diagnose campaigns chronologically so we never guess where revenue is being lost:
+          </p>
+
+          <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px;">
+            <div class="stat-box" style="padding: 14px;">
+              <div style="font-size: 12px; font-weight: 800; color: #a5b4fc; margin-bottom: 4px;">01. AUCTION</div>
+              <div style="font-size: 12.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">Delivery Health</div>
+              <div style="font-size: 11px; color: var(--text-dim);">CPM trends, CBO pacing, 2.0-2.5 frequency cap on cold traffic.</div>
+            </div>
+
+            <div class="stat-box" style="padding: 14px;">
+              <div style="font-size: 12px; font-weight: 800; color: #a5b4fc; margin-bottom: 4px;">02. HOOK</div>
+              <div style="font-size: 12.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">Stop & Hold Rate</div>
+              <div style="font-size: 11px; color: var(--text-dim);">3-second hook rate (&ge;25%) & 15-second ThruPlay (&ge;40%).</div>
+            </div>
+
+            <div class="stat-box" style="padding: 14px;">
+              <div style="font-size: 12px; font-weight: 800; color: #a5b4fc; margin-bottom: 4px;">03. INTENT</div>
+              <div style="font-size: 12.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">Link CTR</div>
+              <div style="font-size: 11px; color: var(--text-dim);">Link CTR (&ge;1.2%-2.0%) vs vanity total clicks to ensure cheap CPC.</div>
+            </div>
+
+            <div class="stat-box" style="padding: 14px;">
+              <div style="font-size: 12px; font-weight: 800; color: #a5b4fc; margin-bottom: 4px;">04. CRO</div>
+              <div style="font-size: 12.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">Landing Arrival</div>
+              <div style="font-size: 11px; color: var(--text-dim);">LP View Rate (&ge;75%). If drop-off >25%, PageSpeed & UX fix.</div>
+            </div>
+
+            <div class="stat-box" style="padding: 14px;">
+              <div style="font-size: 12px; font-weight: 800; color: #a5b4fc; margin-bottom: 4px;">05. CLOSING</div>
+              <div style="font-size: 12.5px; font-weight: 700; color: #fff; margin-bottom: 6px;">Sales & ROAS</div>
+              <div style="font-size: 11px; color: var(--text-dim);">Correlating downstream counselor/CRM feedback to ad spend.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-footer">
+          <span>Slide 6 of 8</span>
+          <span>Full-Funnel Performance Auditing</span>
+        </div>
+      </div>
+
+      <!-- SLIDE 7: TECHNICAL TRACKING -->
+      <div class="slide" data-slide="7">
+        <div class="slide-top">
+          <span class="slide-tag">Data Hygiene</span>
+          <span class="slide-brand-watermark">Server-Side Tracking</span>
+        </div>
+
+        <div>
+          <h2 class="slide-headline" style="font-size: 32px;">
+            Technical Infrastructure & <span class="highlight">Clean Data Hygiene</span>
+          </h2>
+          <p class="slide-subhead" style="margin-bottom: 24px;">
+            Meta algorithms can only optimize when fed reliable data. I configure bulletproof tracking architectures:
+          </p>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div class="stat-box">
+              <h4 style="color:#fff; font-size:16px; margin-bottom:10px;">Tracking Stack Setup</h4>
+              <ul style="font-size: 13px; color: var(--text-muted); line-height: 1.8; list-style: none;">
+                <li>• <strong>Google Tag Manager (GTM)</strong> container tags & triggers</li>
+                <li>• <strong>Meta Pixel & Conversions API (CAPI)</strong> server-side events</li>
+                <li>• <strong>Google Analytics 4 (GA4)</strong> e-commerce funnel mapping</li>
+                <li>• <strong>Dynamic UTMs</strong> (`{{campaign.name}}_{{adset.name}}`)</li>
+              </ul>
+            </div>
+
+            <div class="stat-box">
+              <h4 style="color:#fff; font-size:16px; margin-bottom:10px;">Landing Page CRO Auditing</h4>
+              <ul style="font-size: 13px; color: var(--text-muted); line-height: 1.8; list-style: none;">
+                <li>• <strong>Mobile Hero Fold UX:</strong> Eliminating above-the-fold clutter</li>
+                <li>• <strong>Form Friction:</strong> Replacing 7-field forms with 2-step flows</li>
+                <li>• <strong>Google PageSpeed Insights:</strong> Fixing mobile load bottlenecks</li>
+                <li>• <strong>Hotjar Heatmaps:</strong> Reviewing customer drop-off scrolls</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-footer">
+          <span>Slide 7 of 8</span>
+          <span>Technical Architecture</span>
+        </div>
+      </div>
+
+      <!-- SLIDE 8: THE CLOSING OFFER / CTA -->
+      <div class="slide" data-slide="8">
+        <div class="slide-top">
+          <span class="slide-tag">Next Step</span>
+          <span class="slide-brand-watermark">Om Prathik Kaspa</span>
+        </div>
+
+        <div style="text-align: center; max-width: 720px; margin: 0 auto;">
+          <h2 class="slide-headline" style="font-size: 38px;">
+            Let's Audit Your <span class="highlight">Ad Library & Funnel</span>
+          </h2>
+          <p class="slide-subhead" style="margin: 0 auto 32px;">
+            I'll record a personalized <strong>5-minute video teardown (Loom)</strong> highlighting 2 creative hooks you're missing and 1 mobile landing page leak hurting your ROAS.
+          </p>
+
+          <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 32px;">
+            <a href="https://wa.me/919966377325?text=Hi%20Om,%20saw%20your%20LinkedIn%20deck%20and%20wanted%20to%20request%20an%20ad%20audit." target="_blank" class="btn-ctrl" style="background:#10b981; border:none; padding:12px 24px; font-size:14px;">
+              💬 Direct WhatsApp: +91 9966377325
+            </a>
+            <a href="mailto:omkaspa9505@gmail.com?subject=Ad%20Audit%20Inquiry%20via%20LinkedIn%20Deck" class="btn-ctrl" style="padding:12px 24px; font-size:14px;">
+              ✉️ omkaspa9505@gmail.com
+            </a>
+          </div>
+
+          <div style="font-size: 13px; color: var(--text-dim);">
+            Om Prathik Kaspa • BBA (Marketing), KLH Global Business School • Hyderabad, India
+          </div>
+        </div>
+
+        <div class="slide-footer">
+          <span>Slide 8 of 8 • Ready to Scale</span>
+          <span>Available for Retainers & Growth Projects</span>
+        </div>
+      </div>
+
+    </div> <!-- /slide-stage -->
+
+  </main>
+
+  <script>
+    let currentSlide = 1;
+    const totalSlides = 8;
+
+    function renderDots() {
+      const container = document.getElementById('dots-container');
+      container.innerHTML = '';
+      for (let i = 1; i <= totalSlides; i++) {
+        const dot = document.createElement('div');
+        dot.className = `nav-dot ${i === currentSlide ? 'active' : ''}`;
+        dot.onclick = () => goToSlide(i);
+        container.appendChild(dot);
+      }
+    }
+
+    function updateSlide() {
+      document.querySelectorAll('.slide').forEach(s => s.classList.remove('active'));
+      const activeSlide = document.querySelector(`.slide[data-slide="${currentSlide}"]`);
+      if (activeSlide) activeSlide.classList.add('active');
+
+      document.getElementById('slide-indicator').textContent = `Slide ${currentSlide} of ${totalSlides} • Pitch Deck`;
+      renderDots();
+    }
+
+    function nextSlide() {
+      if (currentSlide < totalSlides) {
+        currentSlide++;
+        updateSlide();
+      }
+    }
+
+    function prevSlide() {
+      if (currentSlide > 1) {
+        currentSlide--;
+        updateSlide();
+      }
+    }
+
+    function goToSlide(n) {
+      currentSlide = n;
+      updateSlide();
+    }
+
+    // Keyboard Arrow Keys
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === ' ') {
+        nextSlide();
+      } else if (e.key === 'ArrowLeft') {
+        prevSlide();
+      }
+    });
+
+    renderDots();
+  </script>
+</body>
+</html>

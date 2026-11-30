@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Om Prathik Kaspa — Growth & Media Buying Hub (Notion Edition)</title>
+  <meta name="description" content="Notion-style performance marketing portfolio by Om Prathik Kaspa. Documenting $60K+ ad spend across 10 Meta Ads accounts.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #191919;
+      --text: #d4d4d4;
+      --text-bold: #ffffff;
+      --text-muted: #8c8c8c;
+      --border: rgba(255, 255, 255, 0.09);
+      --callout-bg: #222222;
+      --card-bg: #202020;
+      --accent: #6366f1;
+      --tag-blue: rgba(59, 130, 246, 0.2);
+      --tag-green: rgba(16, 185, 129, 0.2);
+      --tag-amber: rgba(245, 158, 11, 0.2);
+    }
+
+    body.light-mode {
+      --bg: #ffffff;
+      --text: #37352f;
+      --text-bold: #111111;
+      --text-muted: #787774;
+      --border: rgba(55, 53, 47, 0.12);
+      --callout-bg: #f7f6f3;
+      --card-bg: #fbfbfa;
+      --accent: #4f46e5;
+      --tag-blue: rgba(59, 130, 246, 0.15);
+      --tag-green: rgba(16, 185, 129, 0.15);
+      --tag-amber: rgba(245, 158, 11, 0.15);
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, sans-serif;
+      font-size: 14.5px;
+      line-height: 1.65;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* Top Version Switcher Bar */
+    .version-switch-bar {
+      background: rgba(20, 20, 20, 0.95);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    body.light-mode .version-switch-bar {
+      background: rgba(250, 250, 250, 0.95);
+    }
+
+    .v-pills {
+      display: flex;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 3px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+    }
+
+    .v-pill {
+      color: var(--text-muted);
+      padding: 4px 12px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 11px;
+      transition: all 0.2s;
+    }
+
+    .v-pill.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    /* Notion Cover Banner */
+    .notion-cover {
+      height: 180px;
+      background: linear-gradient(135deg, #1e1b4b 0%, #064e3b 50%, #1e293b 100%);
+      width: 100%;
+      position: relative;
+    }
+
+    /* Notion Layout Container */
+    .notion-page {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 40px 96px;
+      position: relative;
+    }
+
+    /* Notion Icon */
+    .notion-icon-wrap {
+      margin-top: -46px;
+      margin-bottom: 24px;
+      display: inline-block;
+    }
+
+    .notion-icon {
+      font-size: 64px;
+      line-height: 1;
+      filter: drop-shadow(0 4px 12px rgba(0,0,0,0.4));
+    }
+
+    /* Breadcrumb */
+    .notion-breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .notion-title {
+      font-size: 34px;
+      font-weight: 700;
+      color: var(--text-bold);
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+      line-height: 1.2;
+    }
+
+    .notion-desc {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    /* Notion Callout Box */
+    .notion-callout {
+      background: var(--callout-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 16px 20px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 28px;
+    }
+
+    .callout-icon {
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .callout-body {
+      flex: 1;
+      font-size: 13.5px;
+    }
+
+    .callout-body strong {
+      color: var(--text-bold);
+    }
+
+    /* Section Headers */
+    .notion-h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-bold);
+      margin: 36px 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+
+    /* Notion Toggles */
+    .notion-toggle {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      margin-bottom: 12px;
+      background: var(--card-bg);
+      overflow: hidden;
+    }
+
+    .toggle-header {
+      padding: 14px 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+      font-weight: 600;
+      color: var(--text-bold);
+      font-size: 14px;
+    }
+
+    .toggle-header:hover {
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .toggle-arrow {
+      font-size: 11px;
+      color: var(--text-muted);
+      transition: transform 0.2s ease;
+    }
+
+    .notion-toggle.open .toggle-arrow {
+      transform: rotate(90deg);
+    }
+
+    .toggle-content {
+      display: none;
+      padding: 18px 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .notion-toggle.open .toggle-content {
+      display: block;
+    }
+
+    /* Notion Database Table */
+    .notion-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      margin-bottom: 28px;
+    }
+
+    .notion-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      text-align: left;
+    }
+
+    .notion-table th {
+      background: rgba(255, 255, 255, 0.03);
+      padding: 10px 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+    }
+
+    .notion-table td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .notion-tag {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .tag-blue { background: var(--tag-blue); color: #60a5fa; }
+    .tag-green { background: var(--tag-green); color: #34d399; }
+    .tag-amber { background: var(--tag-amber); color: #fbbf24; }
+
+    /* Notion Board View (Kanban) */
+    .kanban-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-bottom: 28px;
+      overflow-x: auto;
+    }
+
+    .kanban-col {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px;
+    }
+
+    .kanban-header {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-bold);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .kanban-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 10px;
+      font-size: 11.5px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .kanban-card strong {
+      display: block;
+      color: var(--text-bold);
+      margin-bottom: 4px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      transition: all 0.2s;
+    }
+
+    .btn-theme {
+      background: transparent;
+      color: var(--text-muted);
+    }
+
+    .btn-theme:hover {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-bold);
+    }
+
+    @media (max-width: 768px) {
+      .notion-page { padding: 0 18px 64px; }
+      .kanban-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Switcher -->
+  <aside class="version-switch-bar">
+    <div style="font-weight: 600;">
+      Om Prathik Kaspa — Workspace Portfolio
+    </div>
+    <div style="display: flex; align-items: center; gap: 10px;">
+      <button class="btn btn-theme" onclick="toggleTheme()">🌓 Toggle Mode</button>
+      <div class="v-pills">
+        <a href="index.html" class="v-pill">⚡ Framer Web Experience</a>
+        <a href="deck.html" class="v-pill">📑 LinkedIn Slide Deck</a>
+        <a href="notion.html" class="v-pill active">📝 Notion Growth Hub</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Notion Cover -->
+  <div class="notion-cover"></div>
+
+  <main class="notion-page">
+    
+    <!-- Notion Icon -->
+    <div class="notion-icon-wrap">
+      <div class="notion-icon">⚡</div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="notion-breadcrumb">
+      <span>Workspace</span>
+      <span>/</span>
+      <span>Freelance Operations</span>
+      <span>/</span>
+      <span style="color: var(--text-bold);">Performance Marketing & CRO</span>
+    </div>
+
+    <h1 class="notion-title">Om Prathik Kaspa</h1>
+    <p class="notion-desc">
+      Performance Marketer independently managing <strong>10 Meta Ads accounts ($60K+ spend)</strong> for Australian and Indian businesses. Specializing in e-commerce scale, education lead generation, and full-funnel CRO.
+    </p>
+
+    <!-- Quick Callout -->
+    <div class="notion-callout">
+      <div class="callout-icon">💡</div>
+      <div class="callout-body">
+        <strong>Executive Summary:</strong> Currently driving growth at <strong>Triva Digitals</strong>. Managing 6 Australian brands (Total Sports AU, Ausstar Sports, Elite Sports, Praveen Reddy Properties, One Source Building, Ausstar Promotions) and 4 Indian accounts (CMR Schools Bolarum, Medchal, Nadergul & Travel More).
+      </div>
+    </div>
+
+    <!-- DATABASE TABLE OF ALL 10 AD ACCOUNTS -->
+    <h2 class="notion-h2">📊 Master Ad Accounts Database (10 Managed Accounts)</h2>
+    <div class="notion-table-wrap">
+      <table class="notion-table">
+        <thead>
+          <tr>
+            <th>Account Name</th>
+            <th>Market</th>
+            <th>Industry</th>
+            <th>Spend / Scale</th>
+            <th>Key Outcome / Benchmark</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Total Sports Australia</strong></td>
+            <td>🇦🇺 Australia</td>
+            <td>Sports Retail & E-Com</td>
+            <td>$2,569.58 (Featured)</td>
+            <td><strong>2.30% Link CTR</strong> (5,927 link clicks, $9.99 CPM)</td>
+            <td><span class="notion-tag tag-green">Primary Win</span></td>
+          </tr>
+          <tr>
+            <td><strong>CMR Schools (Bolarum)</strong></td>
+            <td>🇮🇳 Hyderabad</td>
+            <td>K-12 Education</td>
+            <td>₹38,066.69</td>
+            <td>10km Geofenced Admissions Leads</td>
+            <td><span class="notion-tag tag-blue">Active</span></td>
+          </tr>
+          <tr>
+            <td><strong>CMR Schools (Medchal)</strong></td>
+            <td>🇮🇳 Hyderabad</td>
+            <td>K-12 Education</td>
+            <td>₹1,17,628.12</td>
+            <td>Multi-slide Carousel & Website Leads</td>
+            <td><span class="notion-tag tag-blue">Active</span></td>
+          </tr>
+          <tr>
+            <td><strong>CMR Schools (Nadergul)</strong></td>
+            <td>🇮🇳 Hyderabad</td>
+            <td>K-12 Education</td>
+            <td>₹1,90,110.04</td>
+            <td>Consolidated ₹3.45L+ admissions engine</td>
+            <td><span class="notion-tag tag-blue">Active</span></td>
+          </tr>
+          <tr>
+            <td><strong>Travel More</strong></td>
+            <td>🌍 Global Inbound</td>
+            <td>Tourism & Packages</td>
+            <td>₹2,84,657.97</td>
+            <td><strong>5.2M+ Impressions</strong>, 3.17M Reach, ₹119 CPL</td>
+            <td><span class="notion-tag tag-green">Scaled</span></td>
+          </tr>
+          <tr>
+            <td><strong>Praveen Reddy Properties</strong></td>
+            <td>🇦🇺 Australia</td>
+            <td>Real Estate Flips</td>
+            <td>$19,570.78</td>
+            <td>147 campaigns, property investor inquiries</td>
+            <td><span class="notion-tag tag-blue">Managed</span></td>
+          </tr>
+          <tr>
+            <td><strong>One Source Building</strong></td>
+            <td>🇦🇺 AU & NZ</td>
+            <td>Building Supplies</td>
+            <td>$1,380.89</td>
+            <td><strong>$7.92 / WhatsApp chat</strong> for garage doors</td>
+            <td><span class="notion-tag tag-amber">Direct Chat</span></td>
+          </tr>
+          <tr>
+            <td><strong>Elite Sports</strong></td>
+            <td>🇦🇺 Australia</td>
+            <td>Custom Jerseys</td>
+            <td>$9,986.88</td>
+            <td>62,565 3s video plays, PageSpeed CRO audit</td>
+            <td><span class="notion-tag tag-blue">Video + CRO</span></td>
+          </tr>
+          <tr>
+            <td><strong>Ausstar Sports</strong></td>
+            <td>🇦🇺 Australia</td>
+            <td>Sporting Goods</td>
+            <td>$8,609.81</td>
+            <td>301k reach, 745k impressions</td>
+            <td><span class="notion-tag tag-blue">Managed</span></td>
+          </tr>
+          <tr>
+            <td><strong>Ausstar Promotions</strong></td>
+            <td>🇦🇺 Australia</td>
+            <td>B2B Merchandise</td>
+            <td>$317.71</td>
+            <td>Bulk corporate gifting promotions</td>
+            <td><span class="notion-tag tag-blue">B2B</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- NOTION TOGGLE CASE STUDIES -->
+    <h2 class="notion-h2">📁 In-Depth Case Study Toggles (Click to expand)</h2>
+
+    <!-- TOGGLE 1 -->
+    <div class="notion-toggle open">
+      <div class="toggle-header" onclick="toggleNotion(this)">
+        <span>🛍️ Case Study 1: Total Sports Australia — Black Friday & Retail Scaling</span>
+        <span class="toggle-arrow">▶</span>
+      </div>
+      <div class="toggle-content">
+        <p style="margin-bottom: 12px;">
+          <strong>The Context:</strong> Multi-brand sporting goods retailer selling cricket gear, soccer equipment, and seasonal sports products in Australia through physical retail (Penrith, NSW) and online store.
+        </p>
+        <p style="margin-bottom: 12px;">
+          <strong>The Media Buying Execution:</strong>
+          <br>• Structured Advantage Campaign Budget (CBO) separating cold interests from 90-day warm engagers.
+          <br>• Excluded recent 14-day purchasers to eliminate wasted budget on recently converted buyers.
+          <br>• Dynamic UTM taxonomy linking campaign source directly to Shopify / GA4 attribution.
+          <br>• Realized a <strong>2.30% link CTR</strong> and <strong>5,927 clicks</strong> at an average CPM of $9.99 AUD.
+        </p>
+        <img src="assets/tsa-poster-main.png" alt="TSA Poster" style="border-radius: 6px; border: 1px solid var(--border); max-width: 380px; margin-top: 10px;">
+      </div>
+    </div>
+
+    <!-- TOGGLE 2 -->
+    <div class="notion-toggle">
+      <div class="toggle-header" onclick="toggleNotion(this)">
+        <span>🏫 Case Study 2: CMR Schools — 3-Campus Admissions Engine</span>
+        <span class="toggle-arrow">▶</span>
+      </div>
+      <div class="toggle-content">
+        <p style="margin-bottom: 12px;">
+          <strong>The Context:</strong> Managing student admissions across 3 independent campuses in Hyderabad: Bolarum, Medchal, and Nadergul.
+        </p>
+        <p style="margin-bottom: 12px;">
+          <strong>The Media Buying Execution:</strong>
+          <br>• 10 km geofenced radius surrounding each campus location to focus exclusively on local commuting parents.
+          <br>• Filtered parent demographics (ages 25–45) categorized by preschool, primary, and secondary school stages.
+          <br>• Pitted Website Leads against Instant Forms, using weekly sales team call feedback to eliminate unresponsive leads.
+          <br>• Combined historical spend of ₹3.45L+ across accounts with an upcoming ₹1.5L/mo scale phase.
+        </p>
+        <img src="assets/cmr-poster-main.png" alt="CMR Poster" style="border-radius: 6px; border: 1px solid var(--border); max-width: 380px; margin-top: 10px;">
+      </div>
+    </div>
+
+    <!-- TOGGLE 3 -->
+    <div class="notion-toggle">
+      <div class="toggle-header" onclick="toggleNotion(this)">
+        <span>✈️ Case Study 3: Travel More — 5.2M International Impressions</span>
+        <span class="toggle-arrow">▶</span>
+      </div>
+      <div class="toggle-content">
+        <p style="margin-bottom: 12px;">
+          <strong>The Context:</strong> Indian tour package operator generating holiday inquiries from travelers in the USA, UK, Australia, and Thailand.
+        </p>
+        <p>
+          <strong>Outcome:</strong> Reached 3.17M+ unique travelers with over 5.2M impressions. Generated domestic travel leads at ₹119.39 CPL and high-ticket Australian package inquiries at ₹758 CPL.
+        </p>
+      </div>
+    </div>
+
+    <!-- THE 5-STAGE FUNNEL AS A NOTION KANBAN BOARD -->
+    <h2 class="notion-h2">📋 The 5-Stage Full-Funnel Framework (Kanban View)</h2>
+    <div class="kanban-grid">
+      <div class="kanban-col">
+        <div class="kanban-header">01. Delivery</div>
+        <div class="kanban-card">
+          <strong>CPM & Frequency</strong>
+          Audit auction health & cap cold frequency at 2.0-2.5.
+        </div>
+      </div>
+
+      <div class="kanban-col">
+        <div class="kanban-header">02. Creative Hook</div>
+        <div class="kanban-card">
+          <strong>3s Stop Rate &ge; 25%</strong>
+          15s ThruPlay &ge; 40% to prevent ad fatigue.
+        </div>
+      </div>
+
+      <div class="kanban-col">
+        <div class="kanban-header">03. Traffic Intent</div>
+        <div class="kanban-card">
+          <strong>Link CTR &ge; 1.5%</strong>
+          Filtering vanity clicks for high-intent outbound traffic.
+        </div>
+      </div>
+
+      <div class="kanban-col">
+        <div class="kanban-header">04. Landing CRO</div>
+        <div class="kanban-card">
+          <strong>LPV Rate &ge; 75%</strong>
+          Mobile PageSpeed audit & 2-step form reduction.
+        </div>
+      </div>
+
+      <div class="kanban-col">
+        <div class="kanban-header">05. Downstream ROI</div>
+        <div class="kanban-card">
+          <strong>Sales & CPL</strong>
+          Syncing with client sales feedback to close admissions/orders.
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT / AUDIT CALLOUT -->
+    <h2 class="notion-h2">📬 Get In Touch / Request Ad Audit</h2>
+    <div class="notion-callout" style="background: rgba(99, 102, 241, 0.1); border-color: rgba(99, 102, 241, 0.3);">
+      <div class="callout-icon">⚡</div>
+      <div class="callout-body">
+        <strong>Free 5-Minute Loom Audit:</strong> Want to see where your Meta ad account or landing page is leaking money? Send me your website or Meta Ad Library link and I'll send a 5-minute video teardown.
+        <div style="margin-top: 14px; display: flex; gap: 12px; flex-wrap: wrap;">
+          <a href="https://wa.me/919966377325?text=Hi%20Om,%20saw%20your%20Notion%20hub%20and%20wanted%20to%20request%20an%20ad%20audit." target="_blank" class="btn" style="background: #10b981; color: #fff; border: none;">
+            💬 WhatsApp: +91 9966377325
+          </a>
+          <a href="mailto:omkaspa9505@gmail.com?subject=Inquiry%20via%20Notion%20Hub" class="btn" style="background: rgba(255,255,255,0.08); color: var(--text-bold);">
+            ✉️ omkaspa9505@gmail.com
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    function toggleNotion(header) {
+      const toggle = header.parentElement;
+      toggle.classList.toggle('open');
+    }
+
+    function toggleTheme() {
+      document.body.classList.toggle('light-mode');
+    }
+  </script>
+</body>
+</html>
