@@ -108,6 +108,7 @@
     .ed-section {
       padding: 72px 0;
       position: relative;
+      overflow-x: clip;
     }
 
     .ed-rule-sep {
@@ -368,6 +369,111 @@
     .nav-cta-link:hover {
       background: var(--ink);
       transform: translateY(-1px);
+    }
+
+    .nav-cta-link .cta-mobile,
+    .hero-avail-badge .avail-mobile,
+    .mobile-swipe-hint,
+    .tp-marquee-stage,
+    .pm-marquee-stage {
+      display: none;
+    }
+
+    /* Sticky Top Continuous Reading Progress Bar */
+    .nav-scroll-progress {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 2.5px;
+      background: rgba(109, 11, 14, 0.08);
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .nav-scroll-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--burgundy) 0%, #9E1C20 100%);
+      border-radius: 0 2px 2px 0;
+      will-change: width;
+    }
+
+    /* Continuous Full-Bleed Editorial Ticker Ribbon */
+    .ed-marquee-band {
+      background: var(--paper-light);
+      border-top: 1px solid var(--rule-strong);
+      border-bottom: 1px solid var(--rule-strong);
+      overflow: hidden;
+      padding: 11px 0;
+      user-select: none;
+    }
+
+    .ed-marquee-track {
+      display: flex;
+      align-items: center;
+      width: max-content;
+      will-change: transform;
+      animation: edMarqueeLeft 32s linear infinite;
+    }
+
+    .ed-marquee-band:hover .ed-marquee-track,
+    .ed-marquee-band:active .ed-marquee-track {
+      animation-play-state: paused;
+    }
+
+    .ed-marquee-group {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding-right: 20px;
+    }
+
+    .ed-marquee-item {
+      font-family: var(--font-display);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.95px;
+      text-transform: uppercase;
+      color: var(--ink);
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .ed-marquee-item strong {
+      color: var(--burgundy);
+      font-weight: 900;
+    }
+
+    .ed-marquee-sep {
+      color: var(--burgundy);
+      font-size: 10px;
+      line-height: 1;
+    }
+
+    @keyframes edMarqueeLeft {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    @keyframes edMarqueeRight {
+      0% { transform: translate3d(-50%, 0, 0); }
+      100% { transform: translate3d(0, 0, 0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ed-marquee-track,
+      .tp-marquee-track,
+      .pm-marquee-track {
+        animation: none !important;
+      }
+      .ed-marquee-band,
+      .tp-marquee-stage,
+      .pm-marquee-stage {
+        overflow-x: auto !important;
+      }
     }
 
     /* =====================================================================
@@ -2803,9 +2909,9 @@
 
     @media (max-width: 680px) {
       .container { padding: 0 18px; }
-      .ed-section { padding: 46px 0; }
-      .torn-band-inner { padding: 36px 18px 40px; }
-      .split-head-row { gap: 10px; margin-bottom: 24px; }
+      .ed-section { padding: 40px 0; }
+      .torn-band-inner { padding: 32px 18px 36px; }
+      .split-head-row { gap: 10px; margin-bottom: 20px; }
       .about-left-rail { justify-content: center; }
       .polaroid-frame { transform: none; max-width: 310px; }
       .polaroid-link-item {
@@ -2815,40 +2921,247 @@
         font-size: 12.5px;
       }
       .polaroid-links { gap: 4px; padding-top: 10px; }
-      .nav-brand { font-size: 14.5px; }
-      .nav-cta-link { font-size: 10.5px; padding: 8px 13px; min-height: 38px; }
-      .hero-section { padding-top: 38px; }
+      .top-nav { padding: 11px 0; }
+      .nav-inner { gap: 8px; }
+      .nav-brand { font-size: 14.2px; flex-shrink: 0; }
+      .nav-cta-link .cta-desktop { display: none; }
+      .nav-cta-link .cta-mobile { display: inline; }
+      .nav-cta-link { font-size: 10.5px; padding: 7px 12px; min-height: 36px; }
+      .nav-menu-toggle { width: 38px; height: 38px; }
+      .hero-section { padding-top: 20px; }
       .hero-avail-badge {
-        font-size: 10.5px;
-        padding: 7px 14px;
-        flex-wrap: wrap;
+        font-size: 9.8px;
+        letter-spacing: 0.55px;
+        padding: 6px 12px;
+        gap: 7px;
+        flex-wrap: nowrap;
         text-align: center;
-        line-height: 1.4;
+        line-height: 1.2;
+        margin-bottom: 14px;
       }
-      .hero-giant-title { font-size: clamp(52px, 15.5vw, 84px); line-height: 0.92; }
+      .hero-avail-badge .avail-desktop { display: none; }
+      .hero-avail-badge .avail-mobile { display: inline; white-space: nowrap; }
+      .hero-wordmark-lockup { margin-bottom: 6px; }
+      .hero-giant-title { font-size: clamp(50px, 15.2vw, 78px); line-height: 0.9; }
       .hero-script-overlay {
-        font-size: clamp(26px, 7vw, 38px);
+        font-size: clamp(23px, 6.4vw, 34px);
         padding-right: 0;
         text-align: center;
-        margin-top: 4px;
+        margin-top: 2px;
       }
-      .hero-flatlay-stage { max-width: 100%; margin: 28px auto 34px; gap: 20px; }
-      .flatlay-note-card { padding: 20px 18px; }
-      .flatlay-center-card { padding: 30px 18px 24px; }
-      .center-card-stat { font-size: clamp(32px, 9.5vw, 44px); }
+      .hero-tagline-row { margin-top: 8px; gap: 3px; }
+      .hero-owner-name { font-size: 17.5px; letter-spacing: 0.9px; }
+      .hero-quote-line { font-size: 13.5px; }
+      .hero-flatlay-stage {
+        max-width: 100%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin: 22px auto 26px;
+        align-items: stretch;
+      }
+      .flatlay-center-card {
+        order: -1;
+        grid-column: 1 / -1;
+        transform: none;
+        padding: 24px 16px 20px;
+      }
+      .binder-clip-svg { width: 38px; height: 38px; top: -21px; }
+      .center-card-kicker { font-size: 9.8px; margin-bottom: 6px; }
+      .center-card-stat { font-size: clamp(32px, 9.2vw, 42px); margin-bottom: 4px; }
+      .center-card-sub { font-size: 21px; margin-bottom: 8px; }
+      .center-card-copy { font-size: 12px; line-height: 1.45; margin-bottom: 14px; }
+      .center-card-actions { gap: 8px; }
       .btn-cream-solid, .btn-cream-ghost {
         min-height: 40px;
+        padding: 8px 14px;
+        font-size: 11.5px;
         display: inline-flex;
         align-items: center;
         justify-content: center;
       }
+      .flatlay-note-wrap { display: flex; flex-direction: column; min-width: 0; }
+      .flatlay-note-card {
+        height: 100%;
+        padding: 14px 12px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+      }
+      .flatlay-left { transform: rotate(-1deg); }
+      .flatlay-right { transform: rotate(1deg); }
+      .flatlay-metric { font-size: 29px; margin-bottom: 4px; }
+      .flatlay-label { font-size: 11px; letter-spacing: 0.3px; margin-bottom: 4px; }
+      .flatlay-desc { font-size: 11px; line-height: 1.38; }
+      .flatlay-cursive-callout { display: none; }
+      .hero-kpi-grid { padding: 10px 0 14px; gap: 10px 8px; }
+      .hero-kpi-cell { padding: 4px 6px; }
+      .hero-kpi-cell:last-child { padding-top: 10px; }
+      .hero-kpi-val { font-size: 26px; }
+      .hero-kpi-lbl { font-size: 10.5px; }
+      .ed-marquee-band { padding: 9px 0; }
+      .ed-marquee-item { font-size: 10.5px; letter-spacing: 0.75px; gap: 8px; }
       .cred-card { padding: 18px 16px; }
       .cred-live-badge, .cred-scope-pill, .edu-year-pill { font-size: 10.5px; }
       .cred-eyebrow, .cred-pill-dark { font-size: 11px; }
       .about-metrics-split { grid-template-columns: 1fr; gap: 12px; }
       .about-stat-divider { width: 100%; height: 1px; }
-      .services-grid-8 { grid-template-columns: 1fr; }
-      .tp-logo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
+
+      /* Mobile Swipe Cue Pill + Continuous Horizontal Snap Strips */
+      .mobile-swipe-hint {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: var(--font-display);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.7px;
+        text-transform: uppercase;
+        color: var(--burgundy);
+        background: rgba(109, 11, 14, 0.07);
+        border: 1px solid rgba(109, 11, 14, 0.22);
+        border-radius: 999px;
+        padding: 5px 12px;
+        margin: 12px 0 8px;
+      }
+      .mobile-swipe-hint .swipe-pill-count {
+        color: var(--ink-muted);
+        font-weight: 700;
+      }
+      .services-grid-8,
+      .niche-grid,
+      .teardown-grid {
+        display: grid;
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        overflow-x: auto;
+        overflow-y: visible;
+        scroll-snap-type: x mandatory;
+        scroll-padding-left: 18px;
+        margin-inline: -18px;
+        width: calc(100% + 36px);
+        max-width: none;
+        padding: 4px 18px 14px;
+        gap: 12px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+        scrollbar-color: rgba(109, 11, 14, 0.38) rgba(27, 25, 24, 0.07);
+      }
+      .services-grid-8 { grid-auto-columns: 79%; margin-top: 2px; }
+      .niche-grid { grid-auto-columns: 76%; margin-top: 2px; }
+      .teardown-grid { grid-auto-columns: 84%; margin-top: 2px; }
+      .services-grid-8 > *,
+      .niche-grid > *,
+      .teardown-grid > * {
+        scroll-snap-align: start;
+        min-width: 0;
+        height: 100%;
+      }
+      .services-grid-8::-webkit-scrollbar,
+      .niche-grid::-webkit-scrollbar,
+      .teardown-grid::-webkit-scrollbar { height: 5px; }
+      .services-grid-8::-webkit-scrollbar-track,
+      .niche-grid::-webkit-scrollbar-track,
+      .teardown-grid::-webkit-scrollbar-track {
+        background: rgba(27, 25, 24, 0.08);
+        border-radius: 999px;
+        margin-inline: 18px;
+      }
+      .services-grid-8::-webkit-scrollbar-thumb,
+      .niche-grid::-webkit-scrollbar-thumb,
+      .teardown-grid::-webkit-scrollbar-thumb {
+        background: rgba(109, 11, 14, 0.35);
+        border-radius: 999px;
+      }
+
+      /* Continuous Dual-Track Mobile Tool Marquee (#skills) */
+      #skills .tp-logo-grid { display: none; }
+      #skills .tp-marquee-stage {
+        display: flex;
+        flex-direction: column;
+        gap: 11px;
+        margin: 20px -18px 0;
+        width: calc(100% + 36px);
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+        mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+      }
+      .tp-marquee-row { width: 100%; overflow: hidden; }
+      .tp-marquee-track {
+        display: flex;
+        width: max-content;
+        will-change: transform;
+        animation: edMarqueeLeft 28s linear infinite;
+      }
+      .tp-marquee-row.is-reverse .tp-marquee-track {
+        animation: edMarqueeRight 31s linear infinite;
+      }
+      .tp-marquee-stage:hover .tp-marquee-track,
+      .tp-marquee-stage:active .tp-marquee-track {
+        animation-play-state: paused;
+      }
+      .tp-marquee-set {
+        display: flex;
+        gap: 10px;
+        padding-right: 10px;
+      }
+      .tp-marquee-stage .tp-tool-item {
+        width: 124px;
+        flex-shrink: 0;
+        background: var(--paper-card);
+        border: 1px solid var(--rule);
+        border-radius: 10px;
+        padding: 12px 10px;
+        gap: 8px;
+        box-shadow: 0 3px 8px rgba(27, 25, 24, 0.04);
+      }
+      .tp-marquee-stage .tp-tool-mark {
+        width: 42px;
+        height: 42px;
+        background: transparent;
+        border: none;
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0;
+      }
+      .tp-marquee-stage .tp-tool-name { font-size: 11px; line-height: 1.25; }
+
+      /* Continuous Dark Burgundy Stack Ribbon (#pm-philosophy) */
+      .pm-tools-dock { display: none; }
+      .pm-marquee-stage {
+        display: block;
+        margin: 22px -18px 0;
+        width: calc(100% + 36px);
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+        mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+      }
+      .pm-marquee-track {
+        display: flex;
+        width: max-content;
+        will-change: transform;
+        animation: edMarqueeLeft 26s linear infinite;
+      }
+      .pm-marquee-stage:hover .pm-marquee-track,
+      .pm-marquee-stage:active .pm-marquee-track {
+        animation-play-state: paused;
+      }
+      .pm-marquee-set {
+        display: flex;
+        gap: 10px;
+        padding-right: 10px;
+      }
+      .pm-marquee-stage .pm-tool-tile {
+        width: 154px;
+        flex-shrink: 0;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        text-align: left;
+        padding: 10px 12px;
+        gap: 10px;
+      }
+      .pm-marquee-stage .pm-tool-name { font-size: 11.5px; line-height: 1.25; }
+
       .case-editorial-sheet { padding: 22px 16px; }
       .case-logo-frame { width: 118px; height: 60px; }
       .case-proj-tag { font-size: 11px; line-height: 1.4; }
@@ -2856,21 +3169,6 @@
       .case-overview-grid { grid-template-columns: 1fr; padding: 14px 12px; }
       .case-ov-col { padding: 10px 6px; border-bottom: 1px solid var(--rule); }
       .case-ov-col:last-child { border-bottom: none; }
-      .niche-grid { grid-template-columns: 1fr; }
-      .pm-tools-dock {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-      }
-      .pm-tool-tile {
-        width: 100%;
-        flex-direction: row;
-        justify-content: flex-start;
-        text-align: left;
-        padding: 11px 12px;
-        gap: 10px;
-      }
-      .pm-tool-name { font-size: 11.5px; }
       .bg-ui-step-pill, .bg-tag-ok, .bg-tag-red, .case-branch-num,
       .aud-stage-pill, .fc-fork-tag, .fc-diag-outcome-badge { font-size: 10.5px; }
       .fc-desktop-split, .fc-merge-connector { display: none; }
@@ -2898,8 +3196,10 @@
 
     @media (max-width: 420px) {
       .nav-brand { font-size: 13.8px; }
-      .nav-cta-link { font-size: 10px; padding: 7px 11px; }
-      .center-card-sub { font-size: 22px; }
+      .nav-cta-link { font-size: 10px; padding: 7px 10px; }
+      .hero-avail-badge { font-size: 9.3px; letter-spacing: 0.4px; padding: 5px 10px; }
+      .center-card-sub { font-size: 20px; }
+      .flatlay-metric { font-size: 27px; }
       .ec-proof-cell { padding: 8px 8px; }
       .ec-proof-lbl { font-size: 10.5px; }
     }
@@ -2926,7 +3226,8 @@
 
       <div class="nav-right-actions">
         <a href="#contact" class="nav-cta-link">
-          Open for Freelance &#8599;
+          <span class="cta-desktop">Open for Freelance &#8599;</span>
+          <span class="cta-mobile">Freelance &#8599;</span>
         </a>
         <button type="button" id="mobileMenuBtn" class="nav-menu-toggle" aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="Open section menu">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
@@ -2951,6 +3252,7 @@
         <a href="#contact" class="mobile-nav-link is-accent"><span>Get in Touch</span><span>&#8599;</span></a>
       </div>
     </nav>
+    <div class="nav-scroll-progress" aria-hidden="true"><div class="nav-scroll-fill" id="navScrollFill"></div></div>
   </header>
 
   <!-- =====================================================================
@@ -2960,7 +3262,8 @@
     <div class="container">
       <a href="#contact" class="hero-avail-badge">
         <span class="live-dot"></span>
-        Open for Freelance Projects Worldwide &bull; AU &middot; US &middot; UK &middot; IN &#8599;
+        <span class="avail-desktop">Open for Freelance Projects Worldwide &bull; AU &middot; US &middot; UK &middot; IN &#8599;</span>
+        <span class="avail-mobile">Open for Freelance &bull; AU &middot; US &middot; UK &middot; IN &#8599;</span>
       </a>
 
       <div>
@@ -3069,6 +3372,32 @@
       </svg>
     </div>
   </section>
+
+  <!-- Continuous Full-Bleed Editorial Ticker Ribbon -->
+  <div class="ed-marquee-band" aria-label="Performance marketing highlights ticker">
+    <div class="ed-marquee-track">
+      <div class="ed-marquee-group">
+        <span class="ed-marquee-item"><strong>12.90x</strong> Peak ROAS <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item"><strong>$60K+</strong> Managed Ad Spend <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item">Full-Funnel Meta Ads <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item">Elementor Landing Pages <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item">GTM Pixel + CAPI Tracking <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item">Microsoft Clarity CRO <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item"><strong>6 AU + 4 IN</strong> Client Accounts <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item"><strong>&#8377;86.54</strong> Best Verified CPL <span class="ed-marquee-sep">&#9670;</span></span>
+      </div>
+      <div class="ed-marquee-group" aria-hidden="true">
+        <span class="ed-marquee-item"><strong>12.90x</strong> Peak ROAS <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item"><strong>$60K+</strong> Managed Ad Spend <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item">Full-Funnel Meta Ads <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item">Elementor Landing Pages <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item">GTM Pixel + CAPI Tracking <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item">Microsoft Clarity CRO <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item"><strong>6 AU + 4 IN</strong> Client Accounts <span class="ed-marquee-sep">&#9670;</span></span>
+        <span class="ed-marquee-item"><strong>&#8377;86.54</strong> Best Verified CPL <span class="ed-marquee-sep">&#9670;</span></span>
+      </div>
+    </div>
+  </div>
 
   <!-- =====================================================================
        SLIDE 2: EDITORIAL ABOUT — POLAROID STICKER + CLEAN BIO + BENTO ROW
@@ -3248,6 +3577,7 @@
         </div>
       </div>
 
+      <div class="mobile-swipe-hint" aria-hidden="true"><span>&#8592; Swipe services &#8594;</span><span class="swipe-pill-count">01&#8211;08</span></div>
       <div class="services-grid-8">
         <div class="service-card-ed">
           <div class="service-card-top">
@@ -3384,6 +3714,8 @@
           <span class="ed-short-rule"></span>
         </div>
       </div>
+
+      <div id="tpMobileMarquee" class="tp-marquee-stage" aria-label="Tools and platforms marquee"></div>
 
       <div class="tp-logo-grid">
         <div class="tp-tool-item">
@@ -3740,6 +4072,7 @@
           Beyond our two featured accounts, I independently manage campaign execution, budget allocation, conversion tracking, and website CRO across <strong>10+ client ad accounts</strong> spanning diverse industries:
         </p>
 
+        <div class="mobile-swipe-hint" aria-hidden="true"><span>&#8592; Swipe niches &#8594;</span><span class="swipe-pill-count">7 Industries</span></div>
         <div class="niche-grid">
           <div class="niche-card">
             <div class="niche-svg-badge">
@@ -4013,6 +4346,8 @@
         </p>
       </div>
 
+      <div id="pmMobileMarquee" class="pm-marquee-stage" aria-label="Marketing technology dock marquee"></div>
+
       <div class="pm-tools-dock">
         <div class="pm-tool-tile"><img src="assets/logos/meta.svg" alt="Meta Ads Manager"><span class="pm-tool-name">Meta Ads Manager</span></div>
         <div class="pm-tool-tile"><img src="assets/logos/googleads_icon.svg" alt="Google Ads"><span class="pm-tool-name">Google Ads</span></div>
@@ -4045,6 +4380,7 @@
         </p>
       </div>
 
+      <div class="mobile-swipe-hint" aria-hidden="true"><span>&#8592; Swipe stages &#8594;</span><span class="swipe-pill-count">Stages 01&#8211;03</span></div>
       <div class="teardown-grid">
         <div class="teardown-card">
           <div>
@@ -4622,6 +4958,74 @@
             }
           }
         });
+      }
+
+      /* 4. Continuous Reading Progress Bar Under Top Nav */
+      var progressFill = document.getElementById('navScrollFill');
+      if (progressFill) {
+        var rafPending = false;
+        function updateScrollProgress() {
+          rafPending = false;
+          var maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+          var pct = maxScroll > 0 ? Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100)) : 0;
+          progressFill.style.width = pct.toFixed(2) + '%';
+        }
+        function queueScrollProgress() {
+          if (!rafPending) {
+            rafPending = true;
+            window.requestAnimationFrame(updateScrollProgress);
+          }
+        }
+        window.addEventListener('scroll', queueScrollProgress, { passive: true });
+        window.addEventListener('resize', queueScrollProgress, { passive: true });
+        updateScrollProgress();
+      }
+
+      /* 5. Continuous Mobile Tool Marquee Tracks (Cloned from Primary Grids) */
+      function buildMarqueeRow(items, setClass, reverse) {
+        var row = document.createElement('div');
+        row.className = 'tp-marquee-row' + (reverse ? ' is-reverse' : '');
+        var track = document.createElement('div');
+        track.className = 'tp-marquee-track';
+
+        for (var pass = 0; pass < 2; pass++) {
+          var set = document.createElement('div');
+          set.className = setClass;
+          if (pass === 1) set.setAttribute('aria-hidden', 'true');
+          items.forEach(function (item) {
+            set.appendChild(item.cloneNode(true));
+          });
+          track.appendChild(set);
+        }
+        row.appendChild(track);
+        return row;
+      }
+
+      var tpGrid = document.querySelector('#skills .tp-logo-grid');
+      var tpStage = document.getElementById('tpMobileMarquee');
+      if (tpGrid && tpStage && !tpStage.children.length) {
+        var tpItems = Array.prototype.slice.call(tpGrid.querySelectorAll('.tp-tool-item'));
+        var mid = Math.ceil(tpItems.length / 2);
+        tpStage.appendChild(buildMarqueeRow(tpItems.slice(0, mid), 'tp-marquee-set', false));
+        tpStage.appendChild(buildMarqueeRow(tpItems.slice(mid), 'tp-marquee-set', true));
+      }
+
+      var pmDock = document.querySelector('#performance-marketing .pm-tools-dock');
+      var pmStage = document.getElementById('pmMobileMarquee');
+      if (pmDock && pmStage && !pmStage.children.length) {
+        var pmItems = Array.prototype.slice.call(pmDock.querySelectorAll('.pm-tool-tile'));
+        var track = document.createElement('div');
+        track.className = 'pm-marquee-track';
+        for (var p = 0; p < 2; p++) {
+          var pmSet = document.createElement('div');
+          pmSet.className = 'pm-marquee-set';
+          if (p === 1) pmSet.setAttribute('aria-hidden', 'true');
+          pmItems.forEach(function (tile) {
+            pmSet.appendChild(tile.cloneNode(true));
+          });
+          track.appendChild(pmSet);
+        }
+        pmStage.appendChild(track);
       }
     })();
   </script>
