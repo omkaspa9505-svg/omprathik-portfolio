@@ -240,14 +240,83 @@
       color: var(--ink);
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      min-height: 40px;
       white-space: nowrap;
     }
 
     .nav-brand span.dot {
       color: var(--burgundy);
-      font-size: 20px;
+      font-size: 1.25em;
       line-height: 1;
+    }
+
+    .nav-right-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .nav-menu-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid var(--rule-strong);
+      background: var(--paper-card);
+      color: var(--ink);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+    }
+
+    .nav-menu-toggle:hover,
+    .nav-menu-toggle[aria-expanded="true"] {
+      border-color: var(--burgundy);
+      background: var(--burgundy);
+      color: var(--cream-light);
+    }
+
+    .mobile-nav-drawer {
+      display: none;
+      border-top: 1px solid var(--rule);
+      background: rgba(247, 244, 236, 0.98);
+      padding: 12px 18px 16px;
+    }
+
+    .mobile-nav-drawer.is-open { display: block; }
+
+    .mobile-nav-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .mobile-nav-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 42px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: #FFFFFF;
+      border: 1px solid var(--rule);
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--ink);
+    }
+
+    .mobile-nav-link:hover { border-color: var(--burgundy); color: var(--burgundy); }
+    .mobile-nav-link.is-accent {
+      background: var(--burgundy);
+      border-color: var(--burgundy);
+      color: var(--cream-light);
     }
 
     .nav-index-links {
@@ -794,6 +863,8 @@
       font-weight: 700;
       padding: 1px 6px;
       border-radius: 4px;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
     }
 
     .ed-burgundy-underline {
@@ -1436,12 +1507,108 @@
     .case-ads-frame {
       background: #FFFFFF;
       border: 1.5px solid var(--ink);
-      border-radius: 4px;
+      border-radius: 6px;
       overflow: hidden;
       margin-bottom: 16px;
+      cursor: zoom-in;
+      position: relative;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .case-ads-frame:hover {
+      border-color: var(--burgundy);
+      box-shadow: 0 8px 20px rgba(109, 11, 14, 0.12);
     }
 
     .case-ads-frame img { width: 100%; height: auto; display: block; }
+
+    .case-ads-zoom-hint {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      background: var(--paper-card);
+      border-top: 1px solid var(--rule);
+      font-family: var(--font-display);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--burgundy);
+    }
+
+    /* Full-Screen Image Inspection Lightbox */
+    .img-lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(18, 16, 15, 0.92);
+      backdrop-filter: blur(6px);
+      flex-direction: column;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .img-lightbox.is-open { display: flex; }
+
+    .img-lightbox-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+      color: var(--cream-light);
+      max-width: 1140px;
+      width: 100%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .img-lightbox-caption {
+      font-family: var(--font-display);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: rgba(243, 239, 230, 0.88);
+      line-height: 1.35;
+    }
+
+    .img-lightbox-close {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(243, 239, 230, 0.35);
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .img-lightbox-stage {
+      flex: 0 1 auto;
+      max-height: 78vh;
+      max-width: 1140px;
+      width: 100%;
+      margin: 0 auto;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      display: block;
+      border-radius: 8px;
+      background: #FFFFFF;
+      padding: 10px;
+      box-shadow: 0 24px 52px rgba(0, 0, 0, 0.5);
+    }
+
+    .img-lightbox-stage img {
+      max-width: none;
+      width: 100%;
+      min-width: 780px;
+      height: auto;
+      display: block;
+    }
 
     .case-branch-block { margin-bottom: 22px; }
 
@@ -2591,6 +2758,7 @@
 
     @media (max-width: 900px) {
       .nav-index-links { display: none; }
+      .nav-menu-toggle { display: inline-flex; }
       .about-editorial-grid { grid-template-columns: 1fr; gap: 32px; }
       .about-credentials-row { grid-template-columns: 1fr; gap: 14px; margin-top: 30px; }
       .polaroid-frame { transform: rotate(-1deg); max-width: 320px; }
@@ -2598,11 +2766,31 @@
       .flatlay-left, .flatlay-right, .flatlay-center-card { transform: none; }
       .hero-kpi-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
       .hero-kpi-cell { border-right: none; }
+      .hero-kpi-cell:last-child {
+        grid-column: 1 / -1;
+        border-top: 1px solid rgba(243, 239, 230, 0.16);
+        padding-top: 14px;
+      }
       .case-editorial-sheet { padding: 28px 20px; }
+      .case-top-row { flex-direction: column; gap: 16px; margin-bottom: 20px; }
+      .case-title-col { flex: none; width: 100%; }
+      .case-badge-col {
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-top: 12px;
+        border-top: 1px dashed var(--rule);
+      }
       .case-overview-grid { grid-template-columns: repeat(2, 1fr); gap: 16px 0; }
       .case-ov-col::after { display: none; }
-      .case-kpi-bar { grid-template-columns: repeat(2, 1fr); gap: 14px 0; }
+      .case-kpi-bar { grid-template-columns: repeat(2, 1fr); gap: 0; padding: 10px 6px; }
+      .case-kpi-cell { padding: 12px 10px; }
       .case-kpi-cell::after { display: none; }
+      .case-kpi-cell:nth-child(odd) { border-right: 1px solid var(--rule); }
+      .case-kpi-cell:nth-child(-n+2) { border-bottom: 1px solid var(--rule); }
       .bg-zigzag-row { grid-template-columns: 1fr; gap: 24px; }
       .bg-zigzag-row.is-flipped .bg-visual-stage { order: 1; }
       .bg-zigzag-row.is-flipped .bg-copy-col { order: 2; }
@@ -2615,29 +2803,76 @@
 
     @media (max-width: 680px) {
       .container { padding: 0 18px; }
-      .ed-section { padding: 52px 0; }
+      .ed-section { padding: 46px 0; }
+      .torn-band-inner { padding: 36px 18px 40px; }
+      .split-head-row { gap: 10px; margin-bottom: 24px; }
       .about-left-rail { justify-content: center; }
-      .polaroid-frame { transform: none; max-width: 300px; }
+      .polaroid-frame { transform: none; max-width: 310px; }
+      .polaroid-link-item {
+        min-height: 40px;
+        padding: 6px 8px;
+        border-radius: 8px;
+        font-size: 12.5px;
+      }
+      .polaroid-links { gap: 4px; padding-top: 10px; }
       .nav-brand { font-size: 14.5px; }
-      .nav-cta-link { font-size: 10px; padding: 7px 12px; }
-      .hero-avail-badge { font-size: 9.5px; padding: 6px 14px; flex-wrap: nowrap; text-align: center; line-height: 1.35; }
-      .hero-giant-title { font-size: clamp(52px, 15.5vw, 84px); }
-      .hero-script-overlay { font-size: clamp(26px, 7vw, 38px); padding-right: 0; text-align: center; }
-      .hero-flatlay-stage { max-width: 100%; margin: 30px auto 38px; gap: 20px; }
+      .nav-cta-link { font-size: 10.5px; padding: 8px 13px; min-height: 38px; }
+      .hero-section { padding-top: 38px; }
+      .hero-avail-badge {
+        font-size: 10.5px;
+        padding: 7px 14px;
+        flex-wrap: wrap;
+        text-align: center;
+        line-height: 1.4;
+      }
+      .hero-giant-title { font-size: clamp(52px, 15.5vw, 84px); line-height: 0.92; }
+      .hero-script-overlay {
+        font-size: clamp(26px, 7vw, 38px);
+        padding-right: 0;
+        text-align: center;
+        margin-top: 4px;
+      }
+      .hero-flatlay-stage { max-width: 100%; margin: 28px auto 34px; gap: 20px; }
       .flatlay-note-card { padding: 20px 18px; }
       .flatlay-center-card { padding: 30px 18px 24px; }
       .center-card-stat { font-size: clamp(32px, 9.5vw, 44px); }
+      .btn-cream-solid, .btn-cream-ghost {
+        min-height: 40px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
       .cred-card { padding: 18px 16px; }
+      .cred-live-badge, .cred-scope-pill, .edu-year-pill { font-size: 10.5px; }
+      .cred-eyebrow, .cred-pill-dark { font-size: 11px; }
       .about-metrics-split { grid-template-columns: 1fr; gap: 12px; }
       .about-stat-divider { width: 100%; height: 1px; }
       .services-grid-8 { grid-template-columns: 1fr; }
-      .tp-logo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tp-logo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
       .case-editorial-sheet { padding: 22px 16px; }
+      .case-logo-frame { width: 118px; height: 60px; }
+      .case-proj-tag { font-size: 11px; line-height: 1.4; }
+      .case-ads-zoom-hint { display: flex; }
       .case-overview-grid { grid-template-columns: 1fr; padding: 14px 12px; }
       .case-ov-col { padding: 10px 6px; border-bottom: 1px solid var(--rule); }
       .case-ov-col:last-child { border-bottom: none; }
-      .case-badge-col { align-items: flex-start; }
       .niche-grid { grid-template-columns: 1fr; }
+      .pm-tools-dock {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+      .pm-tool-tile {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-start;
+        text-align: left;
+        padding: 11px 12px;
+        gap: 10px;
+      }
+      .pm-tool-name { font-size: 11.5px; }
+      .bg-ui-step-pill, .bg-tag-ok, .bg-tag-red, .case-branch-num,
+      .aud-stage-pill, .fc-fork-tag, .fc-diag-outcome-badge { font-size: 10.5px; }
       .fc-desktop-split, .fc-merge-connector { display: none; }
       .fc-mobile-arrow { display: flex; }
       .fc-fork-cards { grid-template-columns: 1fr; gap: 0; }
@@ -2647,12 +2882,26 @@
       .fc-diag-block { padding: 24px 18px; }
       .bg-stage-top-row { grid-template-columns: 1fr; }
       .contact-closing-band { padding: 72px 0 32px; }
+      .ec-avail-pill { font-size: 11px; }
       .ec-proof-strip { gap: 8px; }
       .ec-proof-cell { padding: 9px 10px; }
       .ec-proof-num { font-size: 21px; }
       .ec-contact-card { padding: 30px 18px 20px; }
-      .ec-email-row { flex-wrap: wrap; gap: 10px; }
-      .ec-btn-resume, .ec-btn-whatsapp { width: 100%; justify-content: center; }
+      .ec-email-row { flex-direction: column; align-items: flex-start; gap: 10px; }
+      .ec-email-main { width: 100%; }
+      .ec-copy-btn { margin-left: 54px; min-height: 38px; padding: 8px 16px; font-size: 12px; }
+      .ec-btn-resume, .ec-btn-whatsapp { width: 100%; justify-content: center; min-height: 46px; }
+      .ec-bottom-bar { margin-top: 38px; flex-direction: column; align-items: flex-start; gap: 10px; }
+      .ec-bottom-links { gap: 4px 12px; }
+      .ec-bottom-links a { min-height: 40px; padding: 8px 4px; display: inline-flex; align-items: center; }
+    }
+
+    @media (max-width: 420px) {
+      .nav-brand { font-size: 13.8px; }
+      .nav-cta-link { font-size: 10px; padding: 7px 11px; }
+      .center-card-sub { font-size: 22px; }
+      .ec-proof-cell { padding: 8px 8px; }
+      .ec-proof-lbl { font-size: 10.5px; }
     }
   </style>
 </head>
@@ -2662,7 +2911,7 @@
   <header class="top-nav">
     <div class="container nav-inner">
       <a href="#top" class="nav-brand">
-        Om Prathik Kaspa<span class="dot">.</span>
+        <span>Om Prathik Kaspa<span class="dot">.</span></span>
       </a>
 
       <ul class="nav-index-links">
@@ -2675,10 +2924,33 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
 
-      <a href="#contact" class="nav-cta-link">
-        Open for Freelance &#8599;
-      </a>
+      <div class="nav-right-actions">
+        <a href="#contact" class="nav-cta-link">
+          Open for Freelance &#8599;
+        </a>
+        <button type="button" id="mobileMenuBtn" class="nav-menu-toggle" aria-expanded="false" aria-controls="mobileNavDrawer" aria-label="Open section menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
     </div>
+
+    <!-- Mobile Quick-Jump Navigation Drawer -->
+    <nav id="mobileNavDrawer" class="mobile-nav-drawer" aria-label="Mobile section navigation">
+      <div class="mobile-nav-grid">
+        <a href="#about" class="mobile-nav-link"><span>About Me</span><span>&#8599;</span></a>
+        <a href="#services" class="mobile-nav-link"><span>What I Do</span><span>&#8599;</span></a>
+        <a href="#skills" class="mobile-nav-link"><span>Tools &amp; Stack</span><span>&#8599;</span></a>
+        <a href="#cases" class="mobile-nav-link"><span>Case Studies</span><span>&#8599;</span></a>
+        <a href="#brand-growth" class="mobile-nav-link"><span>The Process</span><span>&#8599;</span></a>
+        <a href="#funnel" class="mobile-nav-link"><span>How I Work</span><span>&#8599;</span></a>
+        <a href="assets/Om-Prathik-Kaspa-Resume.pdf" download="Om-Prathik-Kaspa-Resume.pdf" class="mobile-nav-link"><span>Resume PDF</span><span>&#8595;</span></a>
+        <a href="#contact" class="mobile-nav-link is-accent"><span>Get in Touch</span><span>&#8599;</span></a>
+      </div>
+    </nav>
   </header>
 
   <!-- =====================================================================
@@ -3281,8 +3553,9 @@
             <span class="case-proof-tag">Top 3 Latest Campaigns Shown</span>
           </div>
 
-          <div class="case-ads-frame">
+          <div class="case-ads-frame" role="button" tabindex="0" aria-label="Zoom Total Sports Australia Meta Ads Manager screenshot">
             <img src="assets/tsa-ads-roas.png" alt="Total Sports Australia Meta Ads Manager Top 3 Campaigns Purchase ROAS Screenshot">
+            <div class="case-ads-zoom-hint">&#128269; Tap screenshot to zoom &amp; read full metrics</div>
           </div>
 
           <div class="case-kpi-bar">
@@ -3395,8 +3668,9 @@
               <div class="case-branch-title"><span class="case-branch-num">ACCOUNT 01</span> CMR School Bolarum</div>
               <span class="case-branch-stats">&#8377;38,066 Spent &bull; 259K Reach &bull; &#8377;86.54 Best CPL</span>
             </div>
-            <div class="case-ads-frame">
+            <div class="case-ads-frame" role="button" tabindex="0" aria-label="Zoom CMR School Bolarum Meta Ads Manager screenshot">
               <img src="assets/cmr-ads-bolarum.png" alt="CMR School Bolarum Meta Ads Manager Screenshot">
+              <div class="case-ads-zoom-hint">&#128269; Tap screenshot to zoom &amp; read full metrics</div>
             </div>
           </div>
 
@@ -3405,8 +3679,9 @@
               <div class="case-branch-title"><span class="case-branch-num">ACCOUNT 02</span> CMR School Medchal</div>
               <span class="case-branch-stats">&#8377;1,17,628 Spent &bull; 2.55M Reach &bull; 27,338 LPV @ &#8377;0.48</span>
             </div>
-            <div class="case-ads-frame">
+            <div class="case-ads-frame" role="button" tabindex="0" aria-label="Zoom CMR School Medchal Meta Ads Manager screenshot">
               <img src="assets/cmr-ads-medchal.png" alt="CMR School Medchal Meta Ads Manager Screenshot">
+              <div class="case-ads-zoom-hint">&#128269; Tap screenshot to zoom &amp; read full metrics</div>
             </div>
           </div>
 
@@ -3415,8 +3690,9 @@
               <div class="case-branch-title"><span class="case-branch-num">ACCOUNT 03</span> CMR School Nadergul</div>
               <span class="case-branch-stats">&#8377;1,90,110 Spent &bull; 4.83M Reach &bull; 175K+ ThruPlays @ &#8377;1.08</span>
             </div>
-            <div class="case-ads-frame">
+            <div class="case-ads-frame" role="button" tabindex="0" aria-label="Zoom CMR School Nadergul Meta Ads Manager screenshot">
               <img src="assets/cmr-ads-nadergul.png" alt="CMR School Nadergul Meta Ads Manager Screenshot">
+              <div class="case-ads-zoom-hint">&#128269; Tap screenshot to zoom &amp; read full metrics</div>
             </div>
           </div>
 
@@ -4237,48 +4513,116 @@
     </div>
   </section>
 
+  <!-- Full-Screen Lightbox Modal for Ads Manager Screenshots -->
+  <div id="imgLightbox" class="img-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <div class="img-lightbox-bar">
+      <div id="lightboxCaption" class="img-lightbox-caption">Swipe horizontally to inspect full Meta Ads Manager columns</div>
+      <button type="button" id="lightboxCloseBtn" class="img-lightbox-close" aria-label="Close zoomed screenshot">Close &#10005;</button>
+    </div>
+    <div class="img-lightbox-stage">
+      <img id="lightboxImg" src="" alt="">
+    </div>
+  </div>
+
   <script>
     (function () {
+      /* 1. Copy Email interaction */
       var copyBtn = document.getElementById('copyEmailBtn');
-      if (!copyBtn) return;
+      if (copyBtn) {
+        var defaultIcon = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span>';
+        var copiedIcon = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Copied!</span>';
+        var resetTimer = null;
 
-      var defaultIcon = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span>Copy</span>';
-      var copiedIcon = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Copied!</span>';
-      var resetTimer = null;
-
-      function showCopied() {
-        copyBtn.classList.add('is-copied');
-        copyBtn.innerHTML = copiedIcon;
-        if (resetTimer) clearTimeout(resetTimer);
-        resetTimer = setTimeout(function () {
-          copyBtn.classList.remove('is-copied');
-          copyBtn.innerHTML = defaultIcon;
-        }, 2200);
-      }
-
-      function fallbackCopy(text) {
-        var ta = document.createElement('textarea');
-        ta.value = text;
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed';
-        ta.style.top = '-9999px';
-        document.body.appendChild(ta);
-        ta.select();
-        try {
-          document.execCommand('copy');
-          showCopied();
-        } catch (err) {}
-        document.body.removeChild(ta);
-      }
-
-      copyBtn.addEventListener('click', function () {
-        var email = copyBtn.getAttribute('data-copy-email') || 'omkaspa9505@gmail.com';
-        if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(email).then(showCopied, function () { fallbackCopy(email); });
-        } else {
-          fallbackCopy(email);
+        function showCopied() {
+          copyBtn.classList.add('is-copied');
+          copyBtn.innerHTML = copiedIcon;
+          if (resetTimer) clearTimeout(resetTimer);
+          resetTimer = setTimeout(function () {
+            copyBtn.classList.remove('is-copied');
+            copyBtn.innerHTML = defaultIcon;
+          }, 2200);
         }
-      });
+
+        function fallbackCopy(text) {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.top = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand('copy');
+            showCopied();
+          } catch (err) {}
+          document.body.removeChild(ta);
+        }
+
+        copyBtn.addEventListener('click', function () {
+          var email = copyBtn.getAttribute('data-copy-email') || 'omkaspa9505@gmail.com';
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(email).then(showCopied, function () { fallbackCopy(email); });
+          } else {
+            fallbackCopy(email);
+          }
+        });
+      }
+
+      /* 2. Mobile Navigation Drawer */
+      var menuBtn = document.getElementById('mobileMenuBtn');
+      var drawer = document.getElementById('mobileNavDrawer');
+      if (menuBtn && drawer) {
+        function setDrawer(open) {
+          drawer.classList.toggle('is-open', open);
+          menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+        menuBtn.addEventListener('click', function () {
+          setDrawer(!drawer.classList.contains('is-open'));
+        });
+        drawer.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () { setDrawer(false); });
+        });
+      }
+
+      /* 3. Tap-to-Zoom Lightbox for Ads Manager Screenshots */
+      var lightbox = document.getElementById('imgLightbox');
+      var lbImg = document.getElementById('lightboxImg');
+      var lbCaption = document.getElementById('lightboxCaption');
+      var lbClose = document.getElementById('lightboxCloseBtn');
+      if (lightbox && lbImg && lbClose) {
+        function openLightbox(img) {
+          lbImg.src = img.src;
+          lbImg.alt = img.alt || 'Campaign performance screenshot';
+          if (lbCaption) lbCaption.textContent = (img.alt || 'Campaign Proof') + ' — scroll horizontally to inspect metrics';
+          lightbox.classList.add('is-open');
+          document.body.style.overflow = 'hidden';
+        }
+        function closeLightbox() {
+          lightbox.classList.remove('is-open');
+          document.body.style.overflow = '';
+        }
+        document.querySelectorAll('.case-ads-frame').forEach(function (frame) {
+          var img = frame.querySelector('img');
+          if (!img) return;
+          frame.addEventListener('click', function () { openLightbox(img); });
+          frame.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(img); }
+          });
+        });
+        lbClose.addEventListener('click', closeLightbox);
+        lightbox.addEventListener('click', function (e) {
+          if (e.target === lightbox) closeLightbox();
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            if (lightbox.classList.contains('is-open')) closeLightbox();
+            if (drawer && drawer.classList.contains('is-open') && menuBtn) {
+              drawer.classList.remove('is-open');
+              menuBtn.setAttribute('aria-expanded', 'false');
+            }
+          }
+        });
+      }
     })();
   </script>
 
