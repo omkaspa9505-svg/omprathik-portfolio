@@ -374,6 +374,7 @@
     .nav-cta-link .cta-mobile,
     .hero-avail-badge .avail-mobile,
     .mobile-swipe-hint,
+    .swipe-controls-bar,
     .tp-marquee-stage,
     .pm-marquee-stage {
       display: none;
@@ -3040,11 +3041,10 @@
         margin-inline: -18px;
         width: calc(100% + 36px);
         max-width: none;
-        padding: 4px 18px 14px;
+        padding: 4px 18px 10px;
         gap: 12px;
         -webkit-overflow-scrolling: touch;
-        scrollbar-width: thin;
-        scrollbar-color: rgba(109, 11, 14, 0.38) rgba(27, 25, 24, 0.07);
+        scrollbar-width: none;
       }
       .services-grid-8 { grid-auto-columns: 79%; margin-top: 2px; }
       .niche-grid { grid-auto-columns: 76%; margin-top: 2px; }
@@ -3055,22 +3055,114 @@
         scroll-snap-align: start;
         min-width: 0;
         height: 100%;
+        box-shadow: 0 5px 14px rgba(27, 25, 24, 0.055);
       }
       .services-grid-8::-webkit-scrollbar,
       .niche-grid::-webkit-scrollbar,
-      .teardown-grid::-webkit-scrollbar { height: 5px; }
-      .services-grid-8::-webkit-scrollbar-track,
-      .niche-grid::-webkit-scrollbar-track,
-      .teardown-grid::-webkit-scrollbar-track {
-        background: rgba(27, 25, 24, 0.08);
-        border-radius: 999px;
-        margin-inline: 18px;
+      .teardown-grid::-webkit-scrollbar { display: none; }
+
+      /* Interactive Slider Progress Bar, Pagination Dots & Arrows */
+      .swipe-controls-bar {
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+        margin-top: 2px;
+        margin-bottom: 4px;
       }
-      .services-grid-8::-webkit-scrollbar-thumb,
-      .niche-grid::-webkit-scrollbar-thumb,
-      .teardown-grid::-webkit-scrollbar-thumb {
-        background: rgba(109, 11, 14, 0.35);
+      .swipe-progress-rail {
+        width: 100%;
+        height: 3px;
         border-radius: 999px;
+        background: rgba(109, 11, 14, 0.14);
+        overflow: hidden;
+      }
+      .swipe-progress-fill {
+        height: 100%;
+        width: 20%;
+        border-radius: 999px;
+        background: var(--burgundy);
+        transition: width 0.12s ease-out;
+      }
+      .swipe-bar-bottom {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .swipe-dots-row {
+        display: flex;
+        align-items: center;
+        flex-wrap: nowrap;
+        gap: 1px;
+      }
+      .swipe-dot-btn {
+        appearance: none;
+        background: transparent;
+        border: none;
+        padding: 8px 3px;
+        min-height: 28px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+      }
+      .swipe-dot-pip {
+        width: 7px;
+        height: 7px;
+        border-radius: 999px;
+        background: rgba(109, 11, 14, 0.24);
+        transition: width 0.22s ease, background 0.22s ease;
+      }
+      .swipe-dot-btn.is-active .swipe-dot-pip {
+        width: 22px;
+        background: var(--burgundy);
+      }
+      .swipe-nav-right {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        flex-shrink: 0;
+      }
+      .swipe-counter-text {
+        font-family: var(--font-condensed);
+        font-size: 14px;
+        font-weight: 800;
+        letter-spacing: 0.4px;
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+        min-width: 38px;
+        text-align: right;
+        margin-right: 2px;
+      }
+      .swipe-counter-text span {
+        color: var(--ink-muted);
+        font-weight: 700;
+      }
+      .swipe-arrow-btn {
+        appearance: none;
+        width: 36px;
+        height: 36px;
+        border-radius: 999px;
+        background: var(--paper-card);
+        border: 1px solid var(--rule-strong);
+        color: var(--ink);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow: 0 2px 6px rgba(27, 25, 24, 0.06);
+        transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+      }
+      .swipe-arrow-btn:hover:not(:disabled),
+      .swipe-arrow-btn:active:not(:disabled) {
+        border-color: var(--burgundy);
+        background: var(--burgundy);
+        color: var(--cream-light);
+      }
+      .swipe-arrow-btn:disabled {
+        opacity: 0.35;
+        cursor: default;
+        box-shadow: none;
       }
 
       /* Continuous Dual-Track Mobile Tool Marquee (#skills) */
@@ -3578,7 +3670,7 @@
       </div>
 
       <div class="mobile-swipe-hint" aria-hidden="true"><span>&#8592; Swipe services &#8594;</span><span class="swipe-pill-count">01&#8211;08</span></div>
-      <div class="services-grid-8">
+      <div class="services-grid-8" data-swipe-track="services">
         <div class="service-card-ed">
           <div class="service-card-top">
             <span class="service-num">01</span>
@@ -4073,7 +4165,7 @@
         </p>
 
         <div class="mobile-swipe-hint" aria-hidden="true"><span>&#8592; Swipe niches &#8594;</span><span class="swipe-pill-count">7 Industries</span></div>
-        <div class="niche-grid">
+        <div class="niche-grid" data-swipe-track="niches">
           <div class="niche-card">
             <div class="niche-svg-badge">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/></svg>
@@ -4381,7 +4473,7 @@
       </div>
 
       <div class="mobile-swipe-hint" aria-hidden="true"><span>&#8592; Swipe stages &#8594;</span><span class="swipe-pill-count">Stages 01&#8211;03</span></div>
-      <div class="teardown-grid">
+      <div class="teardown-grid" data-swipe-track="stages">
         <div class="teardown-card">
           <div>
             <span class="aud-stage-pill aud-stage-1">Stage 01 &bull; Fresh Ad Account</span>
@@ -5027,6 +5119,141 @@
         }
         pmStage.appendChild(track);
       }
+
+      /* 6. Interactive Mobile Slider Dots, Progress Rail & Arrows */
+      document.querySelectorAll('[data-swipe-track]').forEach(function (trackEl) {
+        var items = Array.prototype.slice.call(trackEl.children);
+        if (!items.length) return;
+
+        var trackName = trackEl.getAttribute('data-swipe-track') || 'cards';
+        var total = items.length;
+        var bar = document.createElement('div');
+        bar.className = 'swipe-controls-bar';
+        bar.setAttribute('data-swipe-controls', trackName);
+
+        var rail = document.createElement('div');
+        rail.className = 'swipe-progress-rail';
+        var fill = document.createElement('div');
+        fill.className = 'swipe-progress-fill';
+        rail.appendChild(fill);
+        bar.appendChild(rail);
+
+        var bottomRow = document.createElement('div');
+        bottomRow.className = 'swipe-bar-bottom';
+
+        var dotsRow = document.createElement('div');
+        dotsRow.className = 'swipe-dots-row';
+        var dotButtons = items.map(function (_, idx) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'swipe-dot-btn' + (idx === 0 ? ' is-active' : '');
+          btn.setAttribute('aria-label', 'Go to ' + trackName + ' item ' + (idx + 1) + ' of ' + total);
+          btn.setAttribute('aria-current', idx === 0 ? 'true' : 'false');
+          var pip = document.createElement('span');
+          pip.className = 'swipe-dot-pip';
+          btn.appendChild(pip);
+          dotsRow.appendChild(btn);
+          return btn;
+        });
+
+        var navRight = document.createElement('div');
+        navRight.className = 'swipe-nav-right';
+
+        var counter = document.createElement('div');
+        counter.className = 'swipe-counter-text';
+        var totalLabel = total < 10 ? '0' + total : '' + total;
+        counter.innerHTML = '01 <span>/ ' + totalLabel + '</span>';
+
+        var prevBtn = document.createElement('button');
+        prevBtn.type = 'button';
+        prevBtn.className = 'swipe-arrow-btn';
+        prevBtn.setAttribute('aria-label', 'Previous ' + trackName + ' card');
+        prevBtn.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>';
+
+        var nextBtn = document.createElement('button');
+        nextBtn.type = 'button';
+        nextBtn.className = 'swipe-arrow-btn';
+        nextBtn.setAttribute('aria-label', 'Next ' + trackName + ' card');
+        nextBtn.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>';
+
+        navRight.appendChild(counter);
+        navRight.appendChild(prevBtn);
+        navRight.appendChild(nextBtn);
+
+        bottomRow.appendChild(dotsRow);
+        bottomRow.appendChild(navRight);
+        bar.appendChild(bottomRow);
+        trackEl.insertAdjacentElement('afterend', bar);
+
+        var currentIdx = 0;
+        var scrollRaf = false;
+
+        function getScrollTargets() {
+          var baseOffset = items[0].offsetLeft;
+          var maxScroll = Math.max(0, trackEl.scrollWidth - trackEl.clientWidth);
+          return items.map(function (item) {
+            return Math.min(maxScroll, Math.max(0, item.offsetLeft - baseOffset));
+          });
+        }
+
+        function syncUI() {
+          scrollRaf = false;
+          var maxScroll = Math.max(0, trackEl.scrollWidth - trackEl.clientWidth);
+          var sl = trackEl.scrollLeft;
+          var minPct = 100 / total;
+          var ratio = maxScroll > 0 ? Math.min(1, Math.max(0, sl / maxScroll)) : 0;
+          fill.style.width = (minPct + (100 - minPct) * ratio).toFixed(2) + '%';
+
+          var active = 0;
+          if (maxScroll > 0 && sl >= maxScroll - 4) {
+            active = total - 1;
+          } else {
+            var targets = getScrollTargets();
+            var bestDist = Infinity;
+            for (var i = 0; i < targets.length; i++) {
+              var dist = Math.abs(targets[i] - sl);
+              if (dist < bestDist) {
+                bestDist = dist;
+                active = i;
+              }
+            }
+          }
+
+          currentIdx = active;
+          var curLabel = active + 1 < 10 ? '0' + (active + 1) : '' + (active + 1);
+          counter.innerHTML = curLabel + ' <span>/ ' + totalLabel + '</span>';
+          dotButtons.forEach(function (btn, idx) {
+            var isCur = idx === active;
+            btn.classList.toggle('is-active', isCur);
+            btn.setAttribute('aria-current', isCur ? 'true' : 'false');
+          });
+          prevBtn.disabled = active <= 0;
+          nextBtn.disabled = active >= total - 1;
+        }
+
+        function goToCard(idx) {
+          var clamped = Math.min(total - 1, Math.max(0, idx));
+          var targets = getScrollTargets();
+          trackEl.scrollTo({ left: targets[clamped], behavior: 'smooth' });
+        }
+
+        dotButtons.forEach(function (btn, idx) {
+          btn.addEventListener('click', function () { goToCard(idx); });
+        });
+        prevBtn.addEventListener('click', function () { goToCard(currentIdx - 1); });
+        nextBtn.addEventListener('click', function () { goToCard(currentIdx + 1); });
+
+        trackEl.addEventListener('scroll', function () {
+          if (!scrollRaf) {
+            scrollRaf = true;
+            window.requestAnimationFrame(syncUI);
+          }
+        }, { passive: true });
+        window.addEventListener('resize', function () {
+          window.requestAnimationFrame(syncUI);
+        }, { passive: true });
+        window.requestAnimationFrame(syncUI);
+      });
     })();
   </script>
 
